@@ -2,7 +2,7 @@
 url: https://www.vogue.com/article/why-nike-recruited-kim-kardashians-skims-to-up-its-womens-game
 source_type: vogue.com
 title: Why Nike recruited Kim Kardashian to up its women's game | Vogue
-scraped_at: 2026-11-09T14:47:52.460445+00:00
+scraped_at: 2026-11-16T14:23:13.356260+00:00
 ---
 
 [Skip to main content](https://www.vogue.com/article/why-nike-recruited-kim-kardashians-skims-to-up-its-womens-game#main-content)
@@ -14,6 +14,14 @@ Save StorySave this story
 Nike CEO Elliot Hill is [on a mission](https://www.voguebusiness.com/story/companies/sport-as-our-north-star-new-nike-ceo-unveils-turnaround-plan) to get Nike [back on track](https://www.voguebusiness.com/story/companies/nike-revenues-fall-10-ahead-of-ceo-switch-up). His latest recruit? Kim Kardashian.
 
 On 18 February, Nike announced the launch of a collaborative sub-brand with Kardashian’s Skims, called NikeSkims. Really, the deal has been in place since before Hill’s [return to the brand](https://www.voguebusiness.com/story/companies/what-nikes-new-ceo-needs-to-do-from-here), dating back to October 2023. The brand launch is framed as “for women”, and the companies promise apparel geared towards fitness and activewear, in line with Nike’s [recommitment](https://www.voguebusiness.com/story/companies/sport-as-our-north-star-new-nike-ceo-unveils-turnaround-plan) to centring sport, if you look at Skims’s shapers through the lens of performancewear. The first collection will debut this spring in select stores, followed by a global push in 2026 that will include expansion to new markets and retail locations as well as wholesale. Nike shares shot up 6.2 per cent on Tuesday afternoon.
+
+### Vogue Business: Daily
+
+Insights, updates, and alerts to help you make better business decisions.
+
+SIGN UP
+
+By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
 
 “We’re energised by the opportunity to build a new brand and shake things up for the next generation of athletes with NikeSkims,” Heidi O’Neill, president of consumer, product and brand, said in a press release. “We will invite even more athletes into sport and movement with product that makes them feel strong and sexy.”
 
@@ -43,7 +51,33 @@ Earlier this month, Nike made its first major women’s splash under Hill, debut
 
 Most Popular
 
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+
+
+
+
+
+
+
+
+
+Wellness
+
+
+
+
+
+[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+
+
+
+
+
+
+
+By Rachael Akhidenor
+
+- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -59,7 +93,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -69,7 +103,7 @@ Beauty
 
 By Amy Francombe
 
-- [![Martine Rose Is the New Creative Director of Balenciaga](https://assets.vogue.com/photos/6aecf57c3b08cd2413ac4b60/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/martine-rose-is-the-new-creative-director-of-balenciaga#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -79,23 +113,13 @@ By Amy Francombe
 
 
 
-Creative Directors
+Business
 
 
 
 
 
-[Martine Rose Is the New Creative Director of Balenciaga](https://www.vogue.com/article/martine-rose-is-the-new-creative-director-of-balenciaga#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
-
-
-
-
-
-
-
-By Lucy Maguire
-
-- [![As Podcasters Become Cultural Juggernauts, Brands Should Probably Tune In](https://assets.vogue.com/photos/6aedf6f480ed9a4c0abe08f7/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/as-podcasters-become-cultural-juggernauts-brands-should-probably-tune-in#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -103,23 +127,7 @@ By Lucy Maguire
 
 
 
-
-
-Fashion Industry Trends
-
-
-
-
-
-[As Podcasters Become Cultural Juggernauts, Brands Should Probably Tune In](https://www.vogue.com/article/as-podcasters-become-cultural-juggernauts-brands-should-probably-tune-in#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
-
-
-
-
-
-
-
-By Lucy Maguire
+By Joe Bobowicz
 
 
 And it’s a bigger effort. Previous fashion collabs (Bode, Jacquemus, for instance) were incredibly hard to acquire. NikeSkims, as a standalone brand, promises to be a mass market play, widely accessible in owned and retailer locations. (Though the price point is still under wraps.) “This is the biggest sign in a long time that I’ve seen of Nike showing that it’s investing in its female consumer rather than talking about it,” says Daniel-Yaw Miller, author of the Sportsverse Substack and brand advisor.
@@ -133,7 +141,33 @@ It also signals Nike’s commitment to developing technical products for women. 
 
 Most Popular
 
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+
+
+
+
+
+
+
+
+
+Wellness
+
+
+
+
+
+[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+
+
+
+
+
+
+
+By Rachael Akhidenor
+
+- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -149,7 +183,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -159,7 +193,7 @@ Beauty
 
 By Amy Francombe
 
-- [![Martine Rose Is the New Creative Director of Balenciaga](https://assets.vogue.com/photos/6aecf57c3b08cd2413ac4b60/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/martine-rose-is-the-new-creative-director-of-balenciaga#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -169,23 +203,13 @@ By Amy Francombe
 
 
 
-Creative Directors
+Business
 
 
 
 
 
-[Martine Rose Is the New Creative Director of Balenciaga](https://www.vogue.com/article/martine-rose-is-the-new-creative-director-of-balenciaga#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
-
-
-
-
-
-
-
-By Lucy Maguire
-
-- [![As Podcasters Become Cultural Juggernauts, Brands Should Probably Tune In](https://assets.vogue.com/photos/6aedf6f480ed9a4c0abe08f7/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/as-podcasters-become-cultural-juggernauts-brands-should-probably-tune-in#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -193,23 +217,7 @@ By Lucy Maguire
 
 
 
-
-
-Fashion Industry Trends
-
-
-
-
-
-[As Podcasters Become Cultural Juggernauts, Brands Should Probably Tune In](https://www.vogue.com/article/as-podcasters-become-cultural-juggernauts-brands-should-probably-tune-in#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
-
-
-
-
-
-
-
-By Lucy Maguire
+By Joe Bobowicz
 
 
 These learnings are likely to bleed out beyond the sub-brand to Nike’s main women’s line, Miller adds. “Nike could use it to inform how it designs the rest of its products for women and take insights based on the data — they get to understand what works and what doesn’t.” (On the flip side, Skims will also gain access to Nike’s more technical activewear tech.)
@@ -224,7 +232,33 @@ These days, consumers want products that work, experts agree, so emphasis needs 
 
 Most Popular
 
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+
+
+
+
+
+
+
+
+
+Wellness
+
+
+
+
+
+[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+
+
+
+
+
+
+
+By Rachael Akhidenor
+
+- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -240,7 +274,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -250,7 +284,7 @@ Beauty
 
 By Amy Francombe
 
-- [![Martine Rose Is the New Creative Director of Balenciaga](https://assets.vogue.com/photos/6aecf57c3b08cd2413ac4b60/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/martine-rose-is-the-new-creative-director-of-balenciaga#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -260,23 +294,13 @@ By Amy Francombe
 
 
 
-Creative Directors
+Business
 
 
 
 
 
-[Martine Rose Is the New Creative Director of Balenciaga](https://www.vogue.com/article/martine-rose-is-the-new-creative-director-of-balenciaga#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
-
-
-
-
-
-
-
-By Lucy Maguire
-
-- [![As Podcasters Become Cultural Juggernauts, Brands Should Probably Tune In](https://assets.vogue.com/photos/6aedf6f480ed9a4c0abe08f7/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/as-podcasters-become-cultural-juggernauts-brands-should-probably-tune-in#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
+[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
 
 
 
@@ -284,23 +308,7 @@ By Lucy Maguire
 
 
 
-
-
-Fashion Industry Trends
-
-
-
-
-
-[As Podcasters Become Cultural Juggernauts, Brands Should Probably Tune In](https://www.vogue.com/article/as-podcasters-become-cultural-juggernauts-brands-should-probably-tune-in#intcid=8a30138a-2b8d-430d-9e48-9418a48d706a)
-
-
-
-
-
-
-
-By Lucy Maguire
+By Joe Bobowicz
 
 
 This will make or break NikeSkims, Walia says. To succeed the product needs compression and support that adapts to different body types; pieces that move seamlessly between performance and everyday wear (“there’s room to refine this for women, in a post-athleisure world,” she says); and marketing that puts function at the fore. “If the narrative leans too much into aesthetics, it risks being perceived as just another lifestyle brand,” Walia says.
@@ -325,34 +333,42 @@ _Comments, questions or feedback? Email us at_ _[feedback@voguebusiness.com](mai
 
 [Madeleine Schulz](https://www.vogue.com/contributor/madeleine-schulz) is the US Editor at _Vogue Business_, where she covers fashion news, trends, and industry shake-ups and crossovers. She was most recently a reporter and editorial associate at _Vogue Business_ and editorial assistant at _Flaunt_ magazine in Los Angeles. She is based in New York. ... [Read More](https://www.vogue.com/contributor/madeleine-schulz)
 
-[![Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://assets.vogue.com/photos/6ae24aa9ce216a575cc7fc10/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
+### Vogue Business: Daily
+
+Insights, updates, and alerts to help you make better business decisions.
+
+SIGN UP
+
+By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
+
+[![Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://assets.vogue.com/photos/6ae24aa9ce216a575cc7fc10/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=39084da9-d50b-4b01-83ec-978415493638)
 
 Fashion
 
-[Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
+[Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=39084da9-d50b-4b01-83ec-978415493638)
 
 By Madeleine Schulz
 
-[![Who Won Fashion Month SS27 on Social Media?](https://assets.vogue.com/photos/6acd232a1a2087292d73a3ce/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/who-won-fashion-month-ss27-on-social-media#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
+[![K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://assets.vogue.com/photos/6af2fb2d96f917d3779e61b0/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=39084da9-d50b-4b01-83ec-978415493638)
+
+Skincare
+
+[K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=39084da9-d50b-4b01-83ec-978415493638)
+
+By Ella Graveney
+
+[![Hanifa Is Relaunching After an 8-Month Hiatus](https://assets.vogue.com/photos/6af34f2b79a0a1a1830a15b1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=39084da9-d50b-4b01-83ec-978415493638)
 
 Fashion
 
-[Who Won Fashion Month SS27 on Social Media?](https://www.vogue.com/article/who-won-fashion-month-ss27-on-social-media#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
+[Hanifa Is Relaunching After an 8-Month Hiatus](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=39084da9-d50b-4b01-83ec-978415493638)
 
-By Amy Francombe
+By Hilary Milnes
 
-[![Veronica Beard Built a $400m Brand By Banking on the Everywoman. What’s Next?](https://assets.vogue.com/photos/6acd005f760cb71dd6d4bfb2/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/veronica-beard-built-a-dollar400m-brand-by-banking-on-the-everywoman-whats-next#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
+[![The It-Kids of the Philippines](https://assets.vogue.com/photos/6aeb2fbde8f9c5c3db21507d/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-it-kids-of-the-philippines#intcid=39084da9-d50b-4b01-83ec-978415493638)
 
-Companies
+Fashion
 
-[Veronica Beard Built a $400m Brand By Banking on the Everywoman. What’s Next?](https://www.vogue.com/article/veronica-beard-built-a-dollar400m-brand-by-banking-on-the-everywoman-whats-next#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
+[The It-Kids of the Philippines](https://www.vogue.com/article/the-it-kids-of-the-philippines#intcid=39084da9-d50b-4b01-83ec-978415493638)
 
 By Madeleine Schulz
-
-[![Shanghai Designer Mark Gong’s Million-Dollar Moment](https://assets.vogue.com/photos/6ad20430c09ed190fefd3a16/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/shanghai-designer-mark-gongs-million-dollar-moment#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
-
-Fashion
-
-[Shanghai Designer Mark Gong’s Million-Dollar Moment](https://www.vogue.com/article/shanghai-designer-mark-gongs-million-dollar-moment#intcid=edf4a4c6-fbea-4b5e-b3d6-4603e20f6f39)
-
-By Ashley Ogawa Clarke

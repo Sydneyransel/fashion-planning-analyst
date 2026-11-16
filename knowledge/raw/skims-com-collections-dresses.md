@@ -2,7 +2,7 @@
 url: https://skims.com/collections/dresses
 source_type: skims.com
 title: SKIMS | SKIMS
-scraped_at: 2026-11-09T14:47:38.654784+00:00
+scraped_at: 2026-11-16T14:22:59.077142+00:00
 ---
 
 [Skip to main content](https://skims.com/collections/dresses#main-content)
@@ -78,125 +78,13 @@ Shop Best Sellers
 
 ## EXPLORE MORE
 
-[![SKIMS SLEEP LONG SLEEVE BUTTON UP SET | BRICK FROSTY CABIN](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13583W-BKFN-FLT-T-COMPOSITE_grande.jpg?v=1792879559&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin "SKIMS SLEEP LONG SLEEVE BUTTON UP SET | BRICK FROSTY CABIN")
+[![LIGHTWEIGHT COTTON POINTELLE LACE THONG | BUFF MINI MONTGOMERY CHECK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-8495W-BFFM-FLT_grande.jpg?v=1792617453&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check "LIGHTWEIGHT COTTON POINTELLE LACE THONG | BUFF MINI MONTGOMERY CHECK")
 
-[SKIMS SLEEP\\
+[LIGHTWEIGHT COTTON\\
 \\
-**LONG SLEEVE BUTTON UP SET**\\
+**POINTELLE LACE THONG**\\
 \\
-$98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
-
-Color
-
-brick frosty cabin
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY LACE TRIANGLE CAMI AND BOY SHORT SET | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-SET-9793W-ONX-FLT_grande.jpg?v=1773088674&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-onyx "FITS EVERYBODY LACE TRIANGLE CAMI AND BOY SHORT SET | ONYX")
-
-[FITS EVERYBODY LACE\\
-\\
-**TRIANGLE CAMI AND BOY SHORT SET**\\
-\\
-$74](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-onyx)
-
-Color
-
-onyx
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON JERSEY SCOOP NECK CAMI | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-TNK-10901W-SOT-FLT_281_29_grande.jpg?v=1767136374&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-scoop-neck-cami-soot "COTTON JERSEY SCOOP NECK CAMI | SOOT")
-
-[COTTON JERSEY\\
-\\
-**SCOOP NECK CAMI**\\
-\\
-$48$33](https://skims.com/products/cotton-jersey-scoop-neck-cami-soot)
-
-Color
-
-soot
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY LACE UNLINED SCOOP BRA | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BA-DEM-9062-ESP-FLT_13f108b6-f327-43a8-b915-ed6b42871c09_grande.jpg?v=1787343636&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-espresso "FITS EVERYBODY LACE UNLINED SCOOP BRA | ESPRESSO")
-
-[FITS EVERYBODY LACE\\
-\\
-**UNLINED SCOOP BRA**\\
-\\
-$54](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-espresso)
-
-Color
-
-espresso
-
-Select Band Size
-
-Select Band Size
-
-Select Cup Size
-
-Select Cup Size
-
-Add to Bag
-
-[![TEDDY BOXY ZIP UP JACKET | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-SCL-12927W-ESP-FLT_7290654b-7706-4950-881c-c44b85ea67a7_grande.jpg?v=1791227214&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/teddy-boxy-zip-up-jacket-espresso "TEDDY BOXY ZIP UP JACKET | ESPRESSO")
-
-[TEDDY\\
-\\
-**BOXY ZIP UP JACKET**\\
-\\
-$168](https://skims.com/products/teddy-boxy-zip-up-jacket-espresso)
-
-Color
-
-espresso
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON FLEECE HOODIE | HALITE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-PL-PLO-8365W-HLT-FLT_grande.jpg?v=1767136359&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-hoodie-halite "COTTON FLEECE HOODIE | HALITE")
-
-[COTTON FLEECE\\
-\\
-**HOODIE**\\
-\\
-$98$68](https://skims.com/products/cotton-fleece-hoodie-halite)
-
-Color
-
-halite
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON POPLIN MENS LOGO BAND BOXER | BUFF MINI MONTGOMERY CHECK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BOXER-BX-BXS-8849M-UFFM-FLT_cf4a7469-c09b-40c2-9ed4-eb8c22f32285_grande.jpg?v=1792878475&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-poplin-mens-logo-band-boxer-buff-mini-montgomery-check "COTTON POPLIN MENS LOGO BAND BOXER | BUFF MINI MONTGOMERY CHECK")
-
-[COTTON POPLIN\\
-\\
-**MENS LOGO BAND BOXER**\\
-\\
-$28](https://skims.com/products/cotton-poplin-mens-logo-band-boxer-buff-mini-montgomery-check)
+$14](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
 
 Color
 
@@ -208,13 +96,107 @@ Select Size
 
 Add to Bag
 
-[![COTTON JERSEY T-SHIRT | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0638-SOT-FLT_337890eb-b813-4d8c-b4fd-b94fb1ae7e59_grande.jpg?v=1767136369&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-t-shirt-soot "COTTON JERSEY T-SHIRT | SOOT")
+[![FITS EVERYBODY LACE SCOOP BRALETTE | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-2690-ONX_219d1370-2212-40d1-a169-928b12961a2b_grande.jpg?v=1705537516&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-scoop-bralette-onyx "FITS EVERYBODY LACE SCOOP BRALETTE | ONYX")
 
-[COTTON JERSEY\\
+[FITS EVERYBODY LACE\\
 \\
-**T-SHIRT**\\
+**SCOOP BRALETTE**\\
 \\
-$48](https://skims.com/products/cotton-jersey-t-shirt-soot)
+$38](https://skims.com/products/fits-everybody-lace-scoop-bralette-onyx)
+
+Color
+
+onyx
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![NikeSKIMS FOOTWEAR RIFT SATIN | BLACK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-NIKE-IQ7158-OBS-1_grande.jpg?v=1769303619&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/nikeskims-footwear-rift-satin-black "NikeSKIMS FOOTWEAR RIFT SATIN | BLACK")
+
+[NikeSKIMS FOOTWEAR\\
+\\
+**RIFT SATIN**\\
+\\
+$160](https://skims.com/products/nikeskims-footwear-rift-satin-black)
+
+Color
+
+black
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![FITS EVERYBODY T-SHIRT BRA | JASPER](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-2294-JSP_grande.jpg?v=1711846921&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-t-shirt-bra-jasper "FITS EVERYBODY T-SHIRT BRA | JASPER")
+
+[FITS EVERYBODY\\
+\\
+**T-SHIRT BRA**\\
+\\
+$54](https://skims.com/products/fits-everybody-t-shirt-bra-jasper)
+
+Color
+
+jasper
+
+Select Band Size
+
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
+
+Add to Bag
+
+[![LIGHTWEIGHT COTTON LOGO PICOT STRING BIKINI | CAFE ARGYLE PRINT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BK-BIK-5960W-CAP-FLT_grande.jpg?v=1785776634&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-logo-picot-string-bikini-cafe-argyle-print "LIGHTWEIGHT COTTON LOGO PICOT STRING BIKINI | CAFE ARGYLE PRINT")
+
+[LIGHTWEIGHT COTTON\\
+\\
+**LOGO PICOT STRING BIKINI**\\
+\\
+$14$7](https://skims.com/products/lightweight-cotton-logo-picot-string-bikini-cafe-argyle-print)
+
+Color
+
+cafe argyle print
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SOFT LOUNGE SLEEP SET | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13587W-CBM-Composite-FLT_grande.jpg?v=1792781257&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/soft-lounge-sleep-set-cherry-blossom "SOFT LOUNGE SLEEP SET | CHERRY BLOSSOM")
+
+[SOFT LOUNGE\\
+\\
+**SLEEP SET**\\
+\\
+$128](https://skims.com/products/soft-lounge-sleep-set-cherry-blossom)
+
+Color
+
+cherry blossom
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![COTTON RIB HENLEY LONG SLEEVE | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13400W-SOT-FLT_bfdd4252-d11a-4f31-910b-e334a32ff6be_grande.jpg?v=1787781745&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-henley-long-sleeve-soot "COTTON RIB HENLEY LONG SLEEVE | SOOT")
+
+[COTTON RIB\\
+\\
+**HENLEY LONG SLEEVE**\\
+\\
+$64](https://skims.com/products/cotton-rib-henley-long-sleeve-soot)
 
 Color
 
@@ -226,17 +208,39 @@ Select Size
 
 Add to Bag
 
-[![COTTON JERSEY TUBE TOP | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-TUB-9645W-SOT-FLT_433faa66-a57c-483f-a2a2-be5059010428_grande.jpg?v=1775253208&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-tube-top-soot "COTTON JERSEY TUBE TOP | SOOT")
+[![FITS EVERYBODY PUSH-UP BRA | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-2295-SND_cbda8796-6404-4dc1-917f-7d2ae970de3b_grande.jpg?v=1682637438&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-push-up-bra-cherry-blossom "FITS EVERYBODY PUSH-UP BRA | CHERRY BLOSSOM")
 
-[COTTON JERSEY\\
+[FITS EVERYBODY\\
 \\
-**TUBE TOP**\\
+**PUSH-UP BRA**\\
 \\
-$48$33](https://skims.com/products/cotton-jersey-tube-top-soot)
+$58](https://skims.com/products/fits-everybody-push-up-bra-cherry-blossom)
 
 Color
 
-soot
+cherry blossom
+
+Select Band Size
+
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
+
+Add to Bag
+
+[![COTTON FLEECE LOGO STRAIGHT LEG PANT | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-ESP-FLT_grande.jpg?v=1789604682&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso "COTTON FLEECE LOGO STRAIGHT LEG PANT | ESPRESSO")
+
+[COTTON FLEECE\\
+\\
+**LOGO STRAIGHT LEG PANT**\\
+\\
+$88](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso)
+
+Color
+
+espresso
 
 Select Size
 
@@ -244,13 +248,13 @@ Select Size
 
 Add to Bag
 
-[![SKIMS BODY UNLINED PLUNGE THONG BODYSUIT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BODYSUIT-BD-THG-3286-ONX_b4ff4bcf-9b9a-4670-b1db-4dd5bd1dc042_grande.jpg?v=1753895259&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx "SKIMS BODY UNLINED PLUNGE THONG BODYSUIT | ONYX")
+[![SOFT LOUNGE LONG SLIP DRESS | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-LOUNGEWEAR-AP-DRS-0596-ONX-FL_grande.jpg?v=1708554715&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/soft-lounge-long-slip-dress-onyx "SOFT LOUNGE LONG SLIP DRESS | ONYX")
 
-[SKIMS BODY\\
+[SOFT LOUNGE\\
 \\
-**UNLINED PLUNGE THONG BODYSUIT**\\
+**LONG SLIP DRESS**\\
 \\
-$88](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
+$88](https://skims.com/products/soft-lounge-long-slip-dress-onyx)
 
 Color
 

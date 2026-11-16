@@ -2,7 +2,7 @@
 url: https://skims.com/collections/underwear
 source_type: skims.com
 title: Women's Underwear | SKIMS
-scraped_at: 2026-11-09T14:47:44.286997+00:00
+scraped_at: 2026-11-16T14:23:00.842348+00:00
 ---
 
 [Skip to main content](https://skims.com/collections/underwear#main-content)
@@ -88,6 +88,22 @@ $14\\
 \\
 5 for $35](https://skims.com/products/lightweight-cotton-lace-thong-soot)
 
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/TH-THG-8495W-BFFM-DA-SKIMS-PANTY_0040-FR.webp?v=1792617180&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-8495W-BFFM-FLT.jpg?v=1792617453&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
+
+[View POINTELLE LACE THONG](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
+
+[View POINTELLE LACE THONG](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
+
+[new color\\
+\\
+**LIGHTWEIGHT COTTON**  **pointelle lace thong**\\
+\\
+$14\\
+\\
+5 for $35](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
+
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-2028-ONX-GD-SKIMS-PANTY_0007-FR.jpg?v=1741222543&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-thong-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-THG-0028-ONX-FL.jpg?v=1697138190&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-thong-onyx)
@@ -109,24 +125,6 @@ $14\\
 $20\\
 \\
 3 for $39](https://skims.com/products/fits-everybody-thong-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/TH-THG-8495W-BFFM-DA-SKIMS-PANTY_0040-FR.webp?v=1792617180&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-8495W-BFFM-FLT.jpg?v=1792617453&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
-
-[View POINTELLE LACE THONG](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
-
-[View POINTELLE LACE THONG](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
-
-[View POINTELLE LACE THONG](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
-
-[new color\\
-\\
-**LIGHTWEIGHT COTTON**  **pointelle lace thong**\\
-\\
-$14\\
-\\
-5 for $35](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/UN-THG-11112W-STT-UC-SKIMS-PANTY_0005-FR_c55d53f0-4f0c-4442-b816-976b7140fa7f.webp?v=1783734500&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-string-thong-soot-tonal)
 
@@ -166,6 +164,36 @@ $14\\
 \\
 5 for $35](https://skims.com/products/lightweight-cotton-lace-thong-cherry-blossom)
 
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BR-BRF-8499W-STT-UC-SKIMS-PANTY_0032-FR.webp?v=1783727843&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BR-BRF-8499W-SOT.jpg?v=1768612703&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
+
+[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
+
+[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
+
+[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
+
+[Best Seller\\
+\\
+**LIGHTWEIGHT COTTON**  **pointelle lace brief**\\
+\\
+$14\\
+\\
+5 for $35](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/image_48_8313d151-3efb-44b6-9c0e-96cae2b46307.png?v=1792700951&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.45&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/TH-THG-8495W-STT-MB-SKIMS-PANTY_0127-FR_11212757-254a-4d0c-aecf-ef41d45db5c6.webp?v=1792700951&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
+
+[View POINTELLE LACE THONG 10-PACK](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
+
+[View POINTELLE LACE THONG 10-PACK](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
+
+[**LIGHTWEIGHT COTTON**  **pointelle lace thong 10-pack**\\
+\\
+$70](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
+
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-9370-DKCQ-DB-SKIMS-PANTY_0010-FR.webp?v=1792617180&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-lace-string-thong-dark-cardinal-quartz-plaid)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-THG-9370-DKCQ-FLT.jpg?v=1792618086&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-lace-string-thong-dark-cardinal-quartz-plaid)
@@ -188,18 +216,6 @@ $20\\
 \\
 3 for $39](https://skims.com/products/fits-everybody-lace-string-thong-dark-cardinal-quartz-plaid)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/image_48_8313d151-3efb-44b6-9c0e-96cae2b46307.png?v=1792700951&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.45&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/TH-THG-8495W-STT-MB-SKIMS-PANTY_0127-FR_11212757-254a-4d0c-aecf-ef41d45db5c6.webp?v=1792700951&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
-
-[View POINTELLE LACE THONG 10-PACK](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
-
-[View POINTELLE LACE THONG 10-PACK](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
-
-[**LIGHTWEIGHT COTTON**  **pointelle lace thong 10-pack**\\
-\\
-$70](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-soot-tonal)
-
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-9357-CNL-DA-SKIMS-PANTY_0028-FR.webp?v=1793383427&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/stretch-lace-dipped-thong-cardinal)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-THG-9357-CDL-FLT.jpg?v=1793383428&auto=format%2Ccompress&q=70)](https://skims.com/products/stretch-lace-dipped-thong-cardinal)
@@ -219,24 +235,6 @@ $70](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-10-pack-
 $20\\
 \\
 3 for $39](https://skims.com/products/stretch-lace-dipped-thong-cardinal)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BR-BRF-8499W-STT-UC-SKIMS-PANTY_0032-FR.webp?v=1783727843&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BR-BRF-8499W-SOT.jpg?v=1768612703&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
-
-[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
-
-[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
-
-[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
-
-[Best Seller\\
-\\
-**LIGHTWEIGHT COTTON**  **pointelle lace brief**\\
-\\
-$14\\
-\\
-5 for $35](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/TH-THG-5958W-SFBD-DB-SKIMS-PANTY_0012-FR.webp?v=1792617170&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-logo-picot-thong-soft-blush-windsor-stripe)
 
@@ -276,46 +274,6 @@ $20\\
 \\
 3 for $39](https://skims.com/products/stretch-lace-butterfly-thong-cardinal)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-9371-ONX-UC-SKIMS-PANTY_0001-BK.webp?v=1785978834&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2683-ONX_642013a9-1145-4417-839c-ca908601608c.jpg?v=1685752456&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[Best Seller\\
-\\
-**FITS EVERYBODY LACE**  **dipped thong**\\
-\\
-$20\\
-\\
-3 for $39](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BOY-9331-BLQ-AD-SKIMS-PANTY_50782-FR.webp?v=1790721961&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BOY-9331-BLQ-FLT-FLT.jpg?v=1790722274&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
-
-[View BOY SHORT](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
-
-[View BOY SHORT](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
-
-[View BOY SHORT](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
-
-[new color\\
-\\
-**FITS EVERYBODY**  **boy short**\\
-\\
-$20\\
-\\
-3 for $39](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
-
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BOY-9331-ONX-OA-SKIMS-PANTY_39463-FR.webp?v=1789764610&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-boy-short-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-BYS-0030-ONX-FL.jpg?v=1620253345&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-boy-short-onyx)
@@ -341,6 +299,28 @@ $20\\
 $20\\
 \\
 3 for $39](https://skims.com/products/fits-everybody-boy-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-9371-ONX-UC-SKIMS-PANTY_0001-BK.webp?v=1785978834&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2683-ONX_642013a9-1145-4417-839c-ca908601608c.jpg?v=1685752456&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[View DIPPED THONG](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[Best Seller\\
+\\
+**FITS EVERYBODY LACE**  **dipped thong**\\
+\\
+$20\\
+\\
+3 for $39](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BOY-9315-DKCQ-DB-SKIMS-PANTY_0002-FR.webp?v=1792617179&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-lace-boy-short-dark-cardinal-quartz-plaid)
 
@@ -382,63 +362,23 @@ $18\\
 \\
 3 for $39](https://skims.com/products/everyday-cotton-thong-airspace-heather)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BIK-9333-BLQ-AD-SKIMS-PANTY_2261-SD.webp?v=1790721959&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BOY-9331-BLQ-AD-SKIMS-PANTY_50782-FR.webp?v=1790721961&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BIK-9333-BLQ-FLT.jpg?v=1790722275&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BOY-9331-BLQ-FLT-FLT.jpg?v=1790722274&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
 
-[View CHEEKY BRIEF](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+[View BOY SHORT](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
 
-[View CHEEKY BRIEF](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+[View BOY SHORT](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
 
-[View CHEEKY BRIEF](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+[View BOY SHORT](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
 
 [new color\\
 \\
-**FITS EVERYBODY**  **cheeky brief**\\
+**FITS EVERYBODY**  **boy short**\\
 \\
 $20\\
 \\
-3 for $39](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BOY-9313-CNL-DA-SKIMS-PANTY_0007-FR.webp?v=1793304568&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/stretch-lace-boy-short-cardinal)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BOY-9313-CDL-FLT.jpg?v=1793304569&auto=format%2Ccompress&q=70)](https://skims.com/products/stretch-lace-boy-short-cardinal)
-
-[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
-
-[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
-
-[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
-
-[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
-
-[new color\\
-\\
-**STRETCH LACE**  **boy short**\\
-\\
-$20\\
-\\
-3 for $39](https://skims.com/products/stretch-lace-boy-short-cardinal)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BY-BOY-5961W-HOPI-DD-SKIMS-PANTY_52819-FR.webp?v=1792617180&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-lace-boy-short-hot-pink-mini-gift-bows)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BY-BOY-5961W-HOPI-FLT.jpg?v=1792617577&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-lace-boy-short-hot-pink-mini-gift-bows)
-
-[View LACE BOY SHORT](https://skims.com/products/lightweight-cotton-lace-boy-short-hot-pink-mini-gift-bows)
-
-[View LACE BOY SHORT](https://skims.com/products/lightweight-cotton-lace-boy-short-hot-pink-mini-gift-bows)
-
-[View LACE BOY SHORT](https://skims.com/products/lightweight-cotton-lace-boy-short-hot-pink-mini-gift-bows)
-
-[View LACE BOY SHORT](https://skims.com/products/lightweight-cotton-lace-boy-short-hot-pink-mini-gift-bows)
-
-[new color\\
-\\
-**LIGHTWEIGHT COTTON**  **lace boy short**\\
-\\
-$14\\
-\\
-5 for $35](https://skims.com/products/lightweight-cotton-lace-boy-short-hot-pink-mini-gift-bows)
+3 for $39](https://skims.com/products/fits-everybody-boy-short-blue-quartz)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/UN-THG-10646W-AIHR-DD-SKIMS-PANTY_53266-FR.webp?v=1792799832&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/everyday-cotton-string-thong-airspace-heather)
 
@@ -476,6 +416,26 @@ $14\\
 \\
 5 for $35](https://skims.com/products/lightweight-cotton-lace-boy-short-cardinal-tonal)
 
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BOY-9313-CNL-DA-SKIMS-PANTY_0007-FR.webp?v=1793304568&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/stretch-lace-boy-short-cardinal)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BOY-9313-CDL-FLT.jpg?v=1793304569&auto=format%2Ccompress&q=70)](https://skims.com/products/stretch-lace-boy-short-cardinal)
+
+[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
+
+[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
+
+[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
+
+[View BOY SHORT](https://skims.com/products/stretch-lace-boy-short-cardinal)
+
+[new color\\
+\\
+**STRETCH LACE**  **boy short**\\
+\\
+$20\\
+\\
+3 for $39](https://skims.com/products/stretch-lace-boy-short-cardinal)
+
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-9349-BLQ-AD-SKIMS-PANTY_50736-FR.webp?v=1790721964&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-thong-blue-quartz)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-THG-9349-BLQ-FLT.jpg?v=1790722275&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-thong-blue-quartz)
@@ -493,6 +453,24 @@ $14\\
 $20\\
 \\
 3 for $39](https://skims.com/products/fits-everybody-thong-blue-quartz)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-BIK-9333-BLQ-AD-SKIMS-PANTY_2261-SD.webp?v=1790721959&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BIK-9333-BLQ-FLT.jpg?v=1790722275&auto=format%2Ccompress&q=70)](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+
+[View CHEEKY BRIEF](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+
+[View CHEEKY BRIEF](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+
+[View CHEEKY BRIEF](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
+
+[new color\\
+\\
+**FITS EVERYBODY**  **cheeky brief**\\
+\\
+$20\\
+\\
+3 for $39](https://skims.com/products/fits-everybody-cheeky-brief-blue-quartz)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BR-BRF-9169W-CNL-DA-SKIMS-PANTY_0027-FR.webp?v=1793304923&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/stretch-lace-brief-cardinal)
 
@@ -514,95 +492,99 @@ $20\\
 \\
 3 for $39](https://skims.com/products/stretch-lace-brief-cardinal)
 
-[View More Products](https://skims.com/collections/underwear?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjoxMDI0NzEwMjM2NjA0OSwib2Zmc2V0IjoyM30%3D)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BR-BRF-8499W-BQFC-DD-SKIMS-PANTY_2609-FR.webp?v=1792617173&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-blue-quartz-frosty-cabin)
 
-## WE THINK YOU'D LIKE
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BR-BRF-8499W-BQFC-FLT.jpg?v=1792617450&auto=format%2Ccompress&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-blue-quartz-frosty-cabin)
 
-[![LONG SLIP DRESS](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-LOUNGEWEAR-AP-DRS-0596-ONX-FL_grande.jpg?v=1708554715&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/soft-lounge-long-slip-dress-onyx)
+[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-blue-quartz-frosty-cabin)
 
-[Best Seller\\
-\\
-**SOFT LOUNGE**  **long slip dress**\\
-\\
-$88](https://skims.com/products/soft-lounge-long-slip-dress-onyx)
+[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-blue-quartz-frosty-cabin)
 
-[![BRIEF BODYSUIT](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BD-BRF-3370-ONX_grande.jpg?v=1742584261&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/seamless-sculpt-brief-bodysuit-onyx)
+[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-blue-quartz-frosty-cabin)
 
-[Best Seller\\
-\\
-**SEAMLESS SCULPT**  **brief bodysuit** \\
-\\
-Strong\\
-\\
-$78\\
-\\
-2 for 30% off](https://skims.com/products/seamless-sculpt-brief-bodysuit-onyx)
+[View POINTELLE LACE BRIEF](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-blue-quartz-frosty-cabin)
 
-[![TEARDROP PUSH-UP BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-1881-CLY_d367fbfd-1b41-43ab-802e-592ed06a79dc_grande.jpg?v=1752524627&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-clay)
-
-[Best Seller\\
+[New\\
 \\
-**SKIMS ULTIMATE**  **teardrop push-up bra**\\
-\\
-$64](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-clay)
-
-[![LOGO PICOT THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5958W-STT-FLT_grande.jpg?v=1739556586&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-logo-picot-thong-soot)
-
-[Best Seller\\
-\\
-**LIGHTWEIGHT COTTON**  **logo picot thong**\\
+**LIGHTWEIGHT COTTON**  **pointelle lace brief**\\
 \\
 $14\\
 \\
-5 for $35](https://skims.com/products/lightweight-cotton-logo-picot-thong-soot)
+5 for $35](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-blue-quartz-frosty-cabin)
 
-[![CAMI BODYSUIT](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BODYSUIT-BD-THG-2693-ONX_409519b7-d28c-4d64-af0b-6f2d41dc9b09_grande.jpg?v=1685752452&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-cami-bodysuit-onyx)
+[View More Products](https://skims.com/collections/underwear?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjoxMDI0NzA3NDYxMTU1Mywib2Zmc2V0IjoyM30%3D)
 
-[Best Seller\\
+## WE THINK YOU'D LIKE
+
+[![BOXER](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-HWS-0042-CMB_grande.jpg?v=1767132247&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-boxer-cherry-blossom)
+
+[**COTTON RIB**  **boxer**\\
 \\
-**FITS EVERYBODY LACE**  **cami bodysuit**\\
-\\
-$64](https://skims.com/products/fits-everybody-lace-cami-bodysuit-onyx)
+$38$26](https://skims.com/products/cotton-rib-boxer-cherry-blossom)
 
-[![BALCONETTE BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BL-BAL-8709W-ONX-FLT_grande.jpg?v=1776442263&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-balconette-bra-onyx)
-
-[**FITS EVERYBODY**  **balconette bra**\\
-\\
-$54](https://skims.com/products/fits-everybody-balconette-bra-onyx)
-
-[![BALCONETTE PUSH-UP BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BA-BAL-5486W-CLY-FLT_grande.jpg?v=1739333853&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-ultimate-balconette-push-up-bra-clay)
+[![T-SHIRT DEMI BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BRA-BR-WRL-1889-CLY_grande.jpg?v=1753903103&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/wireless-form-t-shirt-demi-bra-clay)
 
 [Best Seller\\
 \\
-**SKIMS ULTIMATE**  **balconette push-up bra**\\
+**WIRELESS FORM**  **t-shirt demi bra**\\
 \\
-$64](https://skims.com/products/skims-ultimate-balconette-push-up-bra-clay)
+$48](https://skims.com/products/wireless-form-t-shirt-demi-bra-clay)
 
-[![SCOOP BRALETTE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-2690-ONX_219d1370-2212-40d1-a169-928b12961a2b_grande.jpg?v=1705537516&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-scoop-bralette-onyx)
+[![T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0638-CUR-FLT_fbedd90b-d4b9-4502-86cb-e4af28180c49_grande.jpg?v=1787781730&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-jersey-t-shirt-currant)
 
-[Best Seller\\
+[**COTTON JERSEY**  **t-shirt**\\
 \\
-**FITS EVERYBODY LACE**  **scoop bralette**\\
-\\
-$38](https://skims.com/products/fits-everybody-lace-scoop-bralette-onyx)
+$48](https://skims.com/products/cotton-jersey-t-shirt-currant)
 
-[![DIPPED THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2683-ONX_642013a9-1145-4417-839c-ca908601608c_grande.jpg?v=1685752456&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+[![LOGO BANDED PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-PNT-12850W-UFFM-FLT_grande.jpg?v=1792801717&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/flannel-sleep-logo-banded-pant-buff-montgomery-check)
 
-[Best Seller\\
+[New\\
 \\
-**FITS EVERYBODY LACE**  **dipped thong**\\
+**FLANNEL SLEEP**  **logo banded pant**\\
 \\
-$20\\
-\\
-3 for $39](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+$68](https://skims.com/products/flannel-sleep-logo-banded-pant-buff-montgomery-check)
 
-[![STRING THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2684-ONX_00fa50ec-f718-4a4d-9191-cec3206775ed_grande.jpg?v=1685752457&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-string-thong-onyx)
+[![LONG SLEEVE BUTTON UP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13583W-BKFN-FLT-T-COMPOSITE_grande.jpg?v=1792879559&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
 
-[**FITS EVERYBODY LACE**  **string thong**\\
+[new color\\
 \\
-$20\\
+**SKIMS SLEEP**  **long sleeve button up set**\\
 \\
-3 for $39](https://skims.com/products/fits-everybody-lace-string-thong-onyx)
+$98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
+
+[![MENS 5" BOXER BRIEF 3-PACK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-UNDERWEAR-BO-BBR-5630M-DSM-COMPOSITE_1_grande.jpg?v=1730866856&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-stretch-mens-5-inch-boxer-brief-3-pack-desert-multi)
+
+[**SKIMS STRETCH**  **mens 5" boxer brief 3-pack**\\
+\\
+$54](https://skims.com/products/skims-stretch-mens-5-inch-boxer-brief-3-pack-desert-multi)
+
+[![MID RISE LEGGING](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-12268W-MRT-FLT_grande.jpg?v=1792803415&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-mid-rise-legging-merlot)
+
+[new color\\
+\\
+**COTTON RIB**  **mid rise legging**\\
+\\
+$64](https://skims.com/products/cotton-rib-mid-rise-legging-merlot)
+
+[![CREWNECK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGWEAR-TP-LSL-13021W-CUR_grande.jpg?v=1785537929&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-crewneck-currant-arched-skims-plaid)
+
+[**COTTON FLEECE**  **crewneck**\\
+\\
+$98](https://skims.com/products/cotton-fleece-crewneck-currant-arched-skims-plaid)
+
+[![FLANNEL SLEEP OVERSIZED PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-PNT-10136W-IMP-FLT_grande.jpg?v=1785744256&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/flannel-sleep-oversized-pant-iris-mica-plaid)
+
+[**flannel sleep oversized pant**\\
+\\
+$58$40](https://skims.com/products/flannel-sleep-oversized-pant-iris-mica-plaid)
+
+[![HENLEY AND LEGGING SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-12845W-SRIB-FA-SKIMS-LOUNGEWEAR_1033-FR.webp?v=1792782525&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/logo-plush-pointelle-henley-and-legging-set-snow-ribbon-lights)
+
+[New\\
+\\
+**LOGO PLUSH POINTELLE**  **henley and legging set**\\
+\\
+$128](https://skims.com/products/logo-plush-pointelle-henley-and-legging-set-snow-ribbon-lights)
 
 ![SKIMS UNDERWEAR](https://skims-sanity.imgix.net/images/hfqi0zm0/production/75b8e32897be6d1f823897623aedffd21c04f34e-800x470.jpg?auto=format&q=70&ixlib=react-9.11.0)
 
@@ -697,96 +679,6 @@ Shop Best Sellers
 
 ## EXPLORE MORE
 
-[![SKIMS SLEEP LACE CAMI AND PANT SLEEP SET | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13567W-MRT-FLT-B-COMPOSITE_grande.jpg?v=1792880210&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot "SKIMS SLEEP LACE CAMI AND PANT SLEEP SET | MERLOT")
-
-[SKIMS SLEEP\\
-\\
-**LACE CAMI AND PANT SLEEP SET**\\
-\\
-$98](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-Color
-
-merlot
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY THONG | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-THG-0028-ONX-FL_grande.jpg?v=1697138190&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-thong-onyx "FITS EVERYBODY THONG | ONYX")
-
-[FITS EVERYBODY\\
-\\
-**THONG**\\
-\\
-$20](https://skims.com/products/fits-everybody-thong-onyx)
-
-Color
-
-onyx
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON RIB LEGGING | SOOT CONTRAST](https://skims.imgix.net/s/files/1/0259/5448/4284/files/LG-BTM-13563W-SCNT-DB-SKIMS-LOUNGEWEAR_0028-FR.webp?v=1791845404&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-legging-soot-contrast "COTTON RIB LEGGING | SOOT CONTRAST")
-
-[COTTON RIB\\
-\\
-**LEGGING**\\
-\\
-$64](https://skims.com/products/cotton-rib-legging-soot-contrast)
-
-Color
-
-soot contrast
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON RIB TANK | MARBLE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TNK-0038-MBL_1fd02f30-7b19-4367-90f6-5b452d75c439_grande.jpg?v=1690313907&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-tank-marble "COTTON RIB TANK | MARBLE")
-
-[COTTON RIB\\
-\\
-**TANK**\\
-\\
-$38](https://skims.com/products/cotton-rib-tank-marble)
-
-Color
-
-marble
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON RIB HENLEY LONG SLEEVE | FOG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13400W-FOG-FLT_grande.jpg?v=1791924652&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-henley-long-sleeve-fog "COTTON RIB HENLEY LONG SLEEVE | FOG")
-
-[COTTON RIB\\
-\\
-**HENLEY LONG SLEEVE**\\
-\\
-$64](https://skims.com/products/cotton-rib-henley-long-sleeve-fog)
-
-Color
-
-fog
-
-Select Size
-
-Select Size
-
-Add to Bag
-
 [![SKIMS SLEEP LONG SLEEVE BUTTON UP SET | BRICK FROSTY CABIN](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13583W-BKFN-FLT-T-COMPOSITE_grande.jpg?v=1792879559&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin "SKIMS SLEEP LONG SLEEVE BUTTON UP SET | BRICK FROSTY CABIN")
 
 [SKIMS SLEEP\\
@@ -805,17 +697,71 @@ Select Size
 
 Add to Bag
 
-[![COTTON FLEECE LOGO STRAIGHT LEG PANT | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-ESP-FLT_grande.jpg?v=1789604682&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso "COTTON FLEECE LOGO STRAIGHT LEG PANT | ESPRESSO")
+[![LIGHTWEIGHT COTTON LACE THONG | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5957W-STT-FLT_grande.jpg?v=1739556086&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-lace-thong-soot "LIGHTWEIGHT COTTON LACE THONG | SOOT")
 
-[COTTON FLEECE\\
+[LIGHTWEIGHT COTTON\\
 \\
-**LOGO STRAIGHT LEG PANT**\\
+**LACE THONG**\\
 \\
-$88](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso)
+$14](https://skims.com/products/lightweight-cotton-lace-thong-soot)
 
 Color
 
-espresso
+soot
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SKIMS SLEEP SHORT SLEEVE BUTTON UP SET | BRICK FROSTY CABIN](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-SST-5750W-BKFN-FLT_COMPOSITE_grande.jpg?v=1792787957&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-sleep-short-sleeve-button-up-set-brick-frosty-cabin "SKIMS SLEEP SHORT SLEEVE BUTTON UP SET | BRICK FROSTY CABIN")
+
+[SKIMS SLEEP\\
+\\
+**SHORT SLEEVE BUTTON UP SET**\\
+\\
+$88](https://skims.com/products/skims-sleep-short-sleeve-button-up-set-brick-frosty-cabin)
+
+Color
+
+brick frosty cabin
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![WAFFLE CAMI AND PANT SLEEP SET | SUGAR RED CRYSTAL FAIRISLE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-12855W-SRCY-FLT-TOP_Composite_grande.jpg?v=1793039012&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/waffle-cami-and-pant-sleep-set-sugar-red-crystal-fairisle "WAFFLE CAMI AND PANT SLEEP SET | SUGAR RED CRYSTAL FAIRISLE")
+
+[WAFFLE\\
+\\
+**CAMI AND PANT SLEEP SET**\\
+\\
+$128](https://skims.com/products/waffle-cami-and-pant-sleep-set-sugar-red-crystal-fairisle)
+
+Color
+
+sugar red crystal fairisle
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![EVERYDAY COTTON BOY SHORT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-BOY-10650W-ONX-FLT_6b22fba8-16f0-4bbb-b530-8abe534a2527_grande.jpg?v=1774284944&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/everyday-cotton-boy-short-onyx "EVERYDAY COTTON BOY SHORT | ONYX")
+
+[EVERYDAY COTTON\\
+\\
+**BOY SHORT**\\
+\\
+$20](https://skims.com/products/everyday-cotton-boy-short-onyx)
+
+Color
+
+onyx
 
 Select Size
 
@@ -845,17 +791,17 @@ Select Cup Size
 
 Add to Bag
 
-[![LIGHTWEIGHT COTTON LACE THONG | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5957W-STT-FLT_grande.jpg?v=1739556086&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-lace-thong-soot "LIGHTWEIGHT COTTON LACE THONG | SOOT")
+[![FITS EVERYBODY LACE TRIANGLE CAMI AND BOY SHORT SET | BUBBLE GUM TONAL](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SET-ST-SET-9793W-BGT-FLT_282_29_grande.jpg?v=1774392495&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-bubble-gum-tonal "FITS EVERYBODY LACE TRIANGLE CAMI AND BOY SHORT SET | BUBBLE GUM TONAL")
 
-[LIGHTWEIGHT COTTON\\
+[FITS EVERYBODY LACE\\
 \\
-**LACE THONG**\\
+**TRIANGLE CAMI AND BOY SHORT SET**\\
 \\
-$14](https://skims.com/products/lightweight-cotton-lace-thong-soot)
+$74](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-bubble-gum-tonal)
 
 Color
 
-soot
+bubble gum tonal
 
 Select Size
 
@@ -863,17 +809,53 @@ Select Size
 
 Add to Bag
 
-[![SKIMS COTTON MENS 5" BOXER BRIEF 3-PACK | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BOXER-BO-BBR-5303M-ONX_COMPOSITE_e87fc299-f789-4732-966d-bbf85fa4b6e5_grande.jpg?v=1730860559&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-cotton-mens-5-inch-boxer-brief-3-pack-onyx "SKIMS COTTON MENS 5\" BOXER BRIEF 3-PACK | ONYX")
+[![COTTON RIB TANK | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TNK-0038-CMB_grande.jpg?v=1767132298&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-tank-cherry-blossom "COTTON RIB TANK | CHERRY BLOSSOM")
 
-[SKIMS COTTON\\
+[COTTON RIB\\
 \\
-**MENS 5" BOXER BRIEF 3-PACK**\\
+**TANK**\\
 \\
-$48](https://skims.com/products/skims-cotton-mens-5-inch-boxer-brief-3-pack-onyx)
+$38$26](https://skims.com/products/cotton-rib-tank-cherry-blossom)
 
 Color
 
-onyx
+cherry blossom
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SKIMS STRETCH MENS 5" BOXER BRIEF 3-PACK | DESERT MULTI](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-UNDERWEAR-BO-BBR-5630M-DSM-COMPOSITE_1_grande.jpg?v=1730866856&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-stretch-mens-5-inch-boxer-brief-3-pack-desert-multi "SKIMS STRETCH MENS 5\" BOXER BRIEF 3-PACK | DESERT MULTI")
+
+[SKIMS STRETCH\\
+\\
+**MENS 5" BOXER BRIEF 3-PACK**\\
+\\
+$54](https://skims.com/products/skims-stretch-mens-5-inch-boxer-brief-3-pack-desert-multi)
+
+Color
+
+desert multi
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![COTTON RIB BOXER | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-HWS-0042-CMB_grande.jpg?v=1767132247&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-boxer-cherry-blossom "COTTON RIB BOXER | CHERRY BLOSSOM")
+
+[COTTON RIB\\
+\\
+**BOXER**\\
+\\
+$38$26](https://skims.com/products/cotton-rib-boxer-cherry-blossom)
+
+Color
+
+cherry blossom
 
 Select Size
 

@@ -2,7 +2,7 @@
 url: https://skims.com/collections/loungewear
 source_type: skims.com
 title: Women's Loungewear | SKIMS
-scraped_at: 2026-11-09T14:47:34.174604+00:00
+scraped_at: 2026-11-16T14:22:54.849702+00:00
 ---
 
 [Skip to main content](https://skims.com/collections/loungewear#main-content)
@@ -91,30 +91,6 @@ $68](https://skims.com/products/flannel-sleep-logo-banded-pant-buff-montgomery-c
 **COTTON JERSEY**  **long sleeve t-shirt**\\
 \\
 $58](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-merlot)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-13588W-DKCQ-FE-SKIMS-LOUNGEWEAR_0016-FR.webp?v=1792781926&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13588W-DKCQ-FLT-B-COMPOSITE.jpg?v=1792805389&auto=format%2Ccompress&q=70)](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[View LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[View LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[View LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[View LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[View LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[View LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[View LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
-
-[New\\
-\\
-**FLANNEL SLEEP**  **long sleeve and pant sleep set**\\
-\\
-$98](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-dark-cardinal-quartz-plaid)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/TP-SCL-14070W-MRT-FA-SKIMS-LOUNGEWEAR_54366-FR.webp?v=1792784465&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/cotton-fleece-logo-zip-up-hoodie-merlot)
 
@@ -240,28 +216,6 @@ $88](https://skims.com/products/cotton-fleece-logo-crewneck-merlot)
 \\
 $88](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-merlot)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-13567W-MRT-FE-SKIMS-LOUNGEWEAR_0008-FR.webp?v=1792782967&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13567W-MRT-FLT-B-COMPOSITE.jpg?v=1792880210&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
-[New\\
-\\
-**SKIMS SLEEP**  **lace cami and pant sleep set**\\
-\\
-$98](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
-
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-13588W-UFFM-FF-SKIMS-LOUNGEWEAR_0018-FR.webp?v=1792781927&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-buff-montgomery-check)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13588W-UFFM-FLT-COMPOSITE.jpg?v=1792805394&auto=format%2Ccompress&q=70)](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-buff-montgomery-check)
@@ -285,6 +239,28 @@ $98](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
 **FLANNEL SLEEP**  **long sleeve and pant sleep set**\\
 \\
 $98](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-buff-montgomery-check)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-13567W-MRT-FE-SKIMS-LOUNGEWEAR_0008-FR.webp?v=1792782967&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13567W-MRT-FLT-B-COMPOSITE.jpg?v=1792880210&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[View LACE CAMI AND PANT SLEEP SET](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
+
+[New\\
+\\
+**SKIMS SLEEP**  **lace cami and pant sleep set**\\
+\\
+$98](https://skims.com/products/skims-sleep-lace-cami-and-pant-sleep-set-merlot)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/AP-PNT-0715-MRT-FB-SKIMS-LOUNGEWEAR_0887-FR.webp?v=1792784497&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/cotton-jersey-foldover-pant-merlot)
 
@@ -326,6 +302,30 @@ $68](https://skims.com/products/cotton-jersey-foldover-pant-merlot)
 \\
 $88](https://skims.com/products/cotton-fleece-logo-jogger-merlot)
 
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-12870W-MHPL-FA-SKIMS-LOUNGEWEAR_0020-FR.webp?v=1792781924&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-12870W-MHP-FLT-BOTTOM_COMPOSITE.jpg?v=1792805356&auto=format%2Ccompress&q=70)](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
+[New\\
+\\
+**FLANNEL SLEEP**  **oversized long sleeve and pant sleep set**\\
+\\
+$138](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
+
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BT-PNT-14031W-MRT-FF-SKIMS-LOUNGEWEAR_0023-SD.webp?v=1792784463&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/cotton-fleece-logo-double-waistband-pant-merlot)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14031W-MRT-FLT-BTTM-ALT.jpg?v=1793243142&auto=format%2Ccompress&q=70)](https://skims.com/products/cotton-fleece-logo-double-waistband-pant-merlot)
@@ -362,33 +362,13 @@ $98](https://skims.com/products/cotton-fleece-logo-double-waistband-pant-merlot)
 \\
 $64](https://skims.com/products/cotton-rib-mid-rise-legging-merlot)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-12870W-MHPL-FA-SKIMS-LOUNGEWEAR_0020-FR.webp?v=1792781924&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-12870W-MHP-FLT-BOTTOM_COMPOSITE.jpg?v=1792805356&auto=format%2Ccompress&q=70)](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[View OVERSIZED LONG SLEEVE AND PANT SLEEP SET](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[New\\
-\\
-**FLANNEL SLEEP**  **oversized long sleeve and pant sleep set**\\
-\\
-$138](https://skims.com/products/flannel-sleep-oversized-long-sleeve-and-pant-sleep-set-multi-holiday-plaid)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-SHO-13508W-DKCQ-FLT_f4abf3be-a54d-4814-839a-2564e21b2cb9.jpg?v=1793135635&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/flannel-sleep-drawstring-short-dark-cardinal-quartz-plaid)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-13508W-DKCQ-IB-SKIMS-LOUNGEWEAR_0024-FR_1d2647e0-1c6f-4895-a903-b88fc6513148.webp?v=1794597404&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/flannel-sleep-drawstring-short-dark-cardinal-quartz-plaid)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-SHO-13508W-DKCQ-FLT_7204903d-7dc6-4789-a866-23514fd30cea.jpg?v=1793135568&auto=format%2Ccompress&q=70)](https://skims.com/products/flannel-sleep-drawstring-short-dark-cardinal-quartz-plaid)
+
+[View DRAWSTRING SHORT](https://skims.com/products/flannel-sleep-drawstring-short-dark-cardinal-quartz-plaid)
+
+[View DRAWSTRING SHORT](https://skims.com/products/flannel-sleep-drawstring-short-dark-cardinal-quartz-plaid)
 
 [View DRAWSTRING SHORT](https://skims.com/products/flannel-sleep-drawstring-short-dark-cardinal-quartz-plaid)
 
@@ -468,6 +448,22 @@ $158](https://skims.com/products/flannel-sleep-plush-lined-long-robe-onyx-festiv
 \\
 $128](https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-snow-holiday-animal-print)
 
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/AP-TSH-0647-DHG-XB-SKIMS-LOUNGEWEAR_0003-FR_649057b9-53f6-49db-87fd-ce6a1c4e5369.webp?v=1787839117&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-dark-heather-grey)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0647-DHG-FLT.jpg?v=1787781730&auto=format%2Ccompress&q=70)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-dark-heather-grey)
+
+[View LONG SLEEVE T-SHIRT](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-dark-heather-grey)
+
+[View LONG SLEEVE T-SHIRT](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-dark-heather-grey)
+
+[View LONG SLEEVE T-SHIRT](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-dark-heather-grey)
+
+[View LONG SLEEVE T-SHIRT](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-dark-heather-grey)
+
+[**COTTON JERSEY**  **long sleeve t-shirt**\\
+\\
+$58$40](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-dark-heather-grey)
+
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-12855W-OXFD-FA-SKIMS-LOUNGEWEAR_0015_FR_f7ad41b6-0b92-46f2-bc82-15e2fbf2f886.webp?v=1793039040&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/waffle-cami-and-pant-sleep-set-onyx-floral-deer-print)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-12855W-OXFD-FLT-TOP_Composite.jpg?v=1793039040&auto=format%2Ccompress&q=70)](https://skims.com/products/waffle-cami-and-pant-sleep-set-onyx-floral-deer-print)
@@ -506,23 +502,41 @@ $128](https://skims.com/products/waffle-cami-and-pant-sleep-set-onyx-floral-deer
 \\
 $98](https://skims.com/products/cotton-fleece-logo-zip-up-hoodie-espresso)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/TP-LSL-13536W-ONX-BA-SKIMS-LOUNGEWEAR_0021-FR.webp?v=1791236916&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/sweater-knit-logo-zip-up-mock-neck-sweater-onyx-egret)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/AP-TSH-0647-ESP-AB-SKIMS-LOUNGEWEAR_0066-FR.webp?v=1791827381&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-espresso)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOGOSWEATERKNIT-TP-LSL-13536W-ONES-FLT.jpg?v=1791236916&auto=format%2Ccompress&q=70)](https://skims.com/products/sweater-knit-logo-zip-up-mock-neck-sweater-onyx-egret)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0647-ESP-FLT_3f4b1cc6-0fc6-4b59-9401-90a21b3b47fc.jpg?v=1787781730&auto=format%2Ccompress&q=70)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-espresso)
 
-[View LOGO ZIP UP MOCK NECK SWEATER](https://skims.com/products/sweater-knit-logo-zip-up-mock-neck-sweater-onyx-egret)
+[View LONG SLEEVE T-SHIRT](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-espresso)
 
-[View LOGO ZIP UP MOCK NECK SWEATER](https://skims.com/products/sweater-knit-logo-zip-up-mock-neck-sweater-onyx-egret)
+[View LONG SLEEVE T-SHIRT](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-espresso)
 
-[New\\
+[View LONG SLEEVE T-SHIRT](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-espresso)
+
+[Best Seller\\
 \\
-**SWEATER KNIT**  **logo zip up mock neck sweater**\\
+**COTTON JERSEY**  **long sleeve t-shirt**\\
 \\
-$108](https://skims.com/products/sweater-knit-logo-zip-up-mock-neck-sweater-onyx-egret)
+$58](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-espresso)
 
-[View More Products](https://skims.com/collections/loungewear?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjoxMDI0NzEyMzU5OTcxMywib2Zmc2V0IjoyM30%3D)
+[View More Products](https://skims.com/collections/loungewear?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjoxMDI0NzA2NDgxMzkyMSwib2Zmc2V0IjoyM30%3D)
 
 ## WE THINK YOU'D LIKE
+
+[![SCOOP BRALETTE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-BRL-10643W-ONX-FLT_37e4de5d-b2ec-4e7f-b02e-2bfc6ff34142_grande.jpg?v=1774285052&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/everyday-cotton-scoop-bralette-onyx)
+
+[**EVERYDAY COTTON**  **scoop bralette**\\
+\\
+$34](https://skims.com/products/everyday-cotton-scoop-bralette-onyx)
+
+[![THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-THG-10647W-ONX-FLT_de74e74b-0169-4881-a79c-8d9a0cc5dabc_grande.jpg?v=1774284532&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/everyday-cotton-thong-onyx)
+
+[Best Seller\\
+\\
+**EVERYDAY COTTON**  **thong**\\
+\\
+$18\\
+\\
+3 for $39](https://skims.com/products/everyday-cotton-thong-onyx)
 
 [![LOGO PICOT THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5958W-STT-FLT_grande.jpg?v=1739556586&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-logo-picot-thong-soot)
 
@@ -534,29 +548,31 @@ $14\\
 \\
 5 for $35](https://skims.com/products/lightweight-cotton-logo-picot-thong-soot)
 
-[![THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-THG-0028-ONX-FL_grande.jpg?v=1697138190&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-thong-onyx)
+[![SHORT SLEEVE BUTTON UP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-SST-5750W-BKFN-FLT_COMPOSITE_grande.jpg?v=1792787957&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-sleep-short-sleeve-button-up-set-brick-frosty-cabin)
 
-[Best Seller\\
+[new color\\
 \\
-**FITS EVERYBODY**  **thong**\\
+**SKIMS SLEEP**  **short sleeve button up set**\\
+\\
+$88](https://skims.com/products/skims-sleep-short-sleeve-button-up-set-brick-frosty-cabin)
+
+[![DIPPED FRONT THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-9338-ONX-OA-SKIMS-PANTY_39402-FR.webp?v=1789764617&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-dipped-front-thong-onyx)
+
+[**FITS EVERYBODY**  **dipped front thong**\\
 \\
 $20\\
 \\
-3 for $39](https://skims.com/products/fits-everybody-thong-onyx)
+3 for $39](https://skims.com/products/fits-everybody-dipped-front-thong-onyx)
 
-[![SLEEP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-SET-0600-ONX-COMPOSITE_grande.jpg?v=1773095503&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/soft-lounge-sleep-set-onyx)
+[![BOY SHORT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-BOY-10650W-ONX-FLT_6b22fba8-16f0-4bbb-b530-8abe534a2527_grande.jpg?v=1774284944&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/everyday-cotton-boy-short-onyx)
 
-[**SOFT LOUNGE**  **sleep set**\\
+[Best Seller\\
 \\
-$128](https://skims.com/products/soft-lounge-sleep-set-onyx)
-
-[![LACE BOY SHORT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BY-BOY-5961W-STT-FLT_grande.jpg?v=1739556091&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-lace-boy-short-soot)
-
-[**LIGHTWEIGHT COTTON**  **lace boy short**\\
+**EVERYDAY COTTON**  **boy short**\\
 \\
-$14\\
+$20\\
 \\
-5 for $35](https://skims.com/products/lightweight-cotton-lace-boy-short-soot)
+3 for $39](https://skims.com/products/everyday-cotton-boy-short-onyx)
 
 [![LONG SLEEVE T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0647-SOT-FLT_2781d3b4-eded-4093-ba43-0d16b1ad2c56_grande.jpg?v=1767136370&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
 
@@ -566,43 +582,85 @@ $14\\
 \\
 $58](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
 
-[![LONG SLEEVE T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0650-ONX-FL_eff52af7-a691-4535-9651-502207485741_grande.jpg?v=1708556288&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx)
+[![T-SHIRT BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-2294-JSP_grande.jpg?v=1711846921&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-t-shirt-bra-jasper)
+
+[now in AA sizes\\
+\\
+**FITS EVERYBODY**  **t-shirt bra**\\
+\\
+$54](https://skims.com/products/fits-everybody-t-shirt-bra-jasper)
+
+[![MENS LOGO BAND BOXER](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BOXER-BX-BXS-8849M-UFFM-FLT_cf4a7469-c09b-40c2-9ed4-eb8c22f32285_grande.jpg?v=1792878475&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-poplin-mens-logo-band-boxer-buff-mini-montgomery-check)
+
+[new color\\
+\\
+**COTTON POPLIN**  **mens logo band boxer**\\
+\\
+$28](https://skims.com/products/cotton-poplin-mens-logo-band-boxer-buff-mini-montgomery-check)
+
+[![ZIP UP HOODIE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-ZUP-4476-LHG-CLOSED_grande.jpg?v=1735590863&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-zip-up-hoodie-light-heather-grey)
 
 [Best Seller\\
 \\
-**FITS EVERYBODY**  **long sleeve t-shirt**\\
+**COTTON FLEECE**  **zip up hoodie**\\
 \\
-$58](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx)
+$98](https://skims.com/products/cotton-fleece-zip-up-hoodie-light-heather-grey)
 
-[![CHEEKY BRIEF](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-DTH-0029-ONX-FL_grande.jpg?v=1621638101&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-cheeky-brief-onyx)
+[![T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0638-CUR-FLT_fbedd90b-d4b9-4502-86cb-e4af28180c49_grande.jpg?v=1787781730&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-jersey-t-shirt-currant)
+
+[**COTTON JERSEY**  **t-shirt**\\
+\\
+$48](https://skims.com/products/cotton-jersey-t-shirt-currant)
+
+[![LOGO PICOT STRING BIKINI](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BK-BIK-5960W-CAP-FLT_grande.jpg?v=1785776634&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-logo-picot-string-bikini-cafe-argyle-print)
+
+[**LIGHTWEIGHT COTTON**  **logo picot string bikini**\\
+\\
+$14$7](https://skims.com/products/lightweight-cotton-logo-picot-string-bikini-cafe-argyle-print)
+
+[![SQUARE NECK BODYSUIT](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BODYSUIT-BS-SCN-0294-ONX-FL_824c09f6-9876-4bb4-a738-dbb8089db60b_grande.jpg?v=1773087468&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-square-neck-bodysuit-onyx)
 
 [Best Seller\\
 \\
-**FITS EVERYBODY**  **cheeky brief**\\
+**FITS EVERYBODY**  **square neck bodysuit**\\
+\\
+$58](https://skims.com/products/fits-everybody-square-neck-bodysuit-onyx)
+
+[![LONG SLEEVE BUTTON UP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13583W-BKFN-FLT-T-COMPOSITE_grande.jpg?v=1792879559&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
+
+[new color\\
+\\
+**SKIMS SLEEP**  **long sleeve button up set**\\
+\\
+$98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
+
+[![DIPPED THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2683-ONX_642013a9-1145-4417-839c-ca908601608c_grande.jpg?v=1685752456&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
+
+[Best Seller\\
+\\
+**FITS EVERYBODY LACE**  **dipped thong**\\
 \\
 $20\\
 \\
-3 for $39](https://skims.com/products/fits-everybody-cheeky-brief-onyx)
+3 for $39](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
 
-[![LOGO DOUBLE WAISTBAND PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14031W-ONX-FLT_grande.jpg?v=1789604680&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-double-waistband-pant-onyx)
+[![WIDE LACE THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-THG-10655W-BTRT-FLT_grande.jpg?v=1775690011&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-wide-lace-thong-butter-tonal)
 
-[**COTTON FLEECE**  **logo double waistband pant**\\
+[**LIGHTWEIGHT COTTON**  **wide lace thong**\\
 \\
-$98](https://skims.com/products/cotton-fleece-logo-double-waistband-pant-onyx)
+$12$6](https://skims.com/products/lightweight-cotton-wide-lace-thong-butter-tonal)
 
-[![STRING THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-THG-10646W-ONX-FLT_51565f8a-33ca-4eb6-8ff6-27595fe79018_grande.jpg?v=1774285068&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/everyday-cotton-string-thong-onyx)
+[![FURRY TEDDY BEAR SLIPPER](https://skims.imgix.net/s/files/1/0259/5448/4284/files/FW-FTW-13493W-CLY-BA-SKIMS-ACCESSORY_0064-SD.webp?v=1791216229&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/furry-teddy-bear-slipper-clay)
 
-[**EVERYDAY COTTON**  **string thong**\\
+[**furry teddy bear slipper**\\
 \\
-$20\\
-\\
-3 for $39](https://skims.com/products/everyday-cotton-string-thong-onyx)
+$78](https://skims.com/products/furry-teddy-bear-slipper-clay)
 
-[![TRIANGLE CAMI AND BOY SHORT SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-SET-9793W-ONX-FLT_grande.jpg?v=1773088674&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-onyx)
+[![TRIANGLE CAMI AND BOY SHORT SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SET-ST-SET-9793W-BGT-FLT_282_29_grande.jpg?v=1774392495&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-bubble-gum-tonal)
 
 [**FITS EVERYBODY LACE**  **triangle cami and boy short set**\\
 \\
-$74](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-onyx)
+$74](https://skims.com/products/fits-everybody-lace-triangle-cami-and-boy-short-set-bubble-gum-tonal)
 
 ![SKIMS LOUNGEWEAR](https://skims-sanity.imgix.net/images/hfqi0zm0/production/9e267b1b886ea883d4b6807db67054679292bee8-1247x733.webp?auto=format&q=70&ixlib=react-9.11.0)
 
@@ -677,17 +735,17 @@ Shop Best Sellers
 
 ## EXPLORE MORE
 
-[![SHEER MODAL LONG SLEEVE BOATNECK TOP | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-LS-LST-6143W-ONX-FLT_6ad70c83-e744-40d8-bb78-e2aedfdc2057_grande.jpg?v=1775251454&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/sheer-modal-long-sleeve-boatneck-top-onyx "SHEER MODAL LONG SLEEVE BOATNECK TOP | ONYX")
+[![COTTON FLEECE LOGO STRAIGHT LEG PANT | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-ESP-FLT_grande.jpg?v=1789604682&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso "COTTON FLEECE LOGO STRAIGHT LEG PANT | ESPRESSO")
 
-[SHEER MODAL\\
+[COTTON FLEECE\\
 \\
-**LONG SLEEVE BOATNECK TOP**\\
+**LOGO STRAIGHT LEG PANT**\\
 \\
-$74$51](https://skims.com/products/sheer-modal-long-sleeve-boatneck-top-onyx)
+$88](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso)
 
 Color
 
-onyx
+espresso
 
 Select Size
 
@@ -695,17 +753,17 @@ Select Size
 
 Add to Bag
 
-[![FITS EVERYBODY LACE BOY SHORT | BUBBLE GUM TONAL](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-PN-BOY-9315-BGT-FLT_grande.jpg?v=1774392459&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-boy-short-bubble-gum-tonal "FITS EVERYBODY LACE BOY SHORT | BUBBLE GUM TONAL")
+[![LIGHTWEIGHT COTTON LACE THONG | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5957W-STT-FLT_grande.jpg?v=1739556086&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-lace-thong-soot "LIGHTWEIGHT COTTON LACE THONG | SOOT")
 
-[FITS EVERYBODY LACE\\
+[LIGHTWEIGHT COTTON\\
 \\
-**BOY SHORT**\\
+**LACE THONG**\\
 \\
-$20](https://skims.com/products/fits-everybody-lace-boy-short-bubble-gum-tonal)
+$14](https://skims.com/products/lightweight-cotton-lace-thong-soot)
 
 Color
 
-bubble gum tonal
+soot
 
 Select Size
 
@@ -731,17 +789,17 @@ Select Size
 
 Add to Bag
 
-[![EVERYDAY COTTON ULTIMATE TEARDROP PUSH-UP BRA | LIGHT HEATHER GREY](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-PUS-10645W-LHG-FLT_grande.jpg?v=1771368569&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/everyday-cotton-ultimate-teardrop-push-up-bra-light-heather-grey "EVERYDAY COTTON ULTIMATE TEARDROP PUSH-UP BRA | LIGHT HEATHER GREY")
+[![WIRELESS FORM T-SHIRT DEMI BRA | CLAY](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BRA-BR-WRL-1889-CLY_grande.jpg?v=1753903103&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/wireless-form-t-shirt-demi-bra-clay "WIRELESS FORM T-SHIRT DEMI BRA | CLAY")
 
-[EVERYDAY COTTON\\
+[WIRELESS FORM\\
 \\
-**ULTIMATE TEARDROP PUSH-UP BRA**\\
+**T-SHIRT DEMI BRA**\\
 \\
-$64](https://skims.com/products/everyday-cotton-ultimate-teardrop-push-up-bra-light-heather-grey)
+$48](https://skims.com/products/wireless-form-t-shirt-demi-bra-clay)
 
 Color
 
-light heather grey
+clay
 
 Select Band Size
 
@@ -750,6 +808,24 @@ Select Band Size
 Select Cup Size
 
 Select Cup Size
+
+Add to Bag
+
+[![COTTON JERSEY SCOOP NECK CAMI | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-TNK-10901W-SOT-FLT_281_29_grande.jpg?v=1767136374&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-scoop-neck-cami-soot "COTTON JERSEY SCOOP NECK CAMI | SOOT")
+
+[COTTON JERSEY\\
+\\
+**SCOOP NECK CAMI**\\
+\\
+$48$33](https://skims.com/products/cotton-jersey-scoop-neck-cami-soot)
+
+Color
+
+soot
+
+Select Size
+
+Select Size
 
 Add to Bag
 
@@ -764,24 +840,6 @@ $68](https://skims.com/products/cotton-jersey-foldover-pant-espresso)
 Color
 
 espresso
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![SKIMS COTTON MENS 3" BOXER BRIEF 3-PACK | HEATHER MULTI](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BOXER-BO-BTR-5302M-CHK-COMPOSITE-1_a0014373-da55-4fcd-aa93-d5899e89893c_grande.jpg?v=1730861358&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-cotton-mens-3-inch-boxer-brief-3-pack-heather-multi "SKIMS COTTON MENS 3\" BOXER BRIEF 3-PACK | HEATHER MULTI")
-
-[SKIMS COTTON\\
-\\
-**MENS 3" BOXER BRIEF 3-PACK**\\
-\\
-$48](https://skims.com/products/skims-cotton-mens-3-inch-boxer-brief-3-pack-heather-multi)
-
-Color
-
-heather multi
 
 Select Size
 
@@ -807,17 +865,17 @@ Select Size
 
 Add to Bag
 
-[![COTTON FLEECE HOODIE | HALITE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-PL-PLO-8365W-HLT-FLT_grande.jpg?v=1767136359&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-hoodie-halite "COTTON FLEECE HOODIE | HALITE")
+[![LOGO PLUSH POINTELLE HENLEY AND LEGGING SET | SNOW RIBBON LIGHTS](https://skims.imgix.net/s/files/1/0259/5448/4284/files/ST-LON-12845W-SRIB-FA-SKIMS-LOUNGEWEAR_1033-FR.webp?v=1792782525&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/logo-plush-pointelle-henley-and-legging-set-snow-ribbon-lights "LOGO PLUSH POINTELLE HENLEY AND LEGGING SET | SNOW RIBBON LIGHTS")
 
-[COTTON FLEECE\\
+[LOGO PLUSH POINTELLE\\
 \\
-**HOODIE**\\
+**HENLEY AND LEGGING SET**\\
 \\
-$98$68](https://skims.com/products/cotton-fleece-hoodie-halite)
+$128](https://skims.com/products/logo-plush-pointelle-henley-and-legging-set-snow-ribbon-lights)
 
 Color
 
-halite
+snow ribbon lights
 
 Select Size
 
@@ -825,39 +883,47 @@ Select Size
 
 Add to Bag
 
-[![COTTON RIB MID RISE LEGGING | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-12268W-MRT-FLT_grande.jpg?v=1792803415&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-mid-rise-legging-merlot "COTTON RIB MID RISE LEGGING | MERLOT")
+[![FITS EVERYBODY LACE UNLINED SCOOP BRA | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-2689-ONX_66c60781-b2c6-498b-8102-8a5a033cd769_grande.jpg?v=1708555246&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx "FITS EVERYBODY LACE UNLINED SCOOP BRA | ONYX")
 
-[COTTON RIB\\
+[FITS EVERYBODY LACE\\
 \\
-**MID RISE LEGGING**\\
+**UNLINED SCOOP BRA**\\
 \\
-$64](https://skims.com/products/cotton-rib-mid-rise-legging-merlot)
+$54](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx)
 
 Color
 
-merlot
+onyx
 
-Select Size
+Select Band Size
 
-Select Size
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
 
 Add to Bag
 
-[![COTTON JERSEY STRAIGHT LEG PANT | CURRANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-SP-PNT-1384-CUR-FLT_a62b87cd-7b93-4174-84aa-a7cb25eb5292_grande.jpg?v=1785779176&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-straight-leg-pant-currant "COTTON JERSEY STRAIGHT LEG PANT | CURRANT")
+[![SKIMS ULTIMATE TEARDROP PUSH-UP BRA | CLAY](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-1881-CLY_d367fbfd-1b41-43ab-802e-592ed06a79dc_grande.jpg?v=1752524627&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-clay "SKIMS ULTIMATE TEARDROP PUSH-UP BRA | CLAY")
 
-[COTTON JERSEY\\
+[SKIMS ULTIMATE\\
 \\
-**STRAIGHT LEG PANT**\\
+**TEARDROP PUSH-UP BRA**\\
 \\
-$68](https://skims.com/products/cotton-jersey-straight-leg-pant-currant)
+$64](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-clay)
 
 Color
 
-currant
+clay
 
-Select Size
+Select Band Size
 
-Select Size
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
 
 Add to Bag
 
