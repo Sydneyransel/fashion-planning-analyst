@@ -2,20 +2,15 @@
 url: https://skims.com/collections/shapewear
 source_type: skims.com
 title: Women's Shapewear | Sculpting Solutions for Every Body | SKIMS
-scraped_at: 2026-11-16T14:22:41.212399+00:00
+scraped_at: 2026-11-23T16:56:36.721676+00:00
 ---
 
 [Skip to main content](https://skims.com/collections/shapewear#main-content)
 
 # Women's Shapewear
 
-Shop SKIMS shapewear: shaping bodysuits, waist trainers & more.
+The SKIMS Black Friday Sale - For a limited time save 30% on your favorite collections
 
-- [![THE SKIMS SHAPEWEAR GUIDE](https://skims-sanity.imgix.net/images/hfqi0zm0/production/7fc512081d0a32a8e74fff6b9b4e2ad76259a043-320x400.jpg?auto=format%2Ccompress&q=70)\\
-\\
-The Shapewear Guide\\
-\\
-Learn how to find your perfect shapewear](https://skims.com/pages/skims-shapewear-guide)
 - [![SKIMS BODY SHAPEWEAR BODYSUITS](https://skims-sanity.imgix.net/images/hfqi0zm0/production/b73c54c813cbd9fd4f4e2fa7ef62df61f5969e4f-320x400.jpg?auto=format%2Ccompress&q=70)\\
 \\
 SKIMS Body\\
@@ -36,6 +31,11 @@ Lightly smoothing shapewear with a sheer finish for seamless compression](https:
 Sheer Seamless\\
 \\
 Mid-level compression solutions in a sheer, lightweight fabrication](https://skims.com/collections/sheer-seamless)
+- [![THE SKIMS SHAPEWEAR GUIDE](https://skims-sanity.imgix.net/images/hfqi0zm0/production/7fc512081d0a32a8e74fff6b9b4e2ad76259a043-320x400.jpg?auto=format%2Ccompress&q=70)\\
+\\
+The Shapewear Guide\\
+\\
+Learn how to find your perfect shapewear](https://skims.com/pages/skims-shapewear-guide)
 
 - [Home](https://skims.com/ "Home")
 - Women's Shapewear
@@ -55,13 +55,13 @@ Sort
 
 [View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-cardinal)
 
-[new color\\
-\\
-**SKIMS BODY**  **unlined plunge thong bodysuit** \\
+[**SKIMS BODY**  **unlined plunge thong bodysuit** \\
 \\
 Mid\\
 \\
-$88](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-cardinal)
+$88$61.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-cardinal)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9104-CNL-DC-SKIMS-SHAPEWEAR_2519-FR.webp?v=1793058991&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-cardinal)
 
@@ -75,51 +75,31 @@ $88](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-cardina
 
 [View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-cardinal)
 
-[new color\\
-\\
-**SKIMS BODY**  **underwire thong bodysuit** \\
+[**SKIMS BODY**  **underwire thong bodysuit** \\
 \\
 Mid\\
 \\
-$138](https://skims.com/products/skims-body-underwire-thong-bodysuit-cardinal)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9105-CUR_-DA-SKIMS-SHAPEWEAR_0014-FR.webp?v=1791245645&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIM-BODYSUIT-BD-THG-9105-CUR-FLT.jpg?v=1791227376&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
-
-[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
-
-[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
-
-[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
-
-[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
-
-[New\\
+$138$96.60\\
 \\
-**SKIMS BODY**  **unlined plunge thong bodysuit**\\
-\\
-$88](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+30% OFF](https://skims.com/products/skims-body-underwire-thong-bodysuit-cardinal)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9104-CUR_-DA-SKIMS-SHAPEWEAR_0005-FR.webp?v=1791324197&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-3326-CLY-HA-SKIMS-SHAPEWEAR_0046-FR.jpg?v=1749073796&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-clay)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIM-BODYSUIT-BD-THG-9104-CUR-FLT.jpg?v=1791227378&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BODYSUIT-BD-THG-3286-CLY_4d6570a7-c852-45da-a8db-ce9eeb4d2965.jpg?v=1694466006&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-clay)
 
-[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-clay)
 
-[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-clay)
 
-[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-clay)
 
-[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
-
-[New\\
-\\
-**SKIMS BODY**  **underwire thong bodysuit** \\
+[**SKIMS BODY**  **unlined plunge thong bodysuit** \\
 \\
 Mid\\
 \\
-$138](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+$88$61.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-clay)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-9552W-CLY-HA-SKIMS-SHAPEWEAR_0012-FR.jpg?v=1740099697&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-clay)
 
@@ -141,7 +121,9 @@ $138](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
 \\
 Extra Strong\\
 \\
-$78](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-clay)
+$78$54.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-clay)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-BRF-3370-ONX-HD-SKIMS-SHAPEWEAR_0012-FR.jpg?v=1742584261&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-brief-bodysuit-onyx)
 
@@ -165,31 +147,29 @@ $78](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-clay)
 \\
 Strong\\
 \\
-$78\\
+$78$54.60\\
 \\
-2 for 30% off](https://skims.com/products/seamless-sculpt-brief-bodysuit-onyx)
+30% OFF](https://skims.com/products/seamless-sculpt-brief-bodysuit-onyx)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-3363-CLY-HA-SKIMS-SHAPEWEAR_0004-FR.jpg?v=1740086302&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9105-ONX-LD-SKIMS-SHAPEWEAR_0025-FR.jpg?v=1753895259&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BO-SHO-3363-CLY.jpg?v=1740086302&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BODYSUIT-BD-THG-3286-ONX_b4ff4bcf-9b9a-4670-b1db-4dd5bd1dc042.jpg?v=1753895259&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 
-[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 
-[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 
-[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
-
-[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 
 [Best Seller\\
 \\
-**SEAMLESS SCULPT**  **mid thigh short** \\
+**SKIMS BODY**  **unlined plunge thong bodysuit** \\
 \\
-Strong\\
+Mid\\
 \\
-$44\\
+$88$61.60\\
 \\
-2 for 30% off](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+30% OFF](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9551W-ONX-LD-SKIMS-SHAPEWEAR_0035-SD.jpg?v=1753896272&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-core-sculpt-plunge-thong-bodysuit-onyx)
 
@@ -211,25 +191,69 @@ $44\\
 \\
 Extra Strong\\
 \\
-$98](https://skims.com/products/skims-body-core-sculpt-plunge-thong-bodysuit-onyx)
+$98$68.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-core-sculpt-plunge-thong-bodysuit-onyx)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9105-ONX-LD-SKIMS-SHAPEWEAR_0025-FR.jpg?v=1753895259&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-3363-CLY-HA-SKIMS-SHAPEWEAR_0004-FR.jpg?v=1740086302&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BODYSUIT-BD-THG-3286-ONX_b4ff4bcf-9b9a-4670-b1db-4dd5bd1dc042.jpg?v=1753895259&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BO-SHO-3363-CLY.jpg?v=1740086302&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
 
-[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
+[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
 
-[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
+[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
 
-[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
+[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+
+[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
 
 [Best Seller\\
 \\
-**SKIMS BODY**  **unlined plunge thong bodysuit** \\
+**SEAMLESS SCULPT**  **mid thigh short** \\
+\\
+Strong\\
+\\
+$44$30.80\\
+\\
+30% OFF](https://skims.com/products/seamless-sculpt-mid-thigh-short-clay)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9105-CUR_-DA-SKIMS-SHAPEWEAR_0014-FR.webp?v=1791245645&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIM-BODYSUIT-BD-THG-9105-CUR-FLT.jpg?v=1791227376&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+
+[View UNLINED PLUNGE THONG BODYSUIT](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+
+[**SKIMS BODY**  **unlined plunge thong bodysuit**\\
+\\
+$88$61.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-currant)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9104-CUR_-DA-SKIMS-SHAPEWEAR_0005-FR.webp?v=1791324197&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIM-BODYSUIT-BD-THG-9104-CUR-FLT.jpg?v=1791227378&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+
+[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+
+[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+
+[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+
+[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
+
+[**SKIMS BODY**  **underwire thong bodysuit** \\
 \\
 Mid\\
 \\
-$88](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
+$138$96.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-underwire-thong-bodysuit-currant)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-3369-ONX-HD-SKIMS-SHAPEWEAR_0010-FR.jpg?v=1742587566&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-thong-bodysuit-onyx)
 
@@ -247,9 +271,9 @@ $88](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 \\
 Strong\\
 \\
-$78\\
+$78$54.60\\
 \\
-2 for 30% off](https://skims.com/products/seamless-sculpt-thong-bodysuit-onyx)
+30% OFF](https://skims.com/products/seamless-sculpt-thong-bodysuit-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SH-SHO-2023-CLY-HA-SKIMS-SHAPEWEAR_0031-BK.jpg?v=1746466519&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-butt-lifting-short-clay)
 
@@ -269,9 +293,9 @@ $78\\
 \\
 Strong\\
 \\
-$44\\
+$44$30.80\\
 \\
-2 for 30% off](https://skims.com/products/seamless-sculpt-butt-lifting-short-clay)
+30% OFF](https://skims.com/products/seamless-sculpt-butt-lifting-short-clay)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-MDT-3372-ONX-HD-SKIMS-SHAPEWEAR_0013-FR.jpg?v=1742584779&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-bodysuit-onyx)
 
@@ -291,9 +315,9 @@ $44\\
 \\
 Strong\\
 \\
-$78\\
+$78$54.60\\
 \\
-2 for 30% off](https://skims.com/products/seamless-sculpt-mid-thigh-bodysuit-onyx)
+30% OFF](https://skims.com/products/seamless-sculpt-mid-thigh-bodysuit-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-3364-CLY-HA-SKIMS-SHAPEWEAR_0014-FR.jpg?v=1740086951&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-clay)
 
@@ -311,51 +335,9 @@ $78\\
 \\
 Strong\\
 \\
-$44\\
+$44$30.80\\
 \\
-2 for 30% off](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-clay)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-MDT-2914-CLY-HA-SKIMS-SHAPEWEAR_0012-FR.jpg?v=1740086909&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BD-MDT-2914-CLAY.jpg?v=1740086909&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
-
-[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
-
-[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
-
-[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
-
-[Best Seller\\
-\\
-**SEAMLESS SCULPT**  **strapless shortie bodysuit** \\
-\\
-Strong\\
-\\
-$78\\
-\\
-2 for 30% off](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SH-SHO-2023-ONX-HD-SKIMS-SHAPEWEAR_0019-BK.jpg?v=1742592670&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-SH-SHO-2023-ONX-F.jpg?v=1742592670&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
-
-[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
-
-[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
-
-[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
-
-[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
-
-[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
-
-[**SEAMLESS SCULPT**  **butt lifting short** \\
-\\
-Strong\\
-\\
-$44\\
-\\
-2 for 30% off](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+30% OFF](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-clay)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SH-SHO-2152-CLY-HA-SKIMS-SHAPEWEAR_0010-FR.jpg?v=1740082797&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/sheer-seamless-high-waisted-mid-thigh-short-clay)
 
@@ -375,7 +357,87 @@ $44\\
 \\
 Mid\\
 \\
-$44](https://skims.com/products/sheer-seamless-high-waisted-mid-thigh-short-clay)
+$44$30.80\\
+\\
+30% OFF](https://skims.com/products/sheer-seamless-high-waisted-mid-thigh-short-clay)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SH-SHO-2023-ONX-HD-SKIMS-SHAPEWEAR_0019-BK.jpg?v=1742592670&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-SH-SHO-2023-ONX-F.jpg?v=1742592670&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[View BUTT LIFTING SHORT](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[**SEAMLESS SCULPT**  **butt lifting short** \\
+\\
+Strong\\
+\\
+$44$30.80\\
+\\
+30% OFF](https://skims.com/products/seamless-sculpt-butt-lifting-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9104-ONX-LD-SKIMS-SHAPEWEAR_0019-FR.jpg?v=1753894980&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SHAPEWEAR-BD-THG-3286-ONX.jpg?v=1753894980&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
+
+[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
+
+[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
+
+[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
+
+[**SKIMS BODY**  **underwire thong bodysuit** \\
+\\
+Mid\\
+\\
+$138$96.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-3363-ONX-HD-SKIMS-SHAPEWEAR_0011-FR.jpg?v=1742588063&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BO-SHO-3363-ONX1_86125ec7-3891-49dc-b787-66b66a8ae45f.jpg?v=1742588063&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
+
+[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
+
+[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
+
+[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
+
+[**SEAMLESS SCULPT**  **mid thigh short** \\
+\\
+Strong\\
+\\
+$44$30.80\\
+\\
+30% OFF](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-MDT-2914-CLY-HA-SKIMS-SHAPEWEAR_0012-FR.jpg?v=1740086909&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BD-MDT-2914-CLAY.jpg?v=1740086909&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
+
+[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
+
+[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
+
+[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
+
+[Best Seller\\
+\\
+**SEAMLESS SCULPT**  **strapless shortie bodysuit** \\
+\\
+Strong\\
+\\
+$78$54.60\\
+\\
+30% OFF](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-clay)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-9391-CLY-HA-SKIMS-SHAPEWEAR_0027-BK.jpg?v=1744140143&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/sheer-sculpt-low-back-short-clay)
 
@@ -397,27 +459,9 @@ $44](https://skims.com/products/sheer-seamless-high-waisted-mid-thigh-short-clay
 \\
 Light\\
 \\
-$68](https://skims.com/products/sheer-sculpt-low-back-short-clay)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-MDT-2914-ONX-HD-SKIMS-SHAPEWEAR_0012-FR.jpg?v=1742584443&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BD-MDT-2914-ONX1copy.jpg?v=1742584443&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-onyx)
-
-[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-onyx)
-
-[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-onyx)
-
-[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-onyx)
-
-[View STRAPLESS SHORTIE BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-onyx)
-
-[**SEAMLESS SCULPT**  **strapless shortie bodysuit** \\
+$68$47.60\\
 \\
-Strong\\
-\\
-$78\\
-\\
-2 for 30% off](https://skims.com/products/seamless-sculpt-strapless-shortie-bodysuit-onyx)
+30% OFF](https://skims.com/products/sheer-sculpt-low-back-short-clay)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/PN-THG-7114W-CLY-CD-SKIMS-SHAPEWEAR_0013-FR_f5433ccd-78ce-4966-9303-adb43106714b.jpg?v=1739316832&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-core-sculpt-high-waisted-thong-clay)
 
@@ -441,81 +485,9 @@ $78\\
 \\
 Extra Strong\\
 \\
-$68](https://skims.com/products/skims-body-core-sculpt-high-waisted-thong-clay)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-3363-ONX-HD-SKIMS-SHAPEWEAR_0011-FR.jpg?v=1742588063&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BO-SHO-3363-ONX1_86125ec7-3891-49dc-b787-66b66a8ae45f.jpg?v=1742588063&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
-
-[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
-
-[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
-
-[View MID THIGH SHORT](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
-
-[**SEAMLESS SCULPT**  **mid thigh short** \\
+$68$47.60\\
 \\
-Strong\\
-\\
-$44\\
-\\
-2 for 30% off](https://skims.com/products/seamless-sculpt-mid-thigh-short-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-9104-ONX-LD-SKIMS-SHAPEWEAR_0019-FR.jpg?v=1753894980&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SHAPEWEAR-BD-THG-3286-ONX.jpg?v=1753894980&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
-
-[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
-
-[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
-
-[View UNDERWIRE THONG BODYSUIT](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
-
-[**SKIMS BODY**  **underwire thong bodysuit** \\
-\\
-Mid\\
-\\
-$138](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BD-THG-2913-CLY-HA-SKIMS-SHAPEWEAR_0002-FR.jpg?v=1740086748&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-strapless-thong-bodysuit-clay)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BD-THG-2913-CLY.jpg?v=1740086748&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-strapless-thong-bodysuit-clay)
-
-[View STRAPLESS THONG BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-thong-bodysuit-clay)
-
-[View STRAPLESS THONG BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-thong-bodysuit-clay)
-
-[View STRAPLESS THONG BODYSUIT](https://skims.com/products/seamless-sculpt-strapless-thong-bodysuit-clay)
-
-[**SEAMLESS SCULPT**  **strapless thong bodysuit** \\
-\\
-Strong\\
-\\
-$78\\
-\\
-2 for 30% off](https://skims.com/products/seamless-sculpt-strapless-thong-bodysuit-clay)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SH-BDY-2168-ONX-HD-SKIMS-SHAPEWEAR_0001-FR.jpg?v=1742592989&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-SH-BDY-2168-ONX-F.jpg?v=1742592989&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
-
-[View BUTT LIFTING OPEN BUST BODYSUIT](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
-
-[View BUTT LIFTING OPEN BUST BODYSUIT](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
-
-[View BUTT LIFTING OPEN BUST BODYSUIT](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
-
-[View BUTT LIFTING OPEN BUST BODYSUIT](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
-
-[View BUTT LIFTING OPEN BUST BODYSUIT](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
-
-[**SEAMLESS SCULPT**  **butt lifting open bust bodysuit** \\
-\\
-Strong\\
-\\
-$78\\
-\\
-2 for 30% off](https://skims.com/products/seamless-sculpt-butt-lifting-open-bust-bodysuit-onyx)
+30% OFF](https://skims.com/products/skims-body-core-sculpt-high-waisted-thong-clay)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-3363-SND-HC-SKIMS-SHAPEWEAR_0007-FR.jpg?v=1742588322&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-mid-thigh-short-sand)
 
@@ -533,57 +505,87 @@ $78\\
 \\
 Strong\\
 \\
-$44\\
+$44$30.80\\
 \\
-2 for 30% off](https://skims.com/products/seamless-sculpt-mid-thigh-short-sand)
+30% OFF](https://skims.com/products/seamless-sculpt-mid-thigh-short-sand)
 
-[View More Products](https://skims.com/collections/shapewear?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjo3MDYxNzk0OTE0NDM2LCJvZmZzZXQiOjIzfQ%3D%3D)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BO-SHO-9552W-ONX-LD-SKIMS-SHAPEWEAR_0028-SD.jpg?v=1753895619&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SHAPEWEAR-BO-SHO-7116W-ONX.jpg?v=1753895619&auto=format%2Ccompress&q=70)](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[View CORE SCULPT HIGH-WAISTED SHORT](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[View CORE SCULPT HIGH-WAISTED SHORT](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[View CORE SCULPT HIGH-WAISTED SHORT](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[View CORE SCULPT HIGH-WAISTED SHORT](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[View CORE SCULPT HIGH-WAISTED SHORT](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[**SKIMS BODY**  **core sculpt high-waisted short** \\
+\\
+Extra Strong\\
+\\
+$78$54.60\\
+\\
+30% OFF](https://skims.com/products/skims-body-core-sculpt-high-waisted-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-SHAPEWEAR-BO-SHO-3364-IE-ONX_0002_FR.jpg?v=1682380867&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SHAPEWEAR-BO-SHO-3364-ONX.jpg?v=1682380867&auto=format%2Ccompress&q=70)](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-onyx)
+
+[View HIGH-WAISTED ABOVE THE KNEE SHORT](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-onyx)
+
+[View HIGH-WAISTED ABOVE THE KNEE SHORT](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-onyx)
+
+[View HIGH-WAISTED ABOVE THE KNEE SHORT](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-onyx)
+
+[**SEAMLESS SCULPT**  **high-waisted above the knee short** \\
+\\
+Strong\\
+\\
+$44$30.80\\
+\\
+30% OFF](https://skims.com/products/seamless-sculpt-high-waisted-above-the-knee-short-onyx)
+
+[View More Products](https://skims.com/collections/shapewear?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjo3MDYxNjkxNjk1MjM2LCJvZmZzZXQiOjIzfQ%3D%3D)
 
 ## WE THINK YOU'D LIKE
 
-[![CREWNECK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGWEAR-TP-LSL-13021W-CUR_grande.jpg?v=1785537929&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-crewneck-currant-arched-skims-plaid)
+[![STRAIGHT LEG PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-PNT-8385W-HLT-FLT_grande.jpg?v=1767136360&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-straight-leg-pant-halite)
 
-[**COTTON FLEECE**  **crewneck**\\
+[extra 30% off\\
 \\
-$98](https://skims.com/products/cotton-fleece-crewneck-currant-arched-skims-plaid)
-
-[![POINTELLE LACE THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-8495W-BFFM-FLT_grande.jpg?v=1792617453&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
-
-[new color\\
+**COTTON FLEECE**  **straight leg pant**\\
 \\
-**LIGHTWEIGHT COTTON**  **pointelle lace thong**\\
-\\
-$14\\
-\\
-5 for $35](https://skims.com/products/lightweight-cotton-pointelle-lace-thong-buff-mini-montgomery-check)
+$88$61](https://skims.com/products/cotton-fleece-straight-leg-pant-halite)
 
-[![FURRY TEDDY BEAR SLIPPER](https://skims.imgix.net/s/files/1/0259/5448/4284/files/FW-FTW-13493W-CLY-BA-SKIMS-ACCESSORY_0064-SD.webp?v=1791216229&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/furry-teddy-bear-slipper-clay)
+[![STRING THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2684-ONX_00fa50ec-f718-4a4d-9191-cec3206775ed_grande.jpg?v=1685752457&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-string-thong-onyx)
 
-[**furry teddy bear slipper**\\
+[**FITS EVERYBODY LACE**  **string thong**\\
 \\
-$78](https://skims.com/products/furry-teddy-bear-slipper-clay)
-
-[![MID RISE LEGGING](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-12268W-MRT-FLT_grande.jpg?v=1792803415&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-mid-rise-legging-merlot)
-
-[new color\\
+$20$14\\
 \\
-**COTTON RIB**  **mid rise legging**\\
+30% OFF\\
 \\
-$64](https://skims.com/products/cotton-rib-mid-rise-legging-merlot)
+3 for $39](https://skims.com/products/fits-everybody-lace-string-thong-onyx)
 
-[![BOXER](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-HWS-0042-CMB_grande.jpg?v=1767132247&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-boxer-cherry-blossom)
+[![HENLEY LONG SLEEVE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13400W-SIE-FLT_46452cdc-d6ac-43a2-8556-99d9fb9d2f32_grande.jpg?v=1787781745&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-henley-long-sleeve-sienna)
 
-[**COTTON RIB**  **boxer**\\
+[**COTTON RIB**  **henley long sleeve**\\
 \\
-$38$26](https://skims.com/products/cotton-rib-boxer-cherry-blossom)
-
-[![LONG SLEEVE BUTTON UP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13583W-BKFN-FLT-T-COMPOSITE_grande.jpg?v=1792879559&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
-
-[new color\\
+$64$44.80\\
 \\
-**SKIMS SLEEP**  **long sleeve button up set**\\
+30% OFF](https://skims.com/products/cotton-rib-henley-long-sleeve-sienna)
+
+[![FLANNEL SLEEP OVERSIZED PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-PNT-10136W-IMP-FLT_grande.jpg?v=1785744256&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/flannel-sleep-oversized-pant-iris-mica-plaid)
+
+[extra 30% off\\
 \\
-$98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
+**flannel sleep oversized pant**\\
+\\
+$58$40](https://skims.com/products/flannel-sleep-oversized-pant-iris-mica-plaid)
 
 [![ZIP UP HOODIE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-ZUP-4476-LHG-CLOSED_grande.jpg?v=1735590863&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-zip-up-hoodie-light-heather-grey)
 
@@ -591,91 +593,59 @@ $98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-fros
 \\
 **COTTON FLEECE**  **zip up hoodie**\\
 \\
-$98](https://skims.com/products/cotton-fleece-zip-up-hoodie-light-heather-grey)
+$98$68.60\\
+\\
+30% OFF](https://skims.com/products/cotton-fleece-zip-up-hoodie-light-heather-grey)
 
-[![UNLINED SCOOP BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-2689-ONX_66c60781-b2c6-498b-8102-8a5a033cd769_grande.jpg?v=1708555246&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx)
+[![T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0638-MBL-FLT_grande.jpg?v=1739828059&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-jersey-t-shirt-marble)
 
 [Best Seller\\
 \\
-**FITS EVERYBODY LACE**  **unlined scoop bra**\\
+**COTTON JERSEY**  **t-shirt**\\
 \\
-$54](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx)
+$48$33.60\\
+\\
+30% OFF](https://skims.com/products/cotton-jersey-t-shirt-marble)
 
-[![HENLEY LONG SLEEVE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13400W-SOT-FLT_bfdd4252-d11a-4f31-910b-e334a32ff6be_grande.jpg?v=1787781745&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-henley-long-sleeve-soot)
+[![CHEEKY BRIEF](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-DTH-0029-ONX-FL_grande.jpg?v=1621638101&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-cheeky-brief-onyx)
 
 [Best Seller\\
 \\
-**COTTON RIB**  **henley long sleeve**\\
+**FITS EVERYBODY**  **cheeky brief**\\
 \\
-$64](https://skims.com/products/cotton-rib-henley-long-sleeve-soot)
+$20$14\\
+\\
+30% OFF\\
+\\
+3 for $39](https://skims.com/products/fits-everybody-cheeky-brief-onyx)
 
-[![SCOOP BRALETTE](https://skims.imgix.net/s/files/1/0259/5448/4284/products/BR-SCN-0025-ONX-FL_grande.jpg?v=1711846398&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-scoop-bralette-onyx)
+[![SLEEP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13587W-CUR-Composite-FLT_grande.jpg?v=1792781257&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/soft-lounge-sleep-set-currant)
+
+[**SOFT LOUNGE**  **sleep set**\\
+\\
+$128$89.60\\
+\\
+30% OFF](https://skims.com/products/soft-lounge-sleep-set-currant)
+
+[![MENS PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-PNT-13841M-UFFM-FLT_grande.jpg?v=1793244623&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/flannel-sleep-mens-pant-buff-montgomery-check)
+
+[**FLANNEL SLEEP**  **mens pant**\\
+\\
+$64$44.80\\
+\\
+30% OFF](https://skims.com/products/flannel-sleep-mens-pant-buff-montgomery-check)
+
+[![THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-THG-0028-ONX-FL_grande.jpg?v=1697138190&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-thong-onyx)
 
 [Best Seller\\
 \\
-**FITS EVERYBODY**  **scoop bralette**\\
+**FITS EVERYBODY**  **thong**\\
 \\
-$34](https://skims.com/products/fits-everybody-scoop-bralette-onyx)
-
-[![LEGGING](https://skims.imgix.net/s/files/1/0259/5448/4284/files/LG-BTM-13563W-SCNT-DB-SKIMS-LOUNGEWEAR_0028-FR.webp?v=1791845404&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-legging-soot-contrast)
-
-[New\\
+$20$14\\
 \\
-**COTTON RIB**  **legging**\\
+30% OFF\\
 \\
-$64](https://skims.com/products/cotton-rib-legging-soot-contrast)
-
-[![LONG SLEEVE T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0647-SOT-FLT_2781d3b4-eded-4093-ba43-0d16b1ad2c56_grande.jpg?v=1767136370&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
-
-[Best Seller\\
-\\
-**COTTON JERSEY**  **long sleeve t-shirt**\\
-\\
-$58](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
-
-[![LOGO STRAIGHT LEG PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-ESP-FLT_grande.jpg?v=1789604682&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso)
-
-[**COTTON FLEECE**  **logo straight leg pant**\\
-\\
-$88](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-espresso)
-
-[![TEARDROP PUSH-UP BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-1881-CLY_d367fbfd-1b41-43ab-802e-592ed06a79dc_grande.jpg?v=1752524627&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-clay)
-
-[Best Seller\\
-\\
-**SKIMS ULTIMATE**  **teardrop push-up bra**\\
-\\
-$64](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-clay)
-
-[![LOGO ZIP UP HOODIE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-SCL-14070W-ESP-FLT_grande.jpg?v=1789604690&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-zip-up-hoodie-espresso)
-
-[**COTTON FLEECE**  **logo zip up hoodie**\\
-\\
-$98](https://skims.com/products/cotton-fleece-logo-zip-up-hoodie-espresso)
-
-[![TANK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TNK-0038-CMB_grande.jpg?v=1767132298&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-tank-cherry-blossom)
-
-[**COTTON RIB**  **tank**\\
-\\
-$38$26](https://skims.com/products/cotton-rib-tank-cherry-blossom)
-
-[![POINTELLE LACE BRIEF](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BR-BRF-8499W-SOT_grande.jpg?v=1768612703&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
-
-[Best Seller\\
-\\
-**LIGHTWEIGHT COTTON**  **pointelle lace brief**\\
-\\
-$14\\
-\\
-5 for $35](https://skims.com/products/lightweight-cotton-pointelle-lace-brief-soot-tonal)
-
-[![TANGA](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2685-ONX_945fb038-ff93-4710-bb41-c90bc701de2a_grande.jpg?v=1685752455&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-tanga-onyx)
-
-[**FITS EVERYBODY LACE**  **tanga**\\
-\\
-$20\\
-\\
-3 for $39](https://skims.com/products/fits-everybody-lace-tanga-onyx)
+3 for $39](https://skims.com/products/fits-everybody-thong-onyx)
 
 ## Looking For More?
 
@@ -694,6 +664,8 @@ $20\\
 Give yourself the ultimate solution in shaping and support with SKIMS shapewear. Our collections offer a range of innovative styles and fabrics designed to provide coverage where you want it and comfort for every body. From bodysuits to strapless shapewear and maternity, our shapewear essentials are versatile enough to wear under any piece in your wardrobe. [Learn more about SKIMS shapewear](https://skims.com/pages/shapewear-guide) and find your ideal fit.
 
 [SHOP THE SHAPEWEAR GUIDE](https://skims.com/pages/shapewear-guide)
+
+Black Friday
 
 New
 
@@ -760,13 +732,95 @@ Shop Best Sellers
 
 ## EXPLORE MORE
 
+[![TEDDY BOXY ZIP UP JACKET | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-SCL-12927W-CBM-FLT_9f9967cc-9d88-4c96-b671-bec0b4eb5359_grande.jpg?v=1791227210&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/teddy-boxy-zip-up-jacket-cherry-blossom "TEDDY BOXY ZIP UP JACKET | CHERRY BLOSSOM")
+
+[TEDDY\\
+\\
+**BOXY ZIP UP JACKET**\\
+\\
+$168$81.90](https://skims.com/products/teddy-boxy-zip-up-jacket-cherry-blossom)
+
+30% OFF
+
+Color
+
+cherry blossom
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SKIMS BODY UNLINED PLUNGE THONG BODYSUIT | COCOA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BODYSUIT-BD-THG-3286-COA_54581284-7409-4f19-b833-79c2205c259f_grande.jpg?v=1694466009&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-cocoa "SKIMS BODY UNLINED PLUNGE THONG BODYSUIT | COCOA")
+
+[SKIMS BODY\\
+\\
+**UNLINED PLUNGE THONG BODYSUIT**\\
+\\
+$88$42.70](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-cocoa)
+
+30% OFF
+
+Color
+
+cocoa
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SKIMS COTTON MENS 5" BOXER BRIEF 3-PACK | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BOXER-BO-BBR-5303M-ONX_COMPOSITE_e87fc299-f789-4732-966d-bbf85fa4b6e5_grande.jpg?v=1730860559&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-cotton-mens-5-inch-boxer-brief-3-pack-onyx "SKIMS COTTON MENS 5\" BOXER BRIEF 3-PACK | ONYX")
+
+[SKIMS COTTON\\
+\\
+**MENS 5" BOXER BRIEF 3-PACK**\\
+\\
+$48$23.10](https://skims.com/products/skims-cotton-mens-5-inch-boxer-brief-3-pack-onyx)
+
+30% OFF
+
+Color
+
+onyx
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![FITS EVERYBODY BOY SHORT | MUTED MAUVE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BOY-9331-MUT-FLT_grande.jpg?v=1790722275&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-boy-short-muted-mauve "FITS EVERYBODY BOY SHORT | MUTED MAUVE")
+
+[FITS EVERYBODY\\
+\\
+**BOY SHORT**\\
+\\
+$20$9.80](https://skims.com/products/fits-everybody-boy-short-muted-mauve)
+
+30% OFF
+
+Color
+
+muted mauve
+
+Select Size
+
+Select Size
+
+Add to Bag
+
 [![SKIMS SLEEP LONG SLEEVE BUTTON UP SET | BRICK FROSTY CABIN](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13583W-BKFN-FLT-T-COMPOSITE_grande.jpg?v=1792879559&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin "SKIMS SLEEP LONG SLEEVE BUTTON UP SET | BRICK FROSTY CABIN")
 
 [SKIMS SLEEP\\
 \\
 **LONG SLEEVE BUTTON UP SET**\\
 \\
-$98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
+$98$47.60](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
+
+30% OFF
 
 Color
 
@@ -778,49 +832,35 @@ Select Size
 
 Add to Bag
 
-[![NikeSKIMS FOOTWEAR WAFFLE RACER | BAROQUE BROWN AND VELVET BROWN](https://skims.imgix.net/s/files/1/0259/5448/4284/files/NIKESKIMS-IW3882-200-FLT-1_grande.jpg?v=1793820306&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/nikeskims-footwear-waffle-racer-baroque-brown-and-velvet-brown "NikeSKIMS FOOTWEAR WAFFLE RACER | BAROQUE BROWN AND VELVET BROWN")
-
-[NikeSKIMS FOOTWEAR\\
-\\
-**WAFFLE RACER**\\
-\\
-$130](https://skims.com/products/nikeskims-footwear-waffle-racer-baroque-brown-and-velvet-brown)
-
-Color
-
-baroque brown and velvet brown
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![NikeSKIMS FOOTWEAR RIFT MESH | ARCHAEO BROWN](https://skims.imgix.net/s/files/1/0259/5448/4284/files/NIKESKIMS-RIFT-IO7694-SIE-FLT-1_grande.jpg?v=1768367966&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/nikeskims-footwear-rift-mesh-archaeo-brown "NikeSKIMS FOOTWEAR RIFT MESH | ARCHAEO BROWN")
-
-[NikeSKIMS FOOTWEAR\\
-\\
-**RIFT MESH**\\
-\\
-$150](https://skims.com/products/nikeskims-footwear-rift-mesh-archaeo-brown)
-
-Color
-
-archaeo brown
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY LACE SCOOP BRALETTE | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-2690-ONX_219d1370-2212-40d1-a169-928b12961a2b_grande.jpg?v=1705537516&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-scoop-bralette-onyx "FITS EVERYBODY LACE SCOOP BRALETTE | ONYX")
+[![FITS EVERYBODY LACE SCOOP BRALETTE | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-9190-ESP-FLT_grande.jpg?v=1759967329&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-scoop-bralette-espresso "FITS EVERYBODY LACE SCOOP BRALETTE | ESPRESSO")
 
 [FITS EVERYBODY LACE\\
 \\
 **SCOOP BRALETTE**\\
 \\
-$38](https://skims.com/products/fits-everybody-lace-scoop-bralette-onyx)
+$38$18.20](https://skims.com/products/fits-everybody-lace-scoop-bralette-espresso)
+
+30% OFF
+
+Color
+
+espresso
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![EVERYDAY COTTON THONG | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-THG-10647W-ONX-FLT_de74e74b-0169-4881-a79c-8d9a0cc5dabc_grande.jpg?v=1774284532&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/everyday-cotton-thong-onyx "EVERYDAY COTTON THONG | ONYX")
+
+[EVERYDAY COTTON\\
+\\
+**THONG**\\
+\\
+$18$8.40](https://skims.com/products/everyday-cotton-thong-onyx)
+
+30% OFF
 
 Color
 
@@ -832,17 +872,19 @@ Select Size
 
 Add to Bag
 
-[![COTTON JERSEY STRAIGHT LEG PANT | CURRANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-SP-PNT-1384-CUR-FLT_a62b87cd-7b93-4174-84aa-a7cb25eb5292_grande.jpg?v=1785779176&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-straight-leg-pant-currant "COTTON JERSEY STRAIGHT LEG PANT | CURRANT")
+[![SKIMS SLEEP CARDIGAN AND PANT SLEEP SET | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-12877W-MRT-FLT-COMPOSITE_grande.jpg?v=1793242848&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-sleep-cardigan-and-pant-sleep-set-merlot "SKIMS SLEEP CARDIGAN AND PANT SLEEP SET | MERLOT")
 
-[COTTON JERSEY\\
+[SKIMS SLEEP\\
 \\
-**STRAIGHT LEG PANT**\\
+**CARDIGAN AND PANT SLEEP SET**\\
 \\
-$68](https://skims.com/products/cotton-jersey-straight-leg-pant-currant)
+$98$47.60](https://skims.com/products/skims-sleep-cardigan-and-pant-sleep-set-merlot)
+
+30% OFF
 
 Color
 
-currant
+merlot
 
 Select Size
 
@@ -850,17 +892,19 @@ Select Size
 
 Add to Bag
 
-[![COTTON FLEECE LOGO MOCK NECK QUARTER ZIP | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-SCL-13479W-ONX-FLT_grande.jpg?v=1789604687&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-mock-neck-quarter-zip-onyx "COTTON FLEECE LOGO MOCK NECK QUARTER ZIP | ONYX")
+[![FITS EVERYBODY LACE BOY SHORT | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-BOY-9315-ESP-FLT_861370d8-4975-487d-8e58-8b86e9c683d5_grande.jpg?v=1785705809&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-boy-short-espresso "FITS EVERYBODY LACE BOY SHORT | ESPRESSO")
 
-[COTTON FLEECE\\
+[FITS EVERYBODY LACE\\
 \\
-**LOGO MOCK NECK QUARTER ZIP**\\
+**BOY SHORT**\\
 \\
-$98](https://skims.com/products/cotton-fleece-logo-mock-neck-quarter-zip-onyx)
+$20$9.80](https://skims.com/products/fits-everybody-lace-boy-short-espresso)
+
+30% OFF
 
 Color
 
-onyx
+espresso
 
 Select Size
 
@@ -868,53 +912,19 @@ Select Size
 
 Add to Bag
 
-[![WAFFLE OVERSIZED LONG SLEEVE TOP | ONYX FLORAL DEER PRINT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-12854W-OXFD-FLT_2d9a1a80-05df-489b-842d-b1c57803c6e7_grande.jpg?v=1793039197&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/waffle-oversized-long-sleeve-top-onyx-floral-deer-print "WAFFLE OVERSIZED LONG SLEEVE TOP | ONYX FLORAL DEER PRINT")
-
-[WAFFLE\\
-\\
-**OVERSIZED LONG SLEEVE TOP**\\
-\\
-$78](https://skims.com/products/waffle-oversized-long-sleeve-top-onyx-floral-deer-print)
-
-Color
-
-onyx floral deer print
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![SOFT LOUNGE LONG SLIP DRESS | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-LOUNGEWEAR-AP-DRS-0596-ONX-FL_grande.jpg?v=1708554715&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/soft-lounge-long-slip-dress-onyx "SOFT LOUNGE LONG SLIP DRESS | ONYX")
-
-[SOFT LOUNGE\\
-\\
-**LONG SLIP DRESS**\\
-\\
-$88](https://skims.com/products/soft-lounge-long-slip-dress-onyx)
-
-Color
-
-onyx
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY LACE UNLINED SCOOP BRA | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-2689-ONX_66c60781-b2c6-498b-8102-8a5a033cd769_grande.jpg?v=1708555246&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx "FITS EVERYBODY LACE UNLINED SCOOP BRA | ONYX")
+[![FITS EVERYBODY LACE UNLINED SCOOP BRA | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BA-DEM-9062-ESP-FLT_13f108b6-f327-43a8-b915-ed6b42871c09_grande.jpg?v=1787343636&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-espresso "FITS EVERYBODY LACE UNLINED SCOOP BRA | ESPRESSO")
 
 [FITS EVERYBODY LACE\\
 \\
 **UNLINED SCOOP BRA**\\
 \\
-$54](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx)
+$54$25.90](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-espresso)
+
+30% OFF
 
 Color
 
-onyx
+espresso
 
 Select Band Size
 
@@ -923,24 +933,6 @@ Select Band Size
 Select Cup Size
 
 Select Cup Size
-
-Add to Bag
-
-[![COTTON FLEECE CREWNECK | CURRANT ARCHED SKIMS PLAID](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGWEAR-TP-LSL-13021W-CUR_grande.jpg?v=1785537929&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-crewneck-currant-arched-skims-plaid "COTTON FLEECE CREWNECK | CURRANT ARCHED SKIMS PLAID")
-
-[COTTON FLEECE\\
-\\
-**CREWNECK**\\
-\\
-$98](https://skims.com/products/cotton-fleece-crewneck-currant-arched-skims-plaid)
-
-Color
-
-currant arched skims plaid
-
-Select Size
-
-Select Size
 
 Add to Bag
 

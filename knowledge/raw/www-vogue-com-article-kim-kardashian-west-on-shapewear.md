@@ -2,7 +2,7 @@
 url: https://www.vogue.com/article/kim-kardashian-west-on-shapewear
 source_type: vogue.com
 title: Kim Kardashian West: On shapewear | Vogue
-scraped_at: 2026-11-16T14:23:07.415292+00:00
+scraped_at: 2026-11-23T16:57:15.770610+00:00
 ---
 
 [Skip to main content](https://www.vogue.com/article/kim-kardashian-west-on-shapewear#main-content)
@@ -14,14 +14,6 @@ Save StorySave this story
 Kim Kardashian West is just like you and me. Really. “I honestly didn't know what to expect when Covid-19 took over our world,” she says, speaking by phone from Los Angeles, summing up the thoughts of most of us during 2020. “In general — and in business.”
 
 In business terms, it’s worked out pretty well. In June, Kardashian West sold a 20 per cent stake in her beauty brand KKW Beauty to beauty conglomerate Coty for a tidy $200 million. And her shapewear brand, Skims, has sold some three million units since its launch in September 2019. Even an initial misstep — the original ill-considered brand name of Kimono had to be rapidly withdrawn — proved no more than a glitch.
-
-### Vogue Business: Daily
-
-Insights, updates, and alerts to help you make better business decisions.
-
-SIGN UP
-
-By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
 
 The first hint of a move into the shapewear market dates back to January 2019 when Kardashian West flew to Miami for a Met Gala fitting with designer Manfred Thierry Mugler. An Instagram post of herself, with Mugler, showed her wearing nothing but a nude tank top and cycling shorts. What the 1.8 million people who liked the post didn’t know was that Kardashian West was wearing early samples of Skims.
 
@@ -52,33 +44,7 @@ The expansion across product categories allows consumers to build a capsule of n
 
 Most Popular
 
-- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
-
-
-
-
-
-
-
-Wellness
-
-
-
-
-
-[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
-
-
-
-
-
-By Rachael Akhidenor
-
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -94,7 +60,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -102,11 +68,9 @@ Beauty
 
 
 
-By Amy Francombe
+By Tracy Achonwa
 
-- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
+- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -114,13 +78,15 @@ By Amy Francombe
 
 
 
-Business
+
+
+Sustainability
 
 
 
 
 
-[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -128,7 +94,33 @@ Business
 
 
 
-By Joe Bobowicz
+By Jessica Binns
+
+- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+
+
+
+
+
+
+
+
+
+Beauty
+
+
+
+
+
+[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+
+
+
+
+
+
+
+By Kati Chitrakorn
 
 
 Nina Marston of Euromonitor says Skims is changing the shapewear market. “It’s ’leisurie’, lingerie or shapewear that you can wear under clothes or on their own, inside and out of the house.” The global underwear market, which includes shapewear, is still expected to decline by 11 per cent in 2020 to $107 billion, according to Euromonitor, but that is a smaller decline than general apparel.
@@ -147,33 +139,7 @@ Gen Z TikTok star Addison Rae was one of many celebrities to feature in the Skim
 
 Most Popular
 
-- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
-
-
-
-
-
-
-
-Wellness
-
-
-
-
-
-[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
-
-
-
-
-
-By Rachael Akhidenor
-
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -189,7 +155,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -197,11 +163,9 @@ Beauty
 
 
 
-By Amy Francombe
+By Tracy Achonwa
 
-- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
+- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -209,13 +173,15 @@ By Amy Francombe
 
 
 
-Business
+
+
+Sustainability
 
 
 
 
 
-[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -223,7 +189,33 @@ Business
 
 
 
-By Joe Bobowicz
+By Jessica Binns
+
+- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+
+
+
+
+
+
+
+
+
+Beauty
+
+
+
+
+
+[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+
+
+
+
+
+
+
+By Kati Chitrakorn
 
 
 Whether or not it is a successful marketing gambit, Kardashian West insists the ultra-rapid sell-out of product has taken her by surprise. “It’s just honestly a demand issue, which is the best problem to have, obviously,” she says. “Every time we think that we order a big enough order, once people start receiving the products and feel the quality, by the time we restock, it sometimes sells out even quicker than the initial launch.” Skims has had over three million waitlist sign-ups since launch, according to the brand.
@@ -244,33 +236,7 @@ The body-positivity movement has pushed [diversity and inclusion](https://www.mc
 
 Most Popular
 
-- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
-
-
-
-
-
-
-
-Wellness
-
-
-
-
-
-[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
-
-
-
-
-
-By Rachael Akhidenor
-
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -286,7 +252,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -294,11 +260,9 @@ Beauty
 
 
 
-By Amy Francombe
+By Tracy Achonwa
 
-- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
-
-
+- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -306,13 +270,15 @@ By Amy Francombe
 
 
 
-Business
+
+
+Sustainability
 
 
 
 
 
-[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=3acb3153-9556-4c3a-a288-e18acf397a11)
+[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
 
 
 
@@ -320,7 +286,33 @@ Business
 
 
 
-By Joe Bobowicz
+By Jessica Binns
+
+- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+
+
+
+
+
+
+
+
+
+Beauty
+
+
+
+
+
+[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+
+
+
+
+
+
+
+By Kati Chitrakorn
 
 
 In September, Skims was criticised on social media for launching maternity shapewear. “There were some people that didn’t understand what it was really trying to do,” says Kardashian West. “I wanted it to be extra comfortable and secure to provide support.”
@@ -355,42 +347,34 @@ _Comments, questions or feedback? Email us at_ [_feedback@voguebusiness.com_](ma
 - [Instagram](https://www.instagram.com/lucy_maguire_/?hl=en)
 - [LinkedIn](https://www.linkedin.com/in/lucy-maguire-174807118/?originalSubdomain=uk)
 
-### Vogue Business: Daily
-
-Insights, updates, and alerts to help you make better business decisions.
-
-SIGN UP
-
-By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
-
-[![The Vogue Business Spring/Summer 2027 Size Inclusivity Report](https://assets.vogue.com/photos/6ad25833eeb470219a506143/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-vogue-business-spring-summer-2027-size-inclusivity-report#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
-
-Fashion Month
-
-[The _Vogue Business_ Spring/Summer 2027 Size Inclusivity Report](https://www.vogue.com/article/the-vogue-business-spring-summer-2027-size-inclusivity-report#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
-
-By Joe Bobowicz
-
-[![Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://assets.vogue.com/photos/6ae24aa9ce216a575cc7fc10/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
+[![Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://assets.vogue.com/photos/6ae24aa9ce216a575cc7fc10/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
 
 Fashion
 
-[Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
+[Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
 
 By Madeleine Schulz
 
-[![The Great Couture Comeback](https://assets.vogue.com/photos/6ae3479deb8cd13c6b34b1a1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-great-couture-comeback#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
+[![The Great Couture Comeback](https://assets.vogue.com/photos/6ae3479deb8cd13c6b34b1a1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-great-couture-comeback#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
 
 Fashion
 
-[The Great Couture Comeback](https://www.vogue.com/article/the-great-couture-comeback#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
+[The Great Couture Comeback](https://www.vogue.com/article/the-great-couture-comeback#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
 
 By Ashley Ogawa Clarke
 
-[![More Pieces, More Possibilities: How to Merchandise Maximalism](https://assets.vogue.com/photos/6ae0b2d487fadb191e729373/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/more-pieces-more-possibilities-how-to-merchandise-maximalism#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
+[![The Hidden Cost of a Hit Product](https://assets.vogue.com/photos/6afdd070ed687f8e4438e726/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
 
 Fashion
 
-[More Pieces, More Possibilities: How to Merchandise Maximalism](https://www.vogue.com/article/more-pieces-more-possibilities-how-to-merchandise-maximalism#intcid=f5d3fe59-bdff-40fd-9a6e-b322ae1e789e)
+[The Hidden Cost of a Hit Product](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
+
+By Jack Stanley
+
+[![More Pieces, More Possibilities: How to Merchandise Maximalism](https://assets.vogue.com/photos/6ae0b2d487fadb191e729373/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/more-pieces-more-possibilities-how-to-merchandise-maximalism#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
+
+Fashion
+
+[More Pieces, More Possibilities: How to Merchandise Maximalism](https://www.vogue.com/article/more-pieces-more-possibilities-how-to-merchandise-maximalism#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
 
 By Madeleine Schulz

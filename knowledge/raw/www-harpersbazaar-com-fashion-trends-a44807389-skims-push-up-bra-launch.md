@@ -2,7 +2,7 @@
 url: https://www.harpersbazaar.com/fashion/trends/a44807389/skims-push-up-bra-launch/
 source_type: harpersbazaar.com
 title: Skims' Push-Up Bra Wants to Be the Most Comfortable Push-Up Bra
-scraped_at: 2026-09-07T11:10:08.651524+00:00
+scraped_at: 2026-11-23T16:57:42.274646+00:00
 ---
 
 [Skip to Content](https://www.harpersbazaar.com/fashion/trends/a44807389/skims-push-up-bra-launch/#main-content)
@@ -55,37 +55,41 @@ Advertisement - Continue Reading Below
 
 ## Readers Also Read
 
-[![A woman in a maroon sweater and navy pants stands on a city street near a subway entrance.](https://hips.hearstapps.com/hmg-prod/images/bc3d827d-4b74-478a-b211-5cdf22c4daca.jpg?crop=1xw:1.0xh;center,top&resize=360:*)\\
+[![Fashion models showcasing various stylish outfits and footwear on a runway.](https://hips.hearstapps.com/hmg-prod/images/68ac4ba7-8327-4d37-a3e2-7440a7d46de5.gif?crop=0.529xw:0.94xh;0.247xw,0.034xh&resize=360:*)\\
 \\
-It’s All About the Polo Sweater This Fall](https://www.harpersbazaar.com/fashion/trends/a73542991/long-sleeve-polo-trend-2026/) [![Five models showcase diverse fashion styles on a runway, featuring vibrant colors, textures, and innovative designs.](https://hips.hearstapps.com/hmg-prod/images/0ede1c86-2abd-439f-bde0-c91539bdce0a.jpg?crop=0.562xw:1xh;0.02xw,0xh&resize=360:*)\\
+The “Brainy Heel” Is This Season’s Shoe MVP](https://www.harpersbazaar.com/fashion/trends/a74325390/brainy-heel-shoe-trend/) [![A collage of five women showcasing diverse fashion styles with sunglasses and skirts in urban settings.](https://hips.hearstapps.com/hmg-prod/images/bc703891-0c76-4560-9586-d76e37b06482.jpg?crop=0.5624xw:1xh;center,top&resize=360:*)\\
 \\
-These Are Fall’s Standout Denim Trends](https://www.harpersbazaar.com/fashion/trends/a73455542/fall-denim-trends-2026/) [![fall 2026 boot trends](https://hips.hearstapps.com/hmg-prod/images/b47f7e62-2b74-4f91-bcea-d8a5848bfb3e.jpg?crop=0.562xw:1xh;0.416xw,0xh&resize=360:*)\\
+A Definitive Guide to the Best Black Boots](https://www.harpersbazaar.com/fashion/trends/a74333035/best-black-boots-fall-style/) [![Five women in elegant evening gowns at a stylish event, showcasing diverse fashion styles and designs.](https://hips.hearstapps.com/hmg-prod/images/699d13a2-5bb9-412e-a404-2266764feae0.jpg?crop=0.5624xw:1xh;center,top&resize=360:*)\\
 \\
-The Season’s Top Fall/Winter 2026 Boot Trends](https://www.harpersbazaar.com/fashion/trends/a73494709/fall-boot-trends-2026/) [![A collage of fashion outfits featuring bold styles and colors in a home setting.](https://hips.hearstapps.com/hmg-prod/images/56b0f406-31f6-4dbf-8463-6f3fe24f7e94.jpg?crop=0.5624xw:1xh;center,top&resize=360:*)\\
+The Best Dressed Celebs at the Governors Awards](https://www.harpersbazaar.com/fashion/a74434845/the-best-dressed-celebrities-at-the-2026-governors-awards/) [![Various jewelry pieces including necklaces, bracelets, and rings displayed against a white background.](https://hips.hearstapps.com/hmg-prod/images/513bd3ff-6744-40bc-88c0-90b7d4c59abf.png?crop=0.992227979275xw:1xh;center,top&resize=360:*)\\
 \\
-How to Wear J.Crew When You’re Not Quite Preppy](https://www.harpersbazaar.com/fashion/trends/a73533320/alternative-jcrew-styling-outfits/)
+From Harper's BAZAAR for Pandora\\
+\\
+**My Holiday Wish List Includes One Brand Only**](https://www.harpersbazaar.com/fashion/a74347498/my-holiday-wish-list-includes-one-brand-only/)
 
 Advertisement - Continue Reading Below
 
-[![HBZ jazz shoes in a stylish design for dancers](https://hips.hearstapps.com/hmg-prod/images/03940376-d847-40d8-ae7c-c385616a22b8.jpg?crop=0.5625xw:1xh;center,top&resize=360:*)\\
+[![Close-up of a woman wearing sparkling earrings and a unique ring, showcasing elegant jewelry details.](https://hips.hearstapps.com/hmg-prod/images/eae894e2-f2e9-4548-8144-e8df1ff9d106.jpg?crop=1xw:1.0xh;center,top&resize=360:*)\\
 \\
-Jazz Shoes Are the New Ballet Flats](https://www.harpersbazaar.com/fashion/trends/a71414138/jazz-shoes-trend-2026/) [![Collection of stylish black women's shoes displayed in a collage format.](https://hips.hearstapps.com/hmg-prod/images/833c18d9-9046-4ab6-bf3e-8dc15f8eda14.jpg?crop=0.5624xw:1xh;center,top&resize=360:*)\\
+From Harper's BAZAAR for Blue Nile\\
 \\
-Opera Shoes Are Having a Moment](https://www.harpersbazaar.com/fashion/trends/a73348238/opera-pumps-trend-2026/) [![Young woman in a black leather jacket holding a denim tote bag adorned with accessories and a red polka dot scarf.](https://hips.hearstapps.com/hmg-prod/images/e492c5d5-7163-4f7b-84f8-b6c593e05f60.jpg?crop=1xw:1.0xh;center,top&resize=360:*)\\
+The Hero: Blue Nile Modern Pavé Oval Signet Ring](https://www.harpersbazaar.com/fashion/a74040618/the-hero-blue-nile-modern-pave-oval-signet-ring-in-14k-yellow-gold-with-diamonds/) [![A collage showcasing various iconic outfits worn by Princess Diana throughout her life.](https://hips.hearstapps.com/hmg-prod/images/1ca23597-26e0-4141-a8ba-91fe040a36f6.jpg?crop=0.562xw:1xh;0.229xw,0xh&resize=360:*)\\
 \\
-Gap’s Debut Handbag Collection Arrives This Fall](https://www.harpersbazaar.com/fashion/trends/a73571359/gapbag-collection/) [![Fashionable women in various outfits showcasing modern street style trends.](https://hips.hearstapps.com/hmg-prod/images/4992a807-edeb-416d-9fce-b10737cb1ee1.jpg?crop=0.5625xw:1xh;center,top&resize=360:*)\\
+A Timeline of Princess Diana’s Best Looks](https://www.harpersbazaar.com/fashion/street-style/g71796192/princess-diana-best-looks-style-evolution/) [![Five women dressed in stylish outfits showcasing various fashion trends on a city street.](https://hips.hearstapps.com/hmg-prod/images/8d568e78-650b-4200-89a1-082f0449d4ca.jpg?crop=0.562xw:1xh;0.413xw,0xh&resize=360:*)\\
 \\
-Your Fall Outfit Playbook Is Here](https://www.harpersbazaar.com/fashion/trends/a73296450/best-fall-outfits-2026/)
+The Ultimate Guide to Styling Boots for Fall](https://www.harpersbazaar.com/fashion/trends/a73996276/how-to-style-boots-fall-outfits/) [![Model in a flowing blue dress with a black handbag, posed against a minimalist background.](https://hips.hearstapps.com/hmg-prod/images/af6e36c4-27cb-426e-8316-bc0719f9bf5a.png?crop=1xw:0.805664830842xh;center,top&resize=360:*)\\
+\\
+Exclusive—Shop Liffner’s Early Black Friday Sale](https://www.harpersbazaar.com/fashion/trends/a74467622/liffner-black-friday-sale-2026/)
 
-[![Five women showcasing diverse fashionable outfits on city streets, featuring various styles and accessories.](https://hips.hearstapps.com/hmg-prod/images/ab34e93d-ea27-476a-adcf-2ceaeb593a6c.jpg?crop=0.5624xw:1xh;center,top&resize=360:*)\\
+[![A collage of culinary and dining elements including table settings, recipe cards, and various food items.](https://hips.hearstapps.com/hmg-prod/images/2d0fcca3-8922-4f22-8ba4-4a779c66abc3.jpg?crop=0.457xw:0.813xh;0.257xw,0.078xh&resize=360:*)\\
 \\
-7 Fresh Ways to Style Loafers This Fall](https://www.harpersbazaar.com/fashion/trends/a73593141/how-to-style-loafers-fall-outfits/) [![Fashion collage featuring women in various outfits and accessories, including dresses, blouses, bags, and shoes.](https://hips.hearstapps.com/hmg-prod/images/b53a5eb4-e022-4add-8977-732ec0bcb641.jpg?crop=0.562xw:1xh;0.192xw,0xh&resize=360:*)\\
+The Best Hostess Gifts for Holiday Parties](https://www.harpersbazaar.com/fashion/trends/a74394016/best-hostess-holiday-gifts/) [![Fashion collage featuring women in various outfits and accessories, including dresses, blouses, bags, and shoes.](https://hips.hearstapps.com/hmg-prod/images/b53a5eb4-e022-4add-8977-732ec0bcb641.jpg?crop=0.562xw:1xh;0.192xw,0xh&resize=360:*)\\
 \\
-Your Essential Fall Capsule Wardrobe](https://www.harpersbazaar.com/fashion/trends/g73287109/fall-capsule-wardrobe-2026/) [![Celebrity Sightings: Day 4 - The 79th Annual Cannes Film Festival](https://hips.hearstapps.com/hmg-prod/images/f60b01ca-8455-45f8-b06f-ce64b79b92ab.jpeg?crop=1xw:0.750480769231xh;center,top&resize=360:*)\\
+Your Essential Fall Capsule Wardrobe](https://www.harpersbazaar.com/fashion/trends/g73287109/fall-capsule-wardrobe-2026/) [![HBZ jazz shoes in a stylish design for dancers](https://hips.hearstapps.com/hmg-prod/images/03940376-d847-40d8-ae7c-c385616a22b8.jpg?crop=0.5625xw:1xh;center,top&resize=360:*)\\
 \\
-Put Down Your White Sneakers. Try These Instead.](https://www.harpersbazaar.com/fashion/trends/g71337748/best-metallic-sneakers/) [![Five stylish women showcasing diverse fashion looks on city streets.](https://hips.hearstapps.com/hmg-prod/images/c03982fd-2841-45c0-acd3-979dba006379.jpg?crop=0.5624xw:1xh;center,top&resize=360:*)\\
+Jazz Shoes Are the New Ballet Flats](https://www.harpersbazaar.com/fashion/trends/a71414138/jazz-shoes-trend-2026/) [![Fashion runway showcasing various stylish winter outerwear and accessories worn by diverse models.](https://hips.hearstapps.com/hmg-prod/images/cec99d03-bc9e-46e5-bf8f-b87d40b0c478.jpg?crop=0.562xw:1xh;0.327xw,0xh&resize=360:*)\\
 \\
-It’s Time for a Fall Sneaker Refresh](https://www.harpersbazaar.com/fashion/trends/a73375392/fall-sneaker-trends-2026/)
+The Coat Trends We’re About to See Everywhere](https://www.harpersbazaar.com/fashion/trends/a74350243/winter-coat-trends-2027/)
 
 Advertisement - Continue Reading Below
 

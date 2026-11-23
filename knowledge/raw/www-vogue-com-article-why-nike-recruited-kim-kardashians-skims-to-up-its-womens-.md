@@ -2,7 +2,7 @@
 url: https://www.vogue.com/article/why-nike-recruited-kim-kardashians-skims-to-up-its-womens-game
 source_type: vogue.com
 title: Why Nike recruited Kim Kardashian to up its women's game | Vogue
-scraped_at: 2026-11-16T14:23:13.356260+00:00
+scraped_at: 2026-11-23T16:57:24.388671+00:00
 ---
 
 [Skip to main content](https://www.vogue.com/article/why-nike-recruited-kim-kardashians-skims-to-up-its-womens-game#main-content)
@@ -14,14 +14,6 @@ Save StorySave this story
 Nike CEO Elliot Hill is [on a mission](https://www.voguebusiness.com/story/companies/sport-as-our-north-star-new-nike-ceo-unveils-turnaround-plan) to get Nike [back on track](https://www.voguebusiness.com/story/companies/nike-revenues-fall-10-ahead-of-ceo-switch-up). His latest recruit? Kim Kardashian.
 
 On 18 February, Nike announced the launch of a collaborative sub-brand with Kardashian’s Skims, called NikeSkims. Really, the deal has been in place since before Hill’s [return to the brand](https://www.voguebusiness.com/story/companies/what-nikes-new-ceo-needs-to-do-from-here), dating back to October 2023. The brand launch is framed as “for women”, and the companies promise apparel geared towards fitness and activewear, in line with Nike’s [recommitment](https://www.voguebusiness.com/story/companies/sport-as-our-north-star-new-nike-ceo-unveils-turnaround-plan) to centring sport, if you look at Skims’s shapers through the lens of performancewear. The first collection will debut this spring in select stores, followed by a global push in 2026 that will include expansion to new markets and retail locations as well as wholesale. Nike shares shot up 6.2 per cent on Tuesday afternoon.
-
-### Vogue Business: Daily
-
-Insights, updates, and alerts to help you make better business decisions.
-
-SIGN UP
-
-By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
 
 “We’re energised by the opportunity to build a new brand and shake things up for the next generation of athletes with NikeSkims,” Heidi O’Neill, president of consumer, product and brand, said in a press release. “We will invite even more athletes into sport and movement with product that makes them feel strong and sexy.”
 
@@ -51,33 +43,7 @@ Earlier this month, Nike made its first major women’s splash under Hill, debut
 
 Most Popular
 
-- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
-
-
-
-
-
-
-
-Wellness
-
-
-
-
-
-[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
-
-
-
-
-
-By Rachael Akhidenor
-
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -93,7 +59,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -101,11 +67,9 @@ Beauty
 
 
 
-By Amy Francombe
+By Tracy Achonwa
 
-- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
+- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -113,13 +77,15 @@ By Amy Francombe
 
 
 
-Business
+
+
+Sustainability
 
 
 
 
 
-[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -127,7 +93,33 @@ Business
 
 
 
-By Joe Bobowicz
+By Jessica Binns
+
+- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
+
+
+
+
+
+
+
+
+
+Beauty
+
+
+
+
+
+[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
+
+
+
+
+
+
+
+By Kati Chitrakorn
 
 
 And it’s a bigger effort. Previous fashion collabs (Bode, Jacquemus, for instance) were incredibly hard to acquire. NikeSkims, as a standalone brand, promises to be a mass market play, widely accessible in owned and retailer locations. (Though the price point is still under wraps.) “This is the biggest sign in a long time that I’ve seen of Nike showing that it’s investing in its female consumer rather than talking about it,” says Daniel-Yaw Miller, author of the Sportsverse Substack and brand advisor.
@@ -141,33 +133,7 @@ It also signals Nike’s commitment to developing technical products for women. 
 
 Most Popular
 
-- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
-
-
-
-
-
-
-
-Wellness
-
-
-
-
-
-[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
-
-
-
-
-
-By Rachael Akhidenor
-
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -183,7 +149,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -191,11 +157,9 @@ Beauty
 
 
 
-By Amy Francombe
+By Tracy Achonwa
 
-- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
+- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -203,13 +167,15 @@ By Amy Francombe
 
 
 
-Business
+
+
+Sustainability
 
 
 
 
 
-[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -217,7 +183,33 @@ Business
 
 
 
-By Joe Bobowicz
+By Jessica Binns
+
+- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
+
+
+
+
+
+
+
+
+
+Beauty
+
+
+
+
+
+[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
+
+
+
+
+
+
+
+By Kati Chitrakorn
 
 
 These learnings are likely to bleed out beyond the sub-brand to Nike’s main women’s line, Miller adds. “Nike could use it to inform how it designs the rest of its products for women and take insights based on the data — they get to understand what works and what doesn’t.” (On the flip side, Skims will also gain access to Nike’s more technical activewear tech.)
@@ -232,33 +224,7 @@ These days, consumers want products that work, experts agree, so emphasis needs 
 
 Most Popular
 
-- [![The 5 Wellness Trends That Will Define 2027](https://assets.vogue.com/photos/6af60b9cef8356238d9010d4/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
-
-
-
-
-
-
-
-Wellness
-
-
-
-
-
-[The 5 Wellness Trends That Will Define 2027](https://www.vogue.com/article/the-5-wellness-trends-that-will-define-2027#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
-
-
-
-
-
-By Rachael Akhidenor
-
-- [![What the “Ferritin Face” Trend Says About the Future of Beauty](https://assets.vogue.com/photos/6aec6f0f51640559622b7e61/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -274,7 +240,7 @@ Beauty
 
 
 
-[What the “Ferritin Face” Trend Says About the Future of Beauty](https://www.vogue.com/article/what-the-ferritin-face-trend-says-about-the-future-of-beauty#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -282,11 +248,9 @@ Beauty
 
 
 
-By Amy Francombe
+By Tracy Achonwa
 
-- [![Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://assets.vogue.com/photos/6af700884edc1b9878653900/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
-
-
+- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -294,13 +258,15 @@ By Amy Francombe
 
 
 
-Business
+
+
+Sustainability
 
 
 
 
 
-[Hugo Boss CEO Daniel Grieder Steps Down Amid Frasers Takeover](https://www.vogue.com/article/hugo-boss-ceo-daniel-grieder-steps-down-amid-frasers-takeover#intcid=c6c3da76-2018-49bf-a800-02e56070636d)
+[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
 
 
 
@@ -308,7 +274,33 @@ Business
 
 
 
-By Joe Bobowicz
+By Jessica Binns
+
+- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
+
+
+
+
+
+
+
+
+
+Beauty
+
+
+
+
+
+[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=5a9ea80c-7df7-489d-b1c4-f6cfd7d20708)
+
+
+
+
+
+
+
+By Kati Chitrakorn
 
 
 This will make or break NikeSkims, Walia says. To succeed the product needs compression and support that adapts to different body types; pieces that move seamlessly between performance and everyday wear (“there’s room to refine this for women, in a post-athleisure world,” she says); and marketing that puts function at the fore. “If the narrative leans too much into aesthetics, it risks being perceived as just another lifestyle brand,” Walia says.
@@ -333,42 +325,34 @@ _Comments, questions or feedback? Email us at_ _[feedback@voguebusiness.com](mai
 
 [Madeleine Schulz](https://www.vogue.com/contributor/madeleine-schulz) is the US Editor at _Vogue Business_, where she covers fashion news, trends, and industry shake-ups and crossovers. She was most recently a reporter and editorial associate at _Vogue Business_ and editorial assistant at _Flaunt_ magazine in Los Angeles. She is based in New York. ... [Read More](https://www.vogue.com/contributor/madeleine-schulz)
 
-### Vogue Business: Daily
-
-Insights, updates, and alerts to help you make better business decisions.
-
-SIGN UP
-
-By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
-
-[![Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://assets.vogue.com/photos/6ae24aa9ce216a575cc7fc10/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[![Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://assets.vogue.com/photos/6ae24aa9ce216a575cc7fc10/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 Fashion
 
-[Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 By Madeleine Schulz
 
-[![K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://assets.vogue.com/photos/6af2fb2d96f917d3779e61b0/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[![K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://assets.vogue.com/photos/6af2fb2d96f917d3779e61b0/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 Skincare
 
-[K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 By Ella Graveney
 
-[![Hanifa Is Relaunching After an 8-Month Hiatus](https://assets.vogue.com/photos/6af34f2b79a0a1a1830a15b1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[![Hanifa Is Relaunching After an 8-Month Hiatus](https://assets.vogue.com/photos/6af34f2b79a0a1a1830a15b1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 Fashion
 
-[Hanifa Is Relaunching After an 8-Month Hiatus](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[Hanifa Is Relaunching After an 8-Month Hiatus](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 By Hilary Milnes
 
-[![The It-Kids of the Philippines](https://assets.vogue.com/photos/6aeb2fbde8f9c5c3db21507d/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-it-kids-of-the-philippines#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[![The It-Kids of the Philippines](https://assets.vogue.com/photos/6aeb2fbde8f9c5c3db21507d/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-it-kids-of-the-philippines#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 Fashion
 
-[The It-Kids of the Philippines](https://www.vogue.com/article/the-it-kids-of-the-philippines#intcid=39084da9-d50b-4b01-83ec-978415493638)
+[The It-Kids of the Philippines](https://www.vogue.com/article/the-it-kids-of-the-philippines#intcid=f4d35668-8bfe-468e-90c2-80c71873e7dd)
 
 By Madeleine Schulz
