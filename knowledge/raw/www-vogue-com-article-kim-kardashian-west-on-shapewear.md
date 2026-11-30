@@ -2,7 +2,7 @@
 url: https://www.vogue.com/article/kim-kardashian-west-on-shapewear
 source_type: vogue.com
 title: Kim Kardashian West: On shapewear | Vogue
-scraped_at: 2026-11-23T16:57:15.770610+00:00
+scraped_at: 2026-11-30T17:55:30.946152+00:00
 ---
 
 [Skip to main content](https://www.vogue.com/article/kim-kardashian-west-on-shapewear#main-content)
@@ -44,7 +44,7 @@ The expansion across product categories allows consumers to build a capsule of n
 
 Most Popular
 
-- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -60,7 +60,7 @@ Beauty
 
 
 
-[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -68,35 +68,9 @@ Beauty
 
 
 
-By Tracy Achonwa
+By Laure Guilbault
 
-- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
-
-
-
-
-
-
-
-
-
-Sustainability
-
-
-
-
-
-[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
-
-
-
-
-
-
-
-By Jessica Binns
-
-- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -112,7 +86,7 @@ Beauty
 
 
 
-[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -121,6 +95,32 @@ Beauty
 
 
 By Kati Chitrakorn
+
+- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+
+
+
+
+
+
+
+
+
+Fashion Industry Trends
+
+
+
+
+
+[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+
+
+
+
+
+
+
+By Joe Bobowicz
 
 
 Nina Marston of Euromonitor says Skims is changing the shapewear market. “It’s ’leisurie’, lingerie or shapewear that you can wear under clothes or on their own, inside and out of the house.” The global underwear market, which includes shapewear, is still expected to decline by 11 per cent in 2020 to $107 billion, according to Euromonitor, but that is a smaller decline than general apparel.
@@ -139,7 +139,7 @@ Gen Z TikTok star Addison Rae was one of many celebrities to feature in the Skim
 
 Most Popular
 
-- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -155,7 +155,7 @@ Beauty
 
 
 
-[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -163,35 +163,9 @@ Beauty
 
 
 
-By Tracy Achonwa
+By Laure Guilbault
 
-- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
-
-
-
-
-
-
-
-
-
-Sustainability
-
-
-
-
-
-[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
-
-
-
-
-
-
-
-By Jessica Binns
-
-- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -207,7 +181,7 @@ Beauty
 
 
 
-[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -216,6 +190,32 @@ Beauty
 
 
 By Kati Chitrakorn
+
+- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+
+
+
+
+
+
+
+
+
+Fashion Industry Trends
+
+
+
+
+
+[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+
+
+
+
+
+
+
+By Joe Bobowicz
 
 
 Whether or not it is a successful marketing gambit, Kardashian West insists the ultra-rapid sell-out of product has taken her by surprise. “It’s just honestly a demand issue, which is the best problem to have, obviously,” she says. “Every time we think that we order a big enough order, once people start receiving the products and feel the quality, by the time we restock, it sometimes sells out even quicker than the initial launch.” Skims has had over three million waitlist sign-ups since launch, according to the brand.
@@ -236,7 +236,7 @@ The body-positivity movement has pushed [diversity and inclusion](https://www.mc
 
 Most Popular
 
-- [![Wig Business Is Big Business](https://assets.vogue.com/photos/6aff45fc39be3ca4cdfaa741/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -252,7 +252,7 @@ Beauty
 
 
 
-[Wig Business Is Big Business](https://www.vogue.com/article/wig-business-is-big-business#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -260,35 +260,9 @@ Beauty
 
 
 
-By Tracy Achonwa
+By Laure Guilbault
 
-- [![What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://assets.vogue.com/photos/6b040d4a78a244f24f3ea66e/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
-
-
-
-
-
-
-
-
-
-Sustainability
-
-
-
-
-
-[What the EU’s Plan to Abandon the Green Claims Directive Means for Fashion](https://www.vogue.com/article/what-the-eus-plan-to-abandon-the-green-claims-directive-means-for-fashion#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
-
-
-
-
-
-
-
-By Jessica Binns
-
-- [![The New Rules for Selling Beauty in China](https://assets.vogue.com/photos/6b007a639072b58902dc0292/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -304,7 +278,7 @@ Beauty
 
 
 
-[The New Rules for Selling Beauty in China](https://www.vogue.com/article/the-new-rules-for-selling-beauty-in-china#intcid=efee0aca-7266-45e7-9ffa-1ce1ddd56b99)
+[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
 
 
 
@@ -313,6 +287,32 @@ Beauty
 
 
 By Kati Chitrakorn
+
+- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+
+
+
+
+
+
+
+
+
+Fashion Industry Trends
+
+
+
+
+
+[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+
+
+
+
+
+
+
+By Joe Bobowicz
 
 
 In September, Skims was criticised on social media for launching maternity shapewear. “There were some people that didn’t understand what it was really trying to do,” says Kardashian West. “I wanted it to be extra comfortable and secure to provide support.”
@@ -347,34 +347,26 @@ _Comments, questions or feedback? Email us at_ [_feedback@voguebusiness.com_](ma
 - [Instagram](https://www.instagram.com/lucy_maguire_/?hl=en)
 - [LinkedIn](https://www.linkedin.com/in/lucy-maguire-174807118/?originalSubdomain=uk)
 
-[![Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://assets.vogue.com/photos/6ae24aa9ce216a575cc7fc10/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
-
 Fashion
 
-[Hailey! Kendall! Bella! Inside Activewear’s Mega-Influencer Race](https://www.vogue.com/article/hailey-kendall-bella-inside-activewears-mega-influencer-wars#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
-
-By Madeleine Schulz
-
-[![The Great Couture Comeback](https://assets.vogue.com/photos/6ae3479deb8cd13c6b34b1a1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-great-couture-comeback#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
-
-Fashion
-
-[The Great Couture Comeback](https://www.vogue.com/article/the-great-couture-comeback#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
-
-By Ashley Ogawa Clarke
-
-[![The Hidden Cost of a Hit Product](https://assets.vogue.com/photos/6afdd070ed687f8e4438e726/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
-
-Fashion
-
-[The Hidden Cost of a Hit Product](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
+[The Hidden Cost of a Hit Product](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
 
 By Jack Stanley
 
-[![More Pieces, More Possibilities: How to Merchandise Maximalism](https://assets.vogue.com/photos/6ae0b2d487fadb191e729373/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/more-pieces-more-possibilities-how-to-merchandise-maximalism#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
+Fashion
+
+[Kim Kardashian Brings a Piece of ’90s Vintage Into 2026](https://www.vogue.com/article/kim-kardashian-90s-dolce-and-gabbana-vintage-alls-fair-2026-11-04#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
+
+By Hannah Jackson
 
 Fashion
 
-[More Pieces, More Possibilities: How to Merchandise Maximalism](https://www.vogue.com/article/more-pieces-more-possibilities-how-to-merchandise-maximalism#intcid=e97297ea-0a24-4dfc-bd1a-8786d13f3602)
+[Cut It Out! Hollywood’s Red Carpets Are Finding New Ways to Show Skin](https://www.vogue.com/article/hollywoods-red-carpets-are-finding-new-ways-to-show-skin#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
 
-By Madeleine Schulz
+By Anna Cafolla
+
+Fashion
+
+[The Under-The-Radar Brands the Best Dressed List Loved in 2026](https://www.vogue.com/article/under-the-radar-brands-the-best-dressed-list-loved-in-2026#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
+
+By Anna Cafolla
