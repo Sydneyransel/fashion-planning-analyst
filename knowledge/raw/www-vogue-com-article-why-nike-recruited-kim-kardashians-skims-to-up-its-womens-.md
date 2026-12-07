@@ -2,7 +2,7 @@
 url: https://www.vogue.com/article/why-nike-recruited-kim-kardashians-skims-to-up-its-womens-game
 source_type: vogue.com
 title: Why Nike recruited Kim Kardashian to up its women's game | Vogue
-scraped_at: 2026-11-30T17:55:36.104283+00:00
+scraped_at: 2026-12-07T17:59:13.751858+00:00
 ---
 
 [Skip to main content](https://www.vogue.com/article/why-nike-recruited-kim-kardashians-skims-to-up-its-womens-game#main-content)
@@ -43,7 +43,7 @@ Earlier this month, Nike made its first major women’s splash under Hill, debut
 
 Most Popular
 
-- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+- [![The 5 Beauty Trends That Will Define 2027](https://assets.vogue.com/photos/6b11bb66faa78e40d0c18535/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -59,7 +59,7 @@ Beauty
 
 
 
-[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+[The 5 Beauty Trends That Will Define 2027](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -67,35 +67,9 @@ Beauty
 
 
 
-By Laure Guilbault
+By Amy Francombe
 
-- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
-
-
-
-
-
-
-
-
-
-Beauty
-
-
-
-
-
-[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
-
-
-
-
-
-
-
-By Kati Chitrakorn
-
-- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+- [![Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://assets.vogue.com/photos/6b0dd83807c047274fc1871c/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -105,13 +79,13 @@ By Kati Chitrakorn
 
 
 
-Fashion Industry Trends
+Fashion
 
 
 
 
 
-[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+[Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -119,7 +93,33 @@ Fashion Industry Trends
 
 
 
-By Joe Bobowicz
+By Madeleine Schulz
+
+- [![How New Balance Scouts the Next Generation of Talent](https://assets.vogue.com/photos/6b12e599737ba4f106446a50/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
+
+
+
+
+
+
+
+
+
+Retail
+
+
+
+
+
+[How New Balance Scouts the Next Generation of Talent](https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
+
+
+
+
+
+
+
+By Elektra Kotsoni
 
 
 And it’s a bigger effort. Previous fashion collabs (Bode, Jacquemus, for instance) were incredibly hard to acquire. NikeSkims, as a standalone brand, promises to be a mass market play, widely accessible in owned and retailer locations. (Though the price point is still under wraps.) “This is the biggest sign in a long time that I’ve seen of Nike showing that it’s investing in its female consumer rather than talking about it,” says Daniel-Yaw Miller, author of the Sportsverse Substack and brand advisor.
@@ -133,7 +133,7 @@ It also signals Nike’s commitment to developing technical products for women. 
 
 Most Popular
 
-- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+- [![The 5 Beauty Trends That Will Define 2027](https://assets.vogue.com/photos/6b11bb66faa78e40d0c18535/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -149,7 +149,7 @@ Beauty
 
 
 
-[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+[The 5 Beauty Trends That Will Define 2027](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -157,35 +157,9 @@ Beauty
 
 
 
-By Laure Guilbault
+By Amy Francombe
 
-- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
-
-
-
-
-
-
-
-
-
-Beauty
-
-
-
-
-
-[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
-
-
-
-
-
-
-
-By Kati Chitrakorn
-
-- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+- [![Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://assets.vogue.com/photos/6b0dd83807c047274fc1871c/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -195,13 +169,13 @@ By Kati Chitrakorn
 
 
 
-Fashion Industry Trends
+Fashion
 
 
 
 
 
-[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+[Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -209,7 +183,33 @@ Fashion Industry Trends
 
 
 
-By Joe Bobowicz
+By Madeleine Schulz
+
+- [![How New Balance Scouts the Next Generation of Talent](https://assets.vogue.com/photos/6b12e599737ba4f106446a50/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
+
+
+
+
+
+
+
+
+
+Retail
+
+
+
+
+
+[How New Balance Scouts the Next Generation of Talent](https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
+
+
+
+
+
+
+
+By Elektra Kotsoni
 
 
 These learnings are likely to bleed out beyond the sub-brand to Nike’s main women’s line, Miller adds. “Nike could use it to inform how it designs the rest of its products for women and take insights based on the data — they get to understand what works and what doesn’t.” (On the flip side, Skims will also gain access to Nike’s more technical activewear tech.)
@@ -224,7 +224,7 @@ These days, consumers want products that work, experts agree, so emphasis needs 
 
 Most Popular
 
-- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+- [![The 5 Beauty Trends That Will Define 2027](https://assets.vogue.com/photos/6b11bb66faa78e40d0c18535/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -240,7 +240,7 @@ Beauty
 
 
 
-[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+[The 5 Beauty Trends That Will Define 2027](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -248,35 +248,9 @@ Beauty
 
 
 
-By Laure Guilbault
+By Amy Francombe
 
-- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
-
-
-
-
-
-
-
-
-
-Beauty
-
-
-
-
-
-[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
-
-
-
-
-
-
-
-By Kati Chitrakorn
-
-- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+- [![Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://assets.vogue.com/photos/6b0dd83807c047274fc1871c/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -286,13 +260,13 @@ By Kati Chitrakorn
 
 
 
-Fashion Industry Trends
+Fashion
 
 
 
 
 
-[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=12214c42-d12e-430e-a0a0-bf4043470627)
+[Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
 
 
 
@@ -300,7 +274,33 @@ Fashion Industry Trends
 
 
 
-By Joe Bobowicz
+By Madeleine Schulz
+
+- [![How New Balance Scouts the Next Generation of Talent](https://assets.vogue.com/photos/6b12e599737ba4f106446a50/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
+
+
+
+
+
+
+
+
+
+Retail
+
+
+
+
+
+[How New Balance Scouts the Next Generation of Talent](https://www.vogue.com/article/how-new-balance-scouts-the-next-generation-of-talent#intcid=a50546b3-9c8a-4b4e-8df6-2124b1af5eea)
+
+
+
+
+
+
+
+By Elektra Kotsoni
 
 
 This will make or break NikeSkims, Walia says. To succeed the product needs compression and support that adapts to different body types; pieces that move seamlessly between performance and everyday wear (“there’s room to refine this for women, in a post-athleisure world,” she says); and marketing that puts function at the fore. “If the narrative leans too much into aesthetics, it risks being perceived as just another lifestyle brand,” Walia says.
@@ -325,26 +325,34 @@ _Comments, questions or feedback? Email us at_ _[feedback@voguebusiness.com](mai
 
 [Madeleine Schulz](https://www.vogue.com/contributor/madeleine-schulz) is the US Editor at _Vogue Business_, where she covers fashion news, trends, and industry shake-ups and crossovers. She was most recently a reporter and editorial associate at _Vogue Business_ and editorial assistant at _Flaunt_ magazine in Los Angeles. She is based in New York. ... [Read More](https://www.vogue.com/contributor/madeleine-schulz)
 
+[![How to Get a Retail Partnership Right with Net-a-Porter’s Heather Kaminetsky and Anna Sui](https://assets.vogue.com/photos/6b0d9ab069e344e30c1b53cf/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/how-to-get-a-retail-partnership-right-with-net-a-porters-heather-kaminetsky-and-anna-sui#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
+
+Events
+
+[How to Get a Retail Partnership Right with Net-a-Porter’s Heather Kaminetsky and Anna Sui](https://www.vogue.com/article/how-to-get-a-retail-partnership-right-with-net-a-porters-heather-kaminetsky-and-anna-sui#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
+
+By Elektra Kotsoni
+
+[![Who Will Win the Chinese Sportswear Race?](https://assets.vogue.com/photos/6b0050e89072b58902dbfeca/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/who-will-win-the-chinese-sportswear-race#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
+
+Fashion
+
+[Who Will Win the Chinese Sportswear Race?](https://www.vogue.com/article/who-will-win-the-chinese-sportswear-race#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
+
+By Ashley Ogawa Clarke
+
+[![K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://assets.vogue.com/photos/6af2fb2d96f917d3779e61b0/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
+
 Skincare
 
-[K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=a5525889-b600-418f-9cc6-af8c88ec932e)
+[K-Beauty Brand Anua Cracked TikTok. What’s Next?](https://www.vogue.com/article/k-beauty-brand-anua-cracked-tiktok-whats-next#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
 
 By Ella Graveney
 
-Fashion
-
-[Kim Kardashian Is Dressing for Team Lewis Hamilton](https://www.vogue.com/article/kim-kardashian-is-dressing-for-team-lewis-hamilton-2026-11-21#intcid=a5525889-b600-418f-9cc6-af8c88ec932e)
-
-By Anna Cafolla
+[![Hanifa Is Relaunching After an 8-Month Hiatus](https://assets.vogue.com/photos/6af34f2b79a0a1a1830a15b1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
 
 Fashion
 
-[Hanifa Is Relaunching After an 8-Month Hiatus](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=a5525889-b600-418f-9cc6-af8c88ec932e)
+[Hanifa Is Relaunching After an 8-Month Hiatus](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=a10752e6-95f2-47f5-8787-461014400b4a)
 
 By Hilary Milnes
-
-Fashion
-
-[Kim Kardashian Brings a Piece of ’90s Vintage Into 2026](https://www.vogue.com/article/kim-kardashian-90s-dolce-and-gabbana-vintage-alls-fair-2026-11-04#intcid=a5525889-b600-418f-9cc6-af8c88ec932e)
-
-By Hannah Jackson

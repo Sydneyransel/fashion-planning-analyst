@@ -2,7 +2,7 @@
 url: https://skims.com/pages/about
 source_type: skims.com
 title: About | SKIMS
-scraped_at: 2026-11-30T17:54:49.991860+00:00
+scraped_at: 2026-12-07T17:58:27.402289+00:00
 ---
 
 [Skip to main content](https://skims.com/pages/about#main-content)
@@ -12,8 +12,6 @@ scraped_at: 2026-11-30T17:54:49.991860+00:00
 # SKIMS is a solutions-oriented brand creating the next generation of underwear, loungewear and shapewear.
 
 We are setting new standards by providing solutions for every body. From technically constructed shapewear that enhances your curves to underwear that stretches to twice its size, our goal is to consistently innovate on the past and advance our industry for the future.
-
-Cyber Monday
 
 New
 
@@ -80,15 +78,13 @@ Shop Best Sellers
 
 ## EXPLORE MORE
 
-[![COTTON JERSEY FOLDOVER CAPRI | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-PAN-6154W-SOT-FLT_d932f97e-6728-4ad2-8578-5fafcc3dda03_grande.jpg?v=1782756808&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-foldover-capri-soot "COTTON JERSEY FOLDOVER CAPRI | SOOT")
+[![COTTON JERSEY LONG SLEEVE T-SHIRT | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0647-SOT-FLT_2781d3b4-eded-4093-ba43-0d16b1ad2c56_grande.jpg?v=1767136370&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot "COTTON JERSEY LONG SLEEVE T-SHIRT | SOOT")
 
 [COTTON JERSEY\\
 \\
-**FOLDOVER CAPRI**\\
+**LONG SLEEVE T-SHIRT**\\
 \\
-$64$30.80](https://skims.com/products/cotton-jersey-foldover-capri-soot)
-
-30% OFF
+$58](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
 
 Color
 
@@ -100,105 +96,17 @@ Select Size
 
 Add to Bag
 
-[![FITS EVERYBODY PUSH-UP BRA | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BRA-BR-UWR-2295-ONX_grande.jpg?v=1711847312&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-push-up-bra-onyx "FITS EVERYBODY PUSH-UP BRA | ONYX")
+[![COTTON RIB HENLEY LONG SLEEVE | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13400W-CBM-FLT_grande.jpg?v=1787781742&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-henley-long-sleeve-cherry-blossom "COTTON RIB HENLEY LONG SLEEVE | CHERRY BLOSSOM")
 
-[FITS EVERYBODY\\
+[COTTON RIB\\
 \\
-**PUSH-UP BRA**\\
+**HENLEY LONG SLEEVE**\\
 \\
-$58$28](https://skims.com/products/fits-everybody-push-up-bra-onyx)
-
-30% OFF
+$64](https://skims.com/products/cotton-rib-henley-long-sleeve-cherry-blossom)
 
 Color
 
-onyx
-
-Select Band Size
-
-Select Band Size
-
-Select Cup Size
-
-Select Cup Size
-
-Add to Bag
-
-[![FITS EVERYBODY LACE UNLINED SCOOP BRA | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BA-DEM-9062-ESP-FLT_13f108b6-f327-43a8-b915-ed6b42871c09_grande.jpg?v=1787343636&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-espresso "FITS EVERYBODY LACE UNLINED SCOOP BRA | ESPRESSO")
-
-[FITS EVERYBODY LACE\\
-\\
-**UNLINED SCOOP BRA**\\
-\\
-$54$25.90](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-espresso)
-
-30% OFF
-
-Color
-
-espresso
-
-Select Band Size
-
-Select Band Size
-
-Select Cup Size
-
-Select Cup Size
-
-Add to Bag
-
-[![NikeSKIMS FOOTWEAR WAFFLE RACER | BAROQUE BROWN AND VELVET BROWN](https://skims.imgix.net/s/files/1/0259/5448/4284/files/NIKESKIMS-IW3882-200-FLT-1_grande.jpg?v=1793820306&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/nikeskims-footwear-waffle-racer-baroque-brown-and-velvet-brown "NikeSKIMS FOOTWEAR WAFFLE RACER | BAROQUE BROWN AND VELVET BROWN")
-
-[NikeSKIMS FOOTWEAR\\
-\\
-**WAFFLE RACER**\\
-\\
-$130](https://skims.com/products/nikeskims-footwear-waffle-racer-baroque-brown-and-velvet-brown)
-
-Color
-
-baroque brown and velvet brown
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![SKIMS BODY UNDERWIRE THONG BODYSUIT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SHAPEWEAR-BD-THG-3286-ONX_grande.jpg?v=1753894980&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx "SKIMS BODY UNDERWIRE THONG BODYSUIT | ONYX")
-
-[SKIMS BODY\\
-\\
-**UNDERWIRE THONG BODYSUIT**\\
-\\
-$138$67.20](https://skims.com/products/skims-body-underwire-thong-bodysuit-onyx)
-
-30% OFF
-
-Color
-
-onyx
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON JERSEY T-SHIRT | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0638-MRT-FLT_grande.jpg?v=1792781168&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-t-shirt-merlot "COTTON JERSEY T-SHIRT | MERLOT")
-
-[COTTON JERSEY\\
-\\
-**T-SHIRT**\\
-\\
-$48$23.10](https://skims.com/products/cotton-jersey-t-shirt-merlot)
-
-30% OFF
-
-Color
-
-merlot
+cherry blossom
 
 Select Size
 
@@ -212,9 +120,7 @@ Add to Bag
 \\
 **BALCONETTE PUSH-UP BRA**\\
 \\
-$64$30.80](https://skims.com/products/skims-ultimate-balconette-push-up-bra-clay)
-
-30% OFF
+$64](https://skims.com/products/skims-ultimate-balconette-push-up-bra-clay)
 
 Color
 
@@ -230,19 +136,115 @@ Select Cup Size
 
 Add to Bag
 
-[![COTTON RIB TANK | MARBLE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TNK-0038-MBL_1fd02f30-7b19-4367-90f6-5b452d75c439_grande.jpg?v=1690313907&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-tank-marble "COTTON RIB TANK | MARBLE")
+[![COTTON JERSEY FOLDOVER PANT | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-PNT-0715-SOT-FLT_grande.jpg?v=1739822020&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-foldover-pant-soot "COTTON JERSEY FOLDOVER PANT | SOOT")
 
-[COTTON RIB\\
+[COTTON JERSEY\\
 \\
-**TANK**\\
+**FOLDOVER PANT**\\
 \\
-$38$18.20](https://skims.com/products/cotton-rib-tank-marble)
-
-30% OFF
+$68](https://skims.com/products/cotton-jersey-foldover-pant-soot)
 
 Color
 
-marble
+soot
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![COTTON RIB LEGGING | SOOT CONTRAST](https://skims.imgix.net/s/files/1/0259/5448/4284/files/LG-BTM-13563W-SCNT-DB-SKIMS-LOUNGEWEAR_0028-FR.webp?v=1791845404&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-legging-soot-contrast "COTTON RIB LEGGING | SOOT CONTRAST")
+
+[COTTON RIB\\
+\\
+**LEGGING**\\
+\\
+$64$38](https://skims.com/products/cotton-rib-legging-soot-contrast)
+
+Color
+
+soot contrast
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SKIMS ULTIMATE TEARDROP PUSH-UP BRA | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-1881-ONX_826cb71e-a716-49ce-8388-c85d69f5ff09_grande.jpg?v=1691617003&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-onyx "SKIMS ULTIMATE TEARDROP PUSH-UP BRA | ONYX")
+
+[SKIMS ULTIMATE\\
+\\
+**TEARDROP PUSH-UP BRA**\\
+\\
+$64](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-onyx)
+
+Color
+
+onyx
+
+Select Band Size
+
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
+
+Add to Bag
+
+[![FITS EVERYBODY LACE UNLINED SCOOP BRA | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-2689-ONX_66c60781-b2c6-498b-8102-8a5a033cd769_grande.jpg?v=1708555246&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx "FITS EVERYBODY LACE UNLINED SCOOP BRA | ONYX")
+
+[FITS EVERYBODY LACE\\
+\\
+**UNLINED SCOOP BRA**\\
+\\
+$54](https://skims.com/products/fits-everybody-lace-unlined-scoop-bra-onyx)
+
+Color
+
+onyx
+
+Select Band Size
+
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
+
+Add to Bag
+
+[![COTTON JERSEY STRAIGHT LEG PANT | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-AP-PNT-1384-SOT_grande.jpg?v=1714002371&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-straight-leg-pant-soot "COTTON JERSEY STRAIGHT LEG PANT | SOOT")
+
+[COTTON JERSEY\\
+\\
+**STRAIGHT LEG PANT**\\
+\\
+$68](https://skims.com/products/cotton-jersey-straight-leg-pant-soot)
+
+Color
+
+soot
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SWEATER KNIT CABLE ZIP UP HOODIE | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13391W-CBM-FLT_grande.jpg?v=1792781265&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/sweater-knit-cable-zip-up-hoodie-cherry-blossom "SWEATER KNIT CABLE ZIP UP HOODIE | CHERRY BLOSSOM")
+
+[SWEATER KNIT\\
+\\
+**CABLE ZIP UP HOODIE**\\
+\\
+$128$76](https://skims.com/products/sweater-knit-cable-zip-up-hoodie-cherry-blossom)
+
+Color
+
+cherry blossom
 
 Select Size
 
@@ -256,33 +258,11 @@ Add to Bag
 \\
 **LONG SLEEVE BUTTON UP SET**\\
 \\
-$98$47.60](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
-
-30% OFF
+$98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
 
 Color
 
 brick frosty cabin
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON FLEECE LOGO DOUBLE WAISTBAND PANT | FOG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14031W-FOG-FLT_532a3d96-0a03-4aa1-9293-a71463dbb253_grande.jpg?v=1791228308&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-double-waistband-pant-fog "COTTON FLEECE LOGO DOUBLE WAISTBAND PANT | FOG")
-
-[COTTON FLEECE\\
-\\
-**LOGO DOUBLE WAISTBAND PANT**\\
-\\
-$98$47.60](https://skims.com/products/cotton-fleece-logo-double-waistband-pant-fog)
-
-30% OFF
-
-Color
-
-fog
 
 Select Size
 

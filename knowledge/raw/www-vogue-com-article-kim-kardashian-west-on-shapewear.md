@@ -2,7 +2,7 @@
 url: https://www.vogue.com/article/kim-kardashian-west-on-shapewear
 source_type: vogue.com
 title: Kim Kardashian West: On shapewear | Vogue
-scraped_at: 2026-11-30T17:55:30.946152+00:00
+scraped_at: 2026-12-07T17:59:09.327709+00:00
 ---
 
 [Skip to main content](https://www.vogue.com/article/kim-kardashian-west-on-shapewear#main-content)
@@ -15,6 +15,14 @@ Kim Kardashian West is just like you and me. Really. “I honestly didn't know w
 
 In business terms, it’s worked out pretty well. In June, Kardashian West sold a 20 per cent stake in her beauty brand KKW Beauty to beauty conglomerate Coty for a tidy $200 million. And her shapewear brand, Skims, has sold some three million units since its launch in September 2019. Even an initial misstep — the original ill-considered brand name of Kimono had to be rapidly withdrawn — proved no more than a glitch.
 
+### Vogue Business: Daily
+
+Insights, updates, and alerts to help you make better business decisions.
+
+SIGN UP
+
+By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
+
 The first hint of a move into the shapewear market dates back to January 2019 when Kardashian West flew to Miami for a Met Gala fitting with designer Manfred Thierry Mugler. An Instagram post of herself, with Mugler, showed her wearing nothing but a nude tank top and cycling shorts. What the 1.8 million people who liked the post didn’t know was that Kardashian West was wearing early samples of Skims.
 
 The brand has signalled a buzzy new era for shapewear. It features nine shades and sizing from XXS to XXXXXL, all wrapped around the alluring marketing clout of one of the world’s top media celebrities (count those 190 million Instagram followers) — attracting a broader audience than a typical shapewear brand. Skims has built an Instagram following of 2.1 million in double-quick time.
@@ -25,6 +33,18 @@ Kardashian West is keen to focus on the design qualities of the collection as mu
 
 The Skims one-year anniversary campaign images featured celebrities like Rumer Willis, Precious Lee, Amelia Gray and Delilah Belle Hamlin.
 Skims
+
+Cyber Sale — Save 30%
+
+![Subscription Offer](https://assets.vogue.com/photos/6b046e4e46ea563a1270fd0b/original/pass/VOB_Cyber_Site_O&O_Paywall_In-Content_Barrier_Cyber%20Sale_D_T_M_V1.jpg?format=original)
+
+Access reporting, exclusive insights, industry events and member-only trackers for fashion and beauty professionals.
+
+[BECOME A MEMBER](https://www.vogue.com/v2/offers/vob007?source=Site_0_JNY_VOB_DESKTOP_PAYWALL_IN_CONTENT_BARRIER_0_MARTECH_US_CYBER_PARAGRAPH_TEST_ZZ_PANELA&redirectURL=https%3A%2F%2Fwww.vogue.com%2Farticle%2Fkim-kardashian-west-on-shapewear)
+
+Already a member? [Sign In](https://www.vogue.com/auth/initiate?source=JOURNEY_PAYWALL&redirectURL=https%3A%2F%2Fwww.vogue.com%2Farticle%2Fkim-kardashian-west-on-shapewear)
+
+Become a _Vogue Business_ Member to continue. [BECOME A MEMBER](https://www.vogue.com/v2/offers/vob007?source=Site_0_JNY_VOB_DESKTOP_PAYWALL_IN_CONTENT_BARRIER_BAR_0_MARTECH_US_CYBER_PARAGRAPH_TEST_ZZ_PANELA&redirectURL=https%3A%2F%2Fwww.vogue.com%2Farticle%2Fkim-kardashian-west-on-shapewear)
 
 Kardashian West highlights the brand’s design emphasis on comfort, functionality and accessible casual style. Skims quickly evolved beyond the initial focus on core shapewear, helping to propel sales through the pandemic.
 
@@ -44,7 +64,7 @@ The expansion across product categories allows consumers to build a capsule of n
 
 Most Popular
 
-- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+- [![The 5 Beauty Trends That Will Define 2027](https://assets.vogue.com/photos/6b11bb66faa78e40d0c18535/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -60,7 +80,7 @@ Beauty
 
 
 
-[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+[The 5 Beauty Trends That Will Define 2027](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -68,35 +88,9 @@ Beauty
 
 
 
-By Laure Guilbault
+By Amy Francombe
 
-- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
-
-
-
-
-
-
-
-
-
-Beauty
-
-
-
-
-
-[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
-
-
-
-
-
-
-
-By Kati Chitrakorn
-
-- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+- [![Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://assets.vogue.com/photos/6b0dd83807c047274fc1871c/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -106,13 +100,13 @@ By Kati Chitrakorn
 
 
 
-Fashion Industry Trends
+Fashion
 
 
 
 
 
-[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+[Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -120,7 +114,33 @@ Fashion Industry Trends
 
 
 
-By Joe Bobowicz
+By Madeleine Schulz
+
+- [![The Vogue Business People Moves Tracker](https://assets.vogue.com/photos/6942d832d405f1aa30a2559f/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-vogue-business-people-moves-tracker#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
+
+
+
+
+
+
+
+
+
+Companies
+
+
+
+
+
+[The _Vogue Business_ People Moves Tracker](https://www.vogue.com/article/the-vogue-business-people-moves-tracker#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
+
+
+
+
+
+
+
+By Vogue Business Team
 
 
 Nina Marston of Euromonitor says Skims is changing the shapewear market. “It’s ’leisurie’, lingerie or shapewear that you can wear under clothes or on their own, inside and out of the house.” The global underwear market, which includes shapewear, is still expected to decline by 11 per cent in 2020 to $107 billion, according to Euromonitor, but that is a smaller decline than general apparel.
@@ -139,7 +159,7 @@ Gen Z TikTok star Addison Rae was one of many celebrities to feature in the Skim
 
 Most Popular
 
-- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+- [![The 5 Beauty Trends That Will Define 2027](https://assets.vogue.com/photos/6b11bb66faa78e40d0c18535/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -155,7 +175,7 @@ Beauty
 
 
 
-[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+[The 5 Beauty Trends That Will Define 2027](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -163,35 +183,9 @@ Beauty
 
 
 
-By Laure Guilbault
+By Amy Francombe
 
-- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
-
-
-
-
-
-
-
-
-
-Beauty
-
-
-
-
-
-[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
-
-
-
-
-
-
-
-By Kati Chitrakorn
-
-- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+- [![Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://assets.vogue.com/photos/6b0dd83807c047274fc1871c/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -201,13 +195,13 @@ By Kati Chitrakorn
 
 
 
-Fashion Industry Trends
+Fashion
 
 
 
 
 
-[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+[Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -215,7 +209,33 @@ Fashion Industry Trends
 
 
 
-By Joe Bobowicz
+By Madeleine Schulz
+
+- [![The Vogue Business People Moves Tracker](https://assets.vogue.com/photos/6942d832d405f1aa30a2559f/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-vogue-business-people-moves-tracker#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
+
+
+
+
+
+
+
+
+
+Companies
+
+
+
+
+
+[The _Vogue Business_ People Moves Tracker](https://www.vogue.com/article/the-vogue-business-people-moves-tracker#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
+
+
+
+
+
+
+
+By Vogue Business Team
 
 
 Whether or not it is a successful marketing gambit, Kardashian West insists the ultra-rapid sell-out of product has taken her by surprise. “It’s just honestly a demand issue, which is the best problem to have, obviously,” she says. “Every time we think that we order a big enough order, once people start receiving the products and feel the quality, by the time we restock, it sometimes sells out even quicker than the initial launch.” Skims has had over three million waitlist sign-ups since launch, according to the brand.
@@ -236,7 +256,7 @@ The body-positivity movement has pushed [diversity and inclusion](https://www.mc
 
 Most Popular
 
-- [![Puig To Acquire Parfums de Marly and Initio](https://assets.vogue.com/photos/6b09e187afcd91be74154f90/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+- [![The 5 Beauty Trends That Will Define 2027](https://assets.vogue.com/photos/6b11bb66faa78e40d0c18535/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -252,7 +272,7 @@ Beauty
 
 
 
-[Puig To Acquire Parfums de Marly and Initio](https://www.vogue.com/article/puig-to-acquire-parfums-de-marly-and-initio#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+[The 5 Beauty Trends That Will Define 2027](https://www.vogue.com/article/the-5-beauty-trends-that-will-define-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -260,35 +280,9 @@ Beauty
 
 
 
-By Laure Guilbault
+By Amy Francombe
 
-- [![The Rise, Fall, and Future of Makeup Artist-Led Brands](https://assets.vogue.com/photos/6b095f09d22bfa3eacfe5207/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
-
-
-
-
-
-
-
-
-
-Beauty
-
-
-
-
-
-[The Rise, Fall, and Future of Makeup Artist-Led Brands](https://www.vogue.com/article/the-rise-fall-and-future-of-makeup-artist-led-brands#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
-
-
-
-
-
-
-
-By Kati Chitrakorn
-
-- [![The Body and The Teen Drama Fashion Machine](https://assets.vogue.com/photos/6b085fc19b62f4841fe0be6b/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+- [![Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://assets.vogue.com/photos/6b0dd83807c047274fc1871c/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -298,13 +292,13 @@ By Kati Chitrakorn
 
 
 
-Fashion Industry Trends
+Fashion
 
 
 
 
 
-[_The Body_ and The Teen Drama Fashion Machine](https://www.vogue.com/article/the-body-and-the-teen-drama-fashion-machine#intcid=75ff5454-a191-4aea-be8a-1edf2b2a2576)
+[Pantone’s Color of the Year Is Aqua Splash. What Other Colors Will Dominate 2027?](https://www.vogue.com/article/pantones-color-of-the-year-is-aqua-splash-what-other-colors-will-dominate-2027#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
 
 
 
@@ -312,7 +306,33 @@ Fashion Industry Trends
 
 
 
-By Joe Bobowicz
+By Madeleine Schulz
+
+- [![The Vogue Business People Moves Tracker](https://assets.vogue.com/photos/6942d832d405f1aa30a2559f/1:1/w_120%2Ch_120%2Cc_limit/undefined)](https://www.vogue.com/article/the-vogue-business-people-moves-tracker#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
+
+
+
+
+
+
+
+
+
+Companies
+
+
+
+
+
+[The _Vogue Business_ People Moves Tracker](https://www.vogue.com/article/the-vogue-business-people-moves-tracker#intcid=b656888a-ad91-4966-bac2-ed257f6c804b)
+
+
+
+
+
+
+
+By Vogue Business Team
 
 
 In September, Skims was criticised on social media for launching maternity shapewear. “There were some people that didn’t understand what it was really trying to do,” says Kardashian West. “I wanted it to be extra comfortable and secure to provide support.”
@@ -347,26 +367,42 @@ _Comments, questions or feedback? Email us at_ [_feedback@voguebusiness.com_](ma
 - [Instagram](https://www.instagram.com/lucy_maguire_/?hl=en)
 - [LinkedIn](https://www.linkedin.com/in/lucy-maguire-174807118/?originalSubdomain=uk)
 
+### Vogue Business: Daily
+
+Insights, updates, and alerts to help you make better business decisions.
+
+SIGN UP
+
+By signing up, you agree to our [user agreement](https://www.condenast.com/user-agreement) (including [class action waiver and arbitration provisions](https://www.condenast.com/user-agreement#introduction-arbitration-notice)), and acknowledge our [privacy policy](https://www.condenast.com/privacy-policy).
+
+[![The Hidden Cost of a Hit Product](https://assets.vogue.com/photos/6afdd070ed687f8e4438e726/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
+
 Fashion
 
-[The Hidden Cost of a Hit Product](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
+[The Hidden Cost of a Hit Product](https://www.vogue.com/article/the-hidden-cost-of-a-hit-product#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
 
 By Jack Stanley
 
-Fashion
+[![How Ski Season Became a Year-Round Fashion Opportunity](https://assets.vogue.com/photos/6b0eff9b8e39b5b82a5f1592/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/how-ski-season-became-a-year-round-fashion-opportunity#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
 
-[Kim Kardashian Brings a Piece of ’90s Vintage Into 2026](https://www.vogue.com/article/kim-kardashian-90s-dolce-and-gabbana-vintage-alls-fair-2026-11-04#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
+Fashion Industry Trends
 
-By Hannah Jackson
+[How Ski Season Became a Year-Round Fashion Opportunity](https://www.vogue.com/article/how-ski-season-became-a-year-round-fashion-opportunity#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
 
-Fashion
+By Joe Bobowicz
 
-[Cut It Out! Hollywood’s Red Carpets Are Finding New Ways to Show Skin](https://www.vogue.com/article/hollywoods-red-carpets-are-finding-new-ways-to-show-skin#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
-
-By Anna Cafolla
+[![Hanifa Is Relaunching After an 8-Month Hiatus](https://assets.vogue.com/photos/6af34f2b79a0a1a1830a15b1/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
 
 Fashion
 
-[The Under-The-Radar Brands the Best Dressed List Loved in 2026](https://www.vogue.com/article/under-the-radar-brands-the-best-dressed-list-loved-in-2026#intcid=cb9af7dd-051b-4180-ae3a-88744536feb7)
+[Hanifa Is Relaunching After an 8-Month Hiatus](https://www.vogue.com/article/hanifa-is-relaunching-after-an-8-month-hiatus#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
 
-By Anna Cafolla
+By Hilary Milnes
+
+[![How to Get a Retail Partnership Right with Net-a-Porter’s Heather Kaminetsky and Anna Sui](https://assets.vogue.com/photos/6b0d9ab069e344e30c1b53cf/1:1/w_640%2Cc_limit/undefined)](https://www.vogue.com/article/how-to-get-a-retail-partnership-right-with-net-a-porters-heather-kaminetsky-and-anna-sui#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
+
+Events
+
+[How to Get a Retail Partnership Right with Net-a-Porter’s Heather Kaminetsky and Anna Sui](https://www.vogue.com/article/how-to-get-a-retail-partnership-right-with-net-a-porters-heather-kaminetsky-and-anna-sui#intcid=8e17b7ae-7f0e-48b7-b314-23e9ca1889c1)
+
+By Elektra Kotsoni

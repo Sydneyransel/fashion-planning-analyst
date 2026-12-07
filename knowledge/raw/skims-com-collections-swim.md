@@ -2,7 +2,7 @@
 url: https://skims.com/collections/swim
 source_type: skims.com
 title: Women's Swimwear | Sculpting, Flattering Swim Styles | SKIMS
-scraped_at: 2026-11-30T17:55:08.767630+00:00
+scraped_at: 2026-12-07T17:58:49.344349+00:00
 ---
 
 [Skip to main content](https://skims.com/collections/swim#main-content)
@@ -40,9 +40,7 @@ Sort
 
 [**SIGNATURE SWIM**  **ultimate push-up tie back bikini top**\\
 \\
-$62$43.40\\
-\\
-30% OFF](https://skims.com/products/signature-swim-ultimate-push-up-tie-back-bikini-top-onyx)
+$62](https://skims.com/products/signature-swim-ultimate-push-up-tie-back-bikini-top-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BB-BRF-8474W-ONX-JB-SKIMS-SWIM_2181-FR.webp?v=1774935697&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/signature-swim-high-waisted-bikini-bottom-onyx)
 
@@ -52,33 +50,9 @@ $62$43.40\\
 
 [View HIGH-WAISTED BIKINI BOTTOM](https://skims.com/products/signature-swim-high-waisted-bikini-bottom-onyx)
 
-[extra 30% off\\
-\\
-**SIGNATURE SWIM**  **high-waisted bikini bottom**\\
+[**SIGNATURE SWIM**  **high-waisted bikini bottom**\\
 \\
 $44$22](https://skims.com/products/signature-swim-high-waisted-bikini-bottom-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/FRONT_FACING_PDP_17.webp?v=1780104682&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SWIM-TS-BIK-10682W-OBD-FLT.jpg?v=1779912180&auto=format%2Ccompress&q=70)](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
-
-[View HARDWARE TRIANGLE BIKINI TOP](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
-
-[View HARDWARE TRIANGLE BIKINI TOP](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
-
-[View HARDWARE TRIANGLE BIKINI TOP](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
-
-[View HARDWARE TRIANGLE BIKINI TOP](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
-
-[View HARDWARE TRIANGLE BIKINI TOP](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
-
-[Low Stock\\
-\\
-**ICONIC SWIM**  **hardware triangle bikini top**\\
-\\
-$68$47.60\\
-\\
-30% OFF](https://skims.com/products/iconic-swim-hardware-triangle-bikini-top-obsidian)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BM-BIK-10683W-OBD-RB-SKIMS-SWIM_0009-FR.webp?v=1779912697&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/iconic-swim-hardware-tie-side-bikini-bottom-obsidian)
 
@@ -94,9 +68,7 @@ $68$47.60\\
 
 [**ICONIC SWIM**  **hardware tie side bikini bottom**\\
 \\
-$58$40.60\\
-\\
-30% OFF](https://skims.com/products/iconic-swim-hardware-tie-side-bikini-bottom-obsidian)
+$58](https://skims.com/products/iconic-swim-hardware-tie-side-bikini-bottom-obsidian)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-STT-7213W-ONX-JB-SKIMS-LOUNGEWEAR_0010-FR_a3c16576-05d2-4bb8-8530-1b595ac574c1.webp?v=1774936284&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/swim-cover-ups-cotton-plunge-twist-top-onyx)
 
@@ -106,9 +78,7 @@ $58$40.60\\
 
 [View COTTON PLUNGE TWIST TOP](https://skims.com/products/swim-cover-ups-cotton-plunge-twist-top-onyx)
 
-[extra 30% off\\
-\\
-**SWIM COVER-UPS**  **cotton plunge twist top**\\
+[**SWIM COVER-UPS**  **cotton plunge twist top**\\
 \\
 $58$40](https://skims.com/products/swim-cover-ups-cotton-plunge-twist-top-onyx)
 
@@ -120,7 +90,7 @@ $58$40](https://skims.com/products/swim-cover-ups-cotton-plunge-twist-top-onyx)
 
 [View UNDERWIRE BIKINI TOP](https://skims.com/products/iconic-swim-underwire-bikini-top-obsidian)
 
-[extra 30% off\\
+[Low Stock\\
 \\
 **ICONIC SWIM**  **underwire bikini top**\\
 \\
@@ -138,31 +108,19 @@ $68$34](https://skims.com/products/iconic-swim-underwire-bikini-top-obsidian)
 
 [**SIGNATURE SWIM**  **string bikini bottom**\\
 \\
-$42$29.40\\
+$42](https://skims.com/products/signature-swim-string-bikini-bottom-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-BTM-11516W-ONX-JB-SKIMS-LOUNGEWEAR_0004-FR_8ef578c7-75f7-43b6-b46d-bbcec12a2406.webp?v=1774936237&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-BTM-11516W-ONX-JB-SKIMS-LOUNGEWEAR_0001-FR_7bc10f18-1fab-4006-b54f-e3ff0d556902.webp?v=1774936237&auto=format%2Ccompress&q=70)](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+
+[View COTTON SHORT](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+
+[View COTTON SHORT](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+
+[**SWIM COVER-UPS**  **cotton short**\\
 \\
-30% OFF](https://skims.com/products/signature-swim-string-bikini-bottom-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-BP-BGS-8920W-SIE-FLT.jpg?v=1783976121&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/terry-small-tote-sienna)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SIE-SW_ed0e0fe2-772e-4e98-bbe7-ddeea4aaaf48.jpg?v=1783976142&auto=format%2Ccompress&q=70)](https://skims.com/products/terry-small-tote-sienna)
-
-[extra 30% off\\
-\\
-**terry small tote**\\
-\\
-$58$40](https://skims.com/products/terry-small-tote-sienna)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BP-BGS-8884W-STO-JB-SKIMS-ACCESSORY_2833-FR.webp?v=1774934901&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/terry-jumbo-tote-stone)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-BP-BGS-8884W-STO.jpg?v=1774934901&auto=format%2Ccompress&q=70)](https://skims.com/products/terry-jumbo-tote-stone)
-
-[View TERRY JUMBO TOTE](https://skims.com/products/terry-jumbo-tote-stone)
-
-[extra 30% off\\
-\\
-**terry jumbo tote**\\
-\\
-$98$68](https://skims.com/products/terry-jumbo-tote-stone)
+$54$37](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-DRS-11608W-ONX-JASKIMS-LOUNGEWEAR_0005-FR.webp?v=1774642598&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/swim-cover-ups-cotton-sarong-dress-onyx)
 
@@ -174,11 +132,27 @@ $98$68](https://skims.com/products/terry-jumbo-tote-stone)
 
 [View COTTON SARONG DRESS](https://skims.com/products/swim-cover-ups-cotton-sarong-dress-onyx)
 
-[extra 30% off\\
-\\
-**SWIM COVER-UPS**  **cotton sarong dress**\\
+[**SWIM COVER-UPS**  **cotton sarong dress**\\
 \\
 $98$68](https://skims.com/products/swim-cover-ups-cotton-sarong-dress-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-BP-BGS-8920W-SIE-FLT.jpg?v=1783976121&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/terry-small-tote-sienna)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SIE-SW_ed0e0fe2-772e-4e98-bbe7-ddeea4aaaf48.jpg?v=1783976142&auto=format%2Ccompress&q=70)](https://skims.com/products/terry-small-tote-sienna)
+
+[**terry small tote**\\
+\\
+$58$40](https://skims.com/products/terry-small-tote-sienna)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BP-BGS-8884W-STO-JB-SKIMS-ACCESSORY_2833-FR.webp?v=1774934901&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/terry-jumbo-tote-stone)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-BP-BGS-8884W-STO.jpg?v=1774934901&auto=format%2Ccompress&q=70)](https://skims.com/products/terry-jumbo-tote-stone)
+
+[View TERRY JUMBO TOTE](https://skims.com/products/terry-jumbo-tote-stone)
+
+[**terry jumbo tote**\\
+\\
+$98$68](https://skims.com/products/terry-jumbo-tote-stone)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-BP-BGS-11589W-STO-FLT.jpg?v=1775068439&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/terry-micro-tote-keychain-stone)
 
@@ -186,39 +160,9 @@ $98$68](https://skims.com/products/swim-cover-ups-cotton-sarong-dress-onyx)
 
 [View TERRY MICRO TOTE KEYCHAIN](https://skims.com/products/terry-micro-tote-keychain-stone)
 
-[extra 30% off\\
-\\
-**terry micro tote keychain**\\
+[**terry micro tote keychain**\\
 \\
 $30$21](https://skims.com/products/terry-micro-tote-keychain-stone)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SK-TUBE-EMB-COCOA-1_84f01547-0174-484e-995c-de01e000d0f2.jpg?v=1774652975&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SK-TUBE-EMB-COCOA-1.jpg?v=1774652975&auto=format%2Ccompress&q=70)](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
-
-[View FUNBOY X SKIMS EMBOSSED TUBE FLOAT](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
-
-[View FUNBOY X SKIMS EMBOSSED TUBE FLOAT](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
-
-[extra 30% off\\
-\\
-**funboy x skims embossed tube float**\\
-\\
-$29$14](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SK-CHAISE-SIENNA-1_15c557ac-0525-4ee9-9188-275cf4e4c22e.jpg?v=1774653709&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/funboy-x-skims-chaise-lounger-float-sienna)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SK-CHAISE-SIENNA-1.jpg?v=1774653709&auto=format%2Ccompress&q=70)](https://skims.com/products/funboy-x-skims-chaise-lounger-float-sienna)
-
-[View FUNBOY X SKIMS CHAISE LOUNGER FLOAT](https://skims.com/products/funboy-x-skims-chaise-lounger-float-sienna)
-
-[View FUNBOY X SKIMS CHAISE LOUNGER FLOAT](https://skims.com/products/funboy-x-skims-chaise-lounger-float-sienna)
-
-[extra 30% off\\
-\\
-**funboy x skims chaise lounger float**\\
-\\
-$69$34](https://skims.com/products/funboy-x-skims-chaise-lounger-float-sienna)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-DRS-9627W-OBD-LB-SKIMS-LOUNGEWEAR_2699-FR.webp?v=1777072109&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/swim-cover-ups-sheer-long-kaftan-obsidian)
 
@@ -232,9 +176,19 @@ $69$34](https://skims.com/products/funboy-x-skims-chaise-lounger-float-sienna)
 
 [**SWIM COVER-UPS**  **sheer long kaftan**\\
 \\
-$118$82.60\\
+$118](https://skims.com/products/swim-cover-ups-sheer-long-kaftan-obsidian)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SK-TUBE-EMB-COCOA-1_84f01547-0174-484e-995c-de01e000d0f2.jpg?v=1774652975&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SK-TUBE-EMB-COCOA-1.jpg?v=1774652975&auto=format%2Ccompress&q=70)](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
+
+[View FUNBOY X SKIMS EMBOSSED TUBE FLOAT](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
+
+[View FUNBOY X SKIMS EMBOSSED TUBE FLOAT](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
+
+[**funboy x skims embossed tube float**\\
 \\
-30% OFF](https://skims.com/products/swim-cover-ups-sheer-long-kaftan-obsidian)
+$29$14](https://skims.com/products/funboy-x-skims-embossed-tube-float-cocoa)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-ACCESSORIES-SK-TUBE-LFE-SIENNA-1_72dcc4bb-51c0-4155-b4cf-574e3684d274.jpg?v=1774653769&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/funboy-x-skims-vintage-tube-float-sienna-and-clear)
 
@@ -246,9 +200,7 @@ $118$82.60\\
 
 [View FUNBOY X SKIMS VINTAGE TUBE FLOAT](https://skims.com/products/funboy-x-skims-vintage-tube-float-sienna-and-clear)
 
-[extra 30% off\\
-\\
-**funboy x skims vintage tube float**\\
+[**funboy x skims vintage tube float**\\
 \\
 $29$14](https://skims.com/products/funboy-x-skims-vintage-tube-float-sienna-and-clear)
 
@@ -266,9 +218,19 @@ $29$14](https://skims.com/products/funboy-x-skims-vintage-tube-float-sienna-and-
 
 [**jelly shoe**\\
 \\
-$58$40.60\\
+$58](https://skims.com/products/jelly-shoe-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/OS-ONE-11460W-OBD-LC-SKIMS-SWIM_3952-FR.webp?v=1777311488&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SWIM-OS-ONE-11460W-OBD-FLT.jpg?v=1777066909&auto=format%2Ccompress&q=70)](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+
+[View RACERBACK ONE PIECE](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+
+[View RACERBACK ONE PIECE](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+
+[**ICONIC SWIM**  **racerback one piece**\\
 \\
-30% OFF](https://skims.com/products/jelly-shoe-onyx)
+$128$64](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/FW-SND-11575W-MLN-JA-SKIMS-ACCESSORY_33908-SD.webp?v=1774970304&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/jelly-kitten-heel-melon)
 
@@ -282,25 +244,21 @@ $58$40.60\\
 
 [View JELLY KITTEN HEEL](https://skims.com/products/jelly-kitten-heel-melon)
 
-[extra 30% off\\
-\\
-**jelly kitten heel**\\
+[**jelly kitten heel**\\
 \\
 $78$54](https://skims.com/products/jelly-kitten-heel-melon)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/OS-ONE-11460W-OBD-LC-SKIMS-SWIM_3952-FR.webp?v=1777311488&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BT-BAN-10179W-OBD-LC-SKIMS-SWIM_2803-FR.webp?v=1777311484&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SWIM-OS-ONE-11460W-OBD-FLT.jpg?v=1777066909&auto=format%2Ccompress&q=70)](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SWIM-BT-BAN-10179W-OBD-FLT_0a369564-bef1-4b3b-9390-159bbc4cb02d.jpg?v=1777066905&auto=format%2Ccompress&q=70)](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
 
-[View RACERBACK ONE PIECE](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+[View MICRO BANDEAU BIKINI TOP](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
 
-[View RACERBACK ONE PIECE](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+[View MICRO BANDEAU BIKINI TOP](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
 
-[extra 30% off\\
+[**ICONIC SWIM**  **micro bandeau bikini top**\\
 \\
-**ICONIC SWIM**  **racerback one piece**\\
-\\
-$128$64](https://skims.com/products/iconic-swim-racerback-one-piece-obsidian)
+$58$29](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
 
 Waitlist
 
@@ -314,25 +272,9 @@ Waitlist
 
 [View BELTED BOY SHORT BIKINI BOTTOM](https://skims.com/products/iconic-swim-belted-boy-short-bikini-bottom-obsidian)
 
-[extra 30% off\\
-\\
-**ICONIC SWIM**  **belted boy short bikini bottom**\\
+[**ICONIC SWIM**  **belted boy short bikini bottom**\\
 \\
 $68$34](https://skims.com/products/iconic-swim-belted-boy-short-bikini-bottom-obsidian)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BT-BAN-10179W-OBD-LC-SKIMS-SWIM_2803-FR.webp?v=1777311484&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SWIM-BT-BAN-10179W-OBD-FLT_0a369564-bef1-4b3b-9390-159bbc4cb02d.jpg?v=1777066905&auto=format%2Ccompress&q=70)](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
-
-[View MICRO BANDEAU BIKINI TOP](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
-
-[View MICRO BANDEAU BIKINI TOP](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
-
-[extra 30% off\\
-\\
-**ICONIC SWIM**  **micro bandeau bikini top**\\
-\\
-$58$29](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian)
 
 [![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BM-BIK-11582W-OBD-LC-SKIMS-SWIM_3726-SD.webp?v=1777311484&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/iconic-swim-string-bikini-bottom-obsidian)
 
@@ -342,139 +284,203 @@ $58$29](https://skims.com/products/iconic-swim-micro-bandeau-bikini-top-obsidian
 
 [**ICONIC SWIM**  **string bikini bottom**\\
 \\
-$58$40.60\\
-\\
-30% OFF](https://skims.com/products/iconic-swim-string-bikini-bottom-obsidian)
+$58](https://skims.com/products/iconic-swim-string-bikini-bottom-obsidian)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-BTM-11516W-ONX-JB-SKIMS-LOUNGEWEAR_0004-FR_8ef578c7-75f7-43b6-b46d-bbcec12a2406.webp?v=1774936237&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/BB-THG-8471W-ONX-FA-SKIMS-SWIM_0010-FR.webp?v=1774638922&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/signature-swim-thong-bikini-bottom-onyx)
 
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-BTM-11516W-ONX-JB-SKIMS-LOUNGEWEAR_0001-FR_7bc10f18-1fab-4006-b54f-e3ff0d556902.webp?v=1774936237&auto=format%2Ccompress&q=70)](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SIGNATURESWIM-BB-THG-8471W-ONX-FLT.jpg?v=1774638922&auto=format%2Ccompress&q=70)](https://skims.com/products/signature-swim-thong-bikini-bottom-onyx)
 
-[View COTTON SHORT](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+[View THONG BIKINI BOTTOM](https://skims.com/products/signature-swim-thong-bikini-bottom-onyx)
 
-[View COTTON SHORT](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
+[View THONG BIKINI BOTTOM](https://skims.com/products/signature-swim-thong-bikini-bottom-onyx)
 
-[Low Stock\\
-\\
-extra 30% off\\
-\\
-**SWIM COVER-UPS**  **cotton short**\\
-\\
-$54$37](https://skims.com/products/swim-cover-ups-cotton-short-onyx)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-ONE-10711W-OBD-LC-SKIMS-LOUNGEWEAR_3448-FR.webp?v=1777072110&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
-
-[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-SWIM-CU-ONE-10711W-OBD-FLT.jpg?v=1777071004&auto=format%2Ccompress&q=70)](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
-
-[View SHEER OPEN FRONT SARONG](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
-
-[View SHEER OPEN FRONT SARONG](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
-
-[View SHEER OPEN FRONT SARONG](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
-
-[View SHEER OPEN FRONT SARONG](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
-
-[View SHEER OPEN FRONT SARONG](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
+[View THONG BIKINI BOTTOM](https://skims.com/products/signature-swim-thong-bikini-bottom-onyx)
 
 [Low Stock\\
 \\
-**SWIM COVER-UPS**  **sheer open front sarong**\\
+**SIGNATURE SWIM**  **thong bikini bottom**\\
 \\
-$110$77\\
-\\
-30% OFF](https://skims.com/products/swim-cover-ups-sheer-open-front-sarong-obsidian)
+$40$20](https://skims.com/products/signature-swim-thong-bikini-bottom-onyx)
 
-[View More Products](https://skims.com/collections/swim?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjoxMDI0NzA0MjEzODQ2NSwib2Zmc2V0IjoyM30%3D)
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-ONE-10792W-ONX-FA-SKIMS-LOUNGEWEAR_0009-FR.webp?v=1772692190&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/mesh-cover-ups-mini-dress-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-CU-ONE-10792W-ONX.jpg?v=1772692190&auto=format%2Ccompress&q=70)](https://skims.com/products/mesh-cover-ups-mini-dress-onyx)
+
+[View MESH COVER-UPS MINI DRESS](https://skims.com/products/mesh-cover-ups-mini-dress-onyx)
+
+[View MESH COVER-UPS MINI DRESS](https://skims.com/products/mesh-cover-ups-mini-dress-onyx)
+
+[View MESH COVER-UPS MINI DRESS](https://skims.com/products/mesh-cover-ups-mini-dress-onyx)
+
+[Low Stock\\
+\\
+**mesh cover-ups mini dress**\\
+\\
+$78](https://skims.com/products/mesh-cover-ups-mini-dress-onyx)
+
+Waitlist
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/CU-ONE-10794W-ONX-FC-SKIMS-LOUNGEWEAR_1789-SD_7aa89c41-a128-4f11-849c-02a649c100b7.webp?v=1772692269&auto=format%2Ccompress&fit=crop&crop=focalpoint&fp-x=0.5&fp-y=0.5&fp-z=1&q=70)](https://skims.com/products/mesh-cover-ups-long-dress-onyx)
+
+[![](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-CU-ONE-10794W-ONX.jpg?v=1772492420&auto=format%2Ccompress&q=70)](https://skims.com/products/mesh-cover-ups-long-dress-onyx)
+
+[View MESH COVER-UPS LONG DRESS](https://skims.com/products/mesh-cover-ups-long-dress-onyx)
+
+[View MESH COVER-UPS LONG DRESS](https://skims.com/products/mesh-cover-ups-long-dress-onyx)
+
+[View MESH COVER-UPS LONG DRESS](https://skims.com/products/mesh-cover-ups-long-dress-onyx)
+
+[View MESH COVER-UPS LONG DRESS](https://skims.com/products/mesh-cover-ups-long-dress-onyx)
+
+[Low Stock\\
+\\
+**mesh cover-ups long dress**\\
+\\
+$110$55](https://skims.com/products/mesh-cover-ups-long-dress-onyx)
+
+[View More Products](https://skims.com/collections/swim?direction=next&cursor=eyJsYXN0X3ZhbHVlIjoiMjMiLCJsYXN0X2lkIjoxMDI0Njk5MzU3NjI4OSwib2Zmc2V0IjoyM30%3D)
 
 ## WE THINK YOU'D LIKE
 
-[![LOGO STRAIGHT LEG PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-MRT-FLT_grande.jpg?v=1792799141&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-merlot)
+[![LOGO JOGGER](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14072W-MRT-FLT_grande.jpg?v=1792799112&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-jogger-merlot)
 
-[**COTTON FLEECE**  **logo straight leg pant**\\
+[**COTTON FLEECE**  **logo jogger**\\
 \\
-$88$61.60\\
-\\
-30% OFF](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-merlot)
+$88](https://skims.com/products/cotton-fleece-logo-jogger-merlot)
 
-[![ZIP UP HOODIE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-ZUP-4476-ONX-CLOSED_grande.jpg?v=1735590669&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-zip-up-hoodie-onyx)
+[![CAMI BODYSUIT](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BODYSUIT-BD-THG-2693-ONX_409519b7-d28c-4d64-af0b-6f2d41dc9b09_grande.jpg?v=1685752452&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-cami-bodysuit-onyx)
 
-[**COTTON FLEECE**  **zip up hoodie**\\
+[Best Seller\\
 \\
-$98$68.60\\
+**FITS EVERYBODY LACE**  **cami bodysuit**\\
 \\
-30% OFF](https://skims.com/products/cotton-fleece-zip-up-hoodie-onyx)
+$64](https://skims.com/products/fits-everybody-lace-cami-bodysuit-onyx)
 
-[![SCOOP BRALETTE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-SCP-9190-ESP-FLT_grande.jpg?v=1759967329&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-lace-scoop-bralette-espresso)
+[![LONG SLEEVE T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0650-ONX-FL_eff52af7-a691-4535-9651-502207485741_grande.jpg?v=1708556288&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx)
 
-[**FITS EVERYBODY LACE**  **scoop bralette**\\
+[Best Seller\\
 \\
-$38$26.60\\
+**FITS EVERYBODY**  **long sleeve t-shirt**\\
 \\
-30% OFF](https://skims.com/products/fits-everybody-lace-scoop-bralette-espresso)
+$58](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx)
 
-[![LOGO CREWNECK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-SCL-14068W-MRT-FLT_grande.jpg?v=1792799290&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-crewneck-merlot)
+[![LONG SLEEVE T-SHIRT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0647-SOT-FLT_2781d3b4-eded-4093-ba43-0d16b1ad2c56_grande.jpg?v=1767136370&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
 
-[**COTTON FLEECE**  **logo crewneck**\\
+[Best Seller\\
 \\
-$88$61.60\\
+**COTTON JERSEY**  **long sleeve t-shirt**\\
 \\
-30% OFF](https://skims.com/products/cotton-fleece-logo-crewneck-merlot)
+$58](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
 
-[![LONG SLEEVE AND PANT SLEEP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-SET-6869W-OFVT-FLT-B-COMPOSITE_grande.jpg?v=1792805528&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-onyx-festive-tartan)
+[![TANK](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TNK-0038-MBL_1fd02f30-7b19-4367-90f6-5b452d75c439_grande.jpg?v=1690313907&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-rib-tank-marble)
 
-[**FLANNEL SLEEP**  **long sleeve and pant sleep set**\\
+[Best Seller\\
 \\
-$98$68.60\\
+**COTTON RIB**  **tank**\\
 \\
-30% OFF](https://skims.com/products/flannel-sleep-long-sleeve-and-pant-sleep-set-onyx-festive-tartan)
+$38](https://skims.com/products/cotton-rib-tank-marble)
 
-[![BALCONETTE BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BL-BAL-8709W-CLY-FLT_grande.jpg?v=1776208719&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-balconette-bra-clay)
+[![LOGO PICOT THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5958W-STT-FLT_grande.jpg?v=1739556586&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/lightweight-cotton-logo-picot-thong-soot)
 
-[**FITS EVERYBODY**  **balconette bra**\\
+[Best Seller\\
 \\
-$54$37.80\\
+**LIGHTWEIGHT COTTON**  **logo picot thong**\\
 \\
-30% OFF](https://skims.com/products/fits-everybody-balconette-bra-clay)
+$14\\
+\\
+5 for $35](https://skims.com/products/lightweight-cotton-logo-picot-thong-soot)
 
-[![STRAIGHT LEG PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-PNT-8385W-HLT-FLT_grande.jpg?v=1767136360&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-straight-leg-pant-halite)
+[![PUSH-UP BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BRA-BR-UWR-2295-ONX_grande.jpg?v=1711847312&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-push-up-bra-onyx)
 
-[extra 30% off\\
+[Best Seller\\
 \\
-**COTTON FLEECE**  **straight leg pant**\\
+**FITS EVERYBODY**  **push-up bra**\\
 \\
-$88$61](https://skims.com/products/cotton-fleece-straight-leg-pant-halite)
+$58](https://skims.com/products/fits-everybody-push-up-bra-onyx)
 
-[![SUPER PUSH-UP BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-PLG-2632-CLY_grande.jpg?v=1753904348&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/wireless-form-super-push-up-bra-clay)
+[![LONG SLEEVE BUTTON UP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-13583W-BKFN-FLT-T-COMPOSITE_grande.jpg?v=1792879559&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
 
-[**WIRELESS FORM**  **super push-up bra**\\
+[**SKIMS SLEEP**  **long sleeve button up set**\\
 \\
-$58$40.60\\
+$98](https://skims.com/products/skims-sleep-long-sleeve-button-up-set-brick-frosty-cabin)
+
+[![LOGO ZIP UP HOODIE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-SCL-14070W-CBM-FLT_grande.jpg?v=1789604690&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-zip-up-hoodie-cherry-blossom)
+
+[**COTTON FLEECE**  **logo zip up hoodie**\\
 \\
-30% OFF](https://skims.com/products/wireless-form-super-push-up-bra-clay)
+$98](https://skims.com/products/cotton-fleece-logo-zip-up-hoodie-cherry-blossom)
+
+[![MOCK NECK ZIP UP JACKET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-OW-ZUP-12793W-BBG-FLT_grande.jpg?v=1791225881&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/outdoor-fleece-mock-neck-zip-up-jacket-bubble-gum)
+
+[**OUTDOOR FLEECE**  **mock neck zip up jacket**\\
+\\
+$168](https://skims.com/products/outdoor-fleece-mock-neck-zip-up-jacket-bubble-gum)
+
+[![THONG](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-THG-10647W-ONX-FLT_de74e74b-0169-4881-a79c-8d9a0cc5dabc_grande.jpg?v=1774284532&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/everyday-cotton-thong-onyx)
+
+[Best Seller\\
+\\
+**EVERYDAY COTTON**  **thong**\\
+\\
+$18\\
+\\
+3 for $39](https://skims.com/products/everyday-cotton-thong-onyx)
+
+[![T-SHIRT BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BRA-BR-UWR-2294-ONX_grande.jpg?v=1711846780&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-t-shirt-bra-onyx)
+
+[Best Seller\\
+\\
+**FITS EVERYBODY**  **t-shirt bra**\\
+\\
+$54](https://skims.com/products/fits-everybody-t-shirt-bra-onyx)
 
 [![SHORT SLEEVE BUTTON UP SET](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-SST-4758W-TOP-ONX__COMPOSITE_b0f71ef0-62bb-4464-bee8-bb9607889b30_grande.jpg?v=1783709885&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/skims-sleep-short-sleeve-button-up-set-onyx)
 
 [**SKIMS SLEEP**  **short sleeve button up set**\\
 \\
-$88$61.60\\
-\\
-30% OFF](https://skims.com/products/skims-sleep-short-sleeve-button-up-set-onyx)
+$88](https://skims.com/products/skims-sleep-short-sleeve-button-up-set-onyx)
 
-[![T-SHIRT BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-LIG-10644W-CUR-FLT_grande.jpg?v=1789591611&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/everyday-cotton-t-shirt-bra-currant)
+[![LOGO STRAIGHT LEG PANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-CBM-FLT_grande.jpg?v=1789604685&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-cherry-blossom)
+
+[**COTTON FLEECE**  **logo straight leg pant**\\
+\\
+$88](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-cherry-blossom)
+
+[![ZIP UP HOODIE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-ZUP-4476-LHG-CLOSED_grande.jpg?v=1735590863&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/cotton-fleece-zip-up-hoodie-light-heather-grey)
+
+[Best Seller\\
+\\
+**COTTON FLEECE**  **zip up hoodie**\\
+\\
+$98](https://skims.com/products/cotton-fleece-zip-up-hoodie-light-heather-grey)
+
+[![BALCONETTE BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BL-BAL-8709W-CLY-FLT_grande.jpg?v=1776208719&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-balconette-bra-clay)
+
+[**FITS EVERYBODY**  **balconette bra**\\
+\\
+$54](https://skims.com/products/fits-everybody-balconette-bra-clay)
+
+[![T-SHIRT BRA](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-LIG-10644W-SNO-FLT_ca4a4da6-8583-4570-8704-43be294ec109_grande.jpg?v=1771368510&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/everyday-cotton-t-shirt-bra-snow)
 
 [**EVERYDAY COTTON**  **t-shirt bra**\\
 \\
-$54$37.80\\
+$54](https://skims.com/products/everyday-cotton-t-shirt-bra-snow)
+
+[![BOY SHORT](https://skims.imgix.net/s/files/1/0259/5448/4284/products/PN-BYS-0030-ONX-FL_grande.jpg?v=1620253345&auto=format%2Ccompress&w=1&h=1&q=70)](https://skims.com/products/fits-everybody-boy-short-onyx)
+
+[Best Seller\\
 \\
-30% OFF](https://skims.com/products/everyday-cotton-t-shirt-bra-currant)
+**FITS EVERYBODY**  **boy short**\\
+\\
+$20\\
+\\
+3 for $39](https://skims.com/products/fits-everybody-boy-short-onyx)
 
 ![](https://skims-sanity.imgix.net/images/hfqi0zm0/production/2a77aeeb62ae7cb081ed1f3e6c1838c1f2895b35-959x840.webp?auto=format&q=70&ixlib=react-9.11.0)
 
 Dive into the full line of SKIMS swimwear made for more than just water. From the sleek fabric and the game-changing designs of our Signature Swim pieces, we offer a range of bikinis, cover-ups, monokinis, sarongs, swim shirts, skirts, and more. Elevate your beach or poolside look with our versatile and stylish bathing suits, designed to make you feel confident and chic wherever you go. [Learn more about how to mix and match SKIMS swimwear pieces](https://skims.com/blogs/solutions/skims-swimwear-mix-and-match-guide).
 
 [SHOP TWO PIECE BIKINIS](https://skims.com/collections/two-piece-bikinis)
-
-Cyber Monday
 
 New
 
@@ -541,59 +547,13 @@ Shop Best Sellers
 
 ## EXPLORE MORE
 
-[![COTTON FLEECE LOGO STRAIGHT LEG PANT | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-14071W-MRT-FLT_grande.jpg?v=1792799141&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-merlot "COTTON FLEECE LOGO STRAIGHT LEG PANT | MERLOT")
-
-[COTTON FLEECE\\
-\\
-**LOGO STRAIGHT LEG PANT**\\
-\\
-$88$42.70](https://skims.com/products/cotton-fleece-logo-straight-leg-pant-merlot)
-
-30% OFF
-
-Color
-
-merlot
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![EVERYDAY COTTON UNLINED DEMI BRA | CURRANT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UNL-10812W-CUR-FLT_grande.jpg?v=1789591614&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/everyday-cotton-unlined-demi-bra-currant "EVERYDAY COTTON UNLINED DEMI BRA | CURRANT")
+[![EVERYDAY COTTON THONG | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-UN-THG-10647W-ONX-FLT_de74e74b-0169-4881-a79c-8d9a0cc5dabc_grande.jpg?v=1774284532&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/everyday-cotton-thong-onyx "EVERYDAY COTTON THONG | ONYX")
 
 [EVERYDAY COTTON\\
 \\
-**UNLINED DEMI BRA**\\
+**THONG**\\
 \\
-$48$23.10](https://skims.com/products/everyday-cotton-unlined-demi-bra-currant)
-
-30% OFF
-
-Color
-
-currant
-
-Select Band Size
-
-Select Band Size
-
-Select Cup Size
-
-Select Cup Size
-
-Add to Bag
-
-[![FITS EVERYBODY LONG SLEEVE T-SHIRT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0650-ONX-FL_eff52af7-a691-4535-9651-502207485741_grande.jpg?v=1708556288&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx "FITS EVERYBODY LONG SLEEVE T-SHIRT | ONYX")
-
-[FITS EVERYBODY\\
-\\
-**LONG SLEEVE T-SHIRT**\\
-\\
-$58$28](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx)
-
-30% OFF
+$18](https://skims.com/products/everyday-cotton-thong-onyx)
 
 Color
 
@@ -605,19 +565,17 @@ Select Size
 
 Add to Bag
 
-[![WAFFLE CAMI AND PANT SLEEP SET | SUGAR RED CRYSTAL FAIRISLE](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-12855W-SRCY-FLT-TOP_Composite_grande.jpg?v=1793039012&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/waffle-cami-and-pant-sleep-set-sugar-red-crystal-fairisle "WAFFLE CAMI AND PANT SLEEP SET | SUGAR RED CRYSTAL FAIRISLE")
+[![BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-ST-LON-12875W-BQMS-FLT-T-COMPOSITE_grande.jpg?v=1792802936&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims "BOYFRIEND LONG SLEEVE AND LOOSE PANT SET | BLUE QUARTZ MERRY SKIMS")
 
-[WAFFLE\\
+[BOYFRIEND\\
 \\
-**CAMI AND PANT SLEEP SET**\\
+**LONG SLEEVE AND LOOSE PANT SET**\\
 \\
-$128$62.30](https://skims.com/products/waffle-cami-and-pant-sleep-set-sugar-red-crystal-fairisle)
-
-30% OFF
+$128$76](https://skims.com/products/boyfriend-long-sleeve-and-loose-pant-set-blue-quartz-merry-skims)
 
 Color
 
-sugar red crystal fairisle
+blue quartz merry skims
 
 Select Size
 
@@ -625,59 +583,31 @@ Select Size
 
 Add to Bag
 
-[![COTTON JERSEY FOLDOVER CAPRI | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BO-PAN-6154W-SOT-FLT_d932f97e-6728-4ad2-8578-5fafcc3dda03_grande.jpg?v=1782756808&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-foldover-capri-soot "COTTON JERSEY FOLDOVER CAPRI | SOOT")
-
-[COTTON JERSEY\\
-\\
-**FOLDOVER CAPRI**\\
-\\
-$64$30.80](https://skims.com/products/cotton-jersey-foldover-capri-soot)
-
-30% OFF
-
-Color
-
-soot
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY T-SHIRT BRA | MICA](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BRA-BR-UWR-2294-MCA_grande.jpg?v=1711846869&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-t-shirt-bra-mica "FITS EVERYBODY T-SHIRT BRA | MICA")
+[![FITS EVERYBODY LONG SLEEVE T-SHIRT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0650-ONX-FL_eff52af7-a691-4535-9651-502207485741_grande.jpg?v=1708556288&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx "FITS EVERYBODY LONG SLEEVE T-SHIRT | ONYX")
 
 [FITS EVERYBODY\\
 \\
-**T-SHIRT BRA**\\
+**LONG SLEEVE T-SHIRT**\\
 \\
-$54$25.90](https://skims.com/products/fits-everybody-t-shirt-bra-mica)
-
-30% OFF
+$58](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx)
 
 Color
 
-mica
+onyx
 
-Select Band Size
+Select Size
 
-Select Band Size
-
-Select Cup Size
-
-Select Cup Size
+Select Size
 
 Add to Bag
 
-[![COTTON JERSEY HENLEY LONG SLEEVE | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13232W-MRT-FLT_grande.jpg?v=1792781179&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-henley-long-sleeve-merlot "COTTON JERSEY HENLEY LONG SLEEVE | MERLOT")
+[![COTTON RIB MID RISE LEGGING | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-BT-PNT-12268W-MRT-FLT_grande.jpg?v=1792803415&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-mid-rise-legging-merlot "COTTON RIB MID RISE LEGGING | MERLOT")
 
-[COTTON JERSEY\\
+[COTTON RIB\\
 \\
-**HENLEY LONG SLEEVE**\\
+**MID RISE LEGGING**\\
 \\
-$64$30.80](https://skims.com/products/cotton-jersey-henley-long-sleeve-merlot)
-
-30% OFF
+$64](https://skims.com/products/cotton-rib-mid-rise-legging-merlot)
 
 Color
 
@@ -689,57 +619,107 @@ Select Size
 
 Add to Bag
 
-[![FURRY TEDDY BEAR SLIPPER | CLAY](https://skims.imgix.net/s/files/1/0259/5448/4284/files/FW-FTW-13493W-CLY-BA-SKIMS-ACCESSORY_0064-SD.webp?v=1791216229&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/furry-teddy-bear-slipper-clay "FURRY TEDDY BEAR SLIPPER | CLAY")
-
-[**FURRY TEDDY BEAR SLIPPER**\\
-\\
-$78$37.80](https://skims.com/products/furry-teddy-bear-slipper-clay)
-
-30% OFF
-
-Color
-
-clay
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY LACE ONESIE | BUBBLE GUM TONAL](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-OS-MDT-9292-BGT-FLT_a11eefba-24b0-4907-8fa7-c8182f6de614_grande.jpg?v=1774392186&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-onesie-bubble-gum-tonal "FITS EVERYBODY LACE ONESIE | BUBBLE GUM TONAL")
-
-[FITS EVERYBODY LACE\\
-\\
-**ONESIE**\\
-\\
-$78$37.80](https://skims.com/products/fits-everybody-lace-onesie-bubble-gum-tonal)
-
-30% OFF
-
-Color
-
-bubble gum tonal
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON RIB HENLEY LONG SLEEVE | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13400W-CBM-FLT_grande.jpg?v=1787781742&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-henley-long-sleeve-cherry-blossom "COTTON RIB HENLEY LONG SLEEVE | CHERRY BLOSSOM")
+[![COTTON RIB BOXER | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-PN-HWS-0042-CMB_grande.jpg?v=1767132247&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-rib-boxer-cherry-blossom "COTTON RIB BOXER | CHERRY BLOSSOM")
 
 [COTTON RIB\\
 \\
-**HENLEY LONG SLEEVE**\\
+**BOXER**\\
 \\
-$64$30.80](https://skims.com/products/cotton-rib-henley-long-sleeve-cherry-blossom)
-
-30% OFF
+$38$26](https://skims.com/products/cotton-rib-boxer-cherry-blossom)
 
 Color
 
 cherry blossom
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![COTTON FLEECE LOGO TRACK JACKET | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-OW-ZUP-13986W-MRT-FLT_grande.jpg?v=1792798189&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-track-jacket-merlot "COTTON FLEECE LOGO TRACK JACKET | MERLOT")
+
+[COTTON FLEECE\\
+\\
+**LOGO TRACK JACKET**\\
+\\
+$88](https://skims.com/products/cotton-fleece-logo-track-jacket-merlot)
+
+Color
+
+merlot
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![LIGHTWEIGHT COTTON LACE THONG | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5957W-STT-FLT_grande.jpg?v=1739556086&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-lace-thong-soot "LIGHTWEIGHT COTTON LACE THONG | SOOT")
+
+[LIGHTWEIGHT COTTON\\
+\\
+**LACE THONG**\\
+\\
+$14](https://skims.com/products/lightweight-cotton-lace-thong-soot)
+
+Color
+
+soot
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![COTTON JERSEY HENLEY LONG SLEEVE | CHERRY BLOSSOM](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13232W-CBM-FLT_grande.jpg?v=1787781734&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-henley-long-sleeve-cherry-blossom "COTTON JERSEY HENLEY LONG SLEEVE | CHERRY BLOSSOM")
+
+[COTTON JERSEY\\
+\\
+**HENLEY LONG SLEEVE**\\
+\\
+$64](https://skims.com/products/cotton-jersey-henley-long-sleeve-cherry-blossom)
+
+Color
+
+cherry blossom
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![LIGHTWEIGHT COTTON LOGO PICOT STRING BIKINI | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-BK-BIK-5960W-STT-FLT_grande.jpg?v=1768611838&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-logo-picot-string-bikini-soot "LIGHTWEIGHT COTTON LOGO PICOT STRING BIKINI | SOOT")
+
+[LIGHTWEIGHT COTTON\\
+\\
+**LOGO PICOT STRING BIKINI**\\
+\\
+$14](https://skims.com/products/lightweight-cotton-logo-picot-string-bikini-soot)
+
+Color
+
+soot
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![FITS EVERYBODY SQUARE NECK BODYSUIT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BODYSUIT-BS-SCN-0294-ONX-FL_824c09f6-9876-4bb4-a738-dbb8089db60b_grande.jpg?v=1773087468&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-square-neck-bodysuit-onyx "FITS EVERYBODY SQUARE NECK BODYSUIT | ONYX")
+
+[FITS EVERYBODY\\
+\\
+**SQUARE NECK BODYSUIT**\\
+\\
+$58](https://skims.com/products/fits-everybody-square-neck-bodysuit-onyx)
+
+Color
+
+onyx
 
 Select Size
 
@@ -757,7 +737,11 @@ sortsort
 
 
 
+
+
 Newest
+
+
 
 
 
@@ -765,7 +749,11 @@ Best Sellers
 
 
 
+
+
 Price: Low to High
+
+
 
 
 
@@ -790,7 +778,11 @@ StyleStyle
 
 
 
+
+
 Bikini Bottoms
+
+
 
 
 
@@ -798,7 +790,11 @@ Bikini Tops
 
 
 
+
+
 Cover Ups
+
+
 
 
 
@@ -806,7 +802,11 @@ Cover-Ups
 
 
 
+
+
 Long Dresses
+
+
 
 
 
@@ -814,7 +814,11 @@ Mini Dresses
 
 
 
+
+
 One Piece Swimsuits
+
+
 
 
 
@@ -822,7 +826,11 @@ Pants
 
 
 
+
+
 Sandals
+
+
 
 
 
@@ -830,11 +838,17 @@ Shorts
 
 
 
+
+
 Skirts
 
 
 
+
+
 Swim Accessories
+
+
 
 
 
@@ -851,7 +865,11 @@ CollectionCollection
 
 
 
+
+
 Iconic Swim
+
+
 
 
 
@@ -859,7 +877,11 @@ Mesh Cover-Ups
 
 
 
+
+
 Micro Hardware Swim
+
+
 
 
 
@@ -867,7 +889,11 @@ Signature Swim
 
 
 
+
+
 Swim Cover-Ups
+
+
 
 
 
@@ -880,11 +906,17 @@ MaterialMaterial
 
 
 
+
+
 Mesh
 
 
 
+
+
 Stretch
+
+
 
 
 

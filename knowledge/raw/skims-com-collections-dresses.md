@@ -2,7 +2,7 @@
 url: https://skims.com/collections/dresses
 source_type: skims.com
 title: SKIMS | SKIMS
-scraped_at: 2026-11-30T17:55:19.703305+00:00
+scraped_at: 2026-12-07T17:58:58.815861+00:00
 ---
 
 [Skip to main content](https://skims.com/collections/dresses#main-content)
@@ -12,8 +12,6 @@ scraped_at: 2026-11-30T17:55:19.703305+00:00
 The page you requested does not exist.
 
 [CONTINUE SHOPPING](https://skims.com/)
-
-Cyber Monday
 
 New
 
@@ -80,19 +78,39 @@ Shop Best Sellers
 
 ## EXPLORE MORE
 
-[![COTTON JERSEY T-SHIRT | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0638-MRT-FLT_grande.jpg?v=1792781168&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-t-shirt-merlot "COTTON JERSEY T-SHIRT | MERLOT")
+[![FITS EVERYBODY STRAPLESS BRA | CLAY](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-BAN-3151-CLY_grande.jpg?v=1714671252&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-strapless-bra-clay "FITS EVERYBODY STRAPLESS BRA | CLAY")
 
-[COTTON JERSEY\\
+[FITS EVERYBODY\\
 \\
-**T-SHIRT**\\
+**STRAPLESS BRA**\\
 \\
-$48$23.10](https://skims.com/products/cotton-jersey-t-shirt-merlot)
-
-30% OFF
+$54](https://skims.com/products/fits-everybody-strapless-bra-clay)
 
 Color
 
-merlot
+clay
+
+Select Band Size
+
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
+
+Add to Bag
+
+[![FITS EVERYBODY SCOOP BRALETTE | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/BR-SCN-0025-ONX-FL_grande.jpg?v=1711846398&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-scoop-bralette-onyx "FITS EVERYBODY SCOOP BRALETTE | ONYX")
+
+[FITS EVERYBODY\\
+\\
+**SCOOP BRALETTE**\\
+\\
+$34](https://skims.com/products/fits-everybody-scoop-bralette-onyx)
+
+Color
+
+onyx
 
 Select Size
 
@@ -100,15 +118,53 @@ Select Size
 
 Add to Bag
 
-[![COTTON JERSEY STRAIGHT LEG PANT | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-AP-PNT-1384-SOT_grande.jpg?v=1714002371&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-straight-leg-pant-soot "COTTON JERSEY STRAIGHT LEG PANT | SOOT")
+[![SKIMS ULTIMATE TEARDROP PUSH-UP BRA | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-UWR-1881-ONX_826cb71e-a716-49ce-8388-c85d69f5ff09_grande.jpg?v=1691617003&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-onyx "SKIMS ULTIMATE TEARDROP PUSH-UP BRA | ONYX")
+
+[SKIMS ULTIMATE\\
+\\
+**TEARDROP PUSH-UP BRA**\\
+\\
+$64](https://skims.com/products/skims-ultimate-teardrop-push-up-bra-onyx)
+
+Color
+
+onyx
+
+Select Band Size
+
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
+
+Add to Bag
+
+[![COTTON JERSEY FOLDOVER PANT | ESPRESSO](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-PNT-0715-ESP-FLT_bc4d69c4-febd-4b60-a1d0-7477893a2962_grande.jpg?v=1787781729&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-foldover-pant-espresso "COTTON JERSEY FOLDOVER PANT | ESPRESSO")
 
 [COTTON JERSEY\\
 \\
-**STRAIGHT LEG PANT**\\
+**FOLDOVER PANT**\\
 \\
-$68$32.90](https://skims.com/products/cotton-jersey-straight-leg-pant-soot)
+$68](https://skims.com/products/cotton-jersey-foldover-pant-espresso)
 
-30% OFF
+Color
+
+espresso
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![COTTON JERSEY LONG SLEEVE T-SHIRT | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0647-SOT-FLT_2781d3b4-eded-4093-ba43-0d16b1ad2c56_grande.jpg?v=1767136370&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot "COTTON JERSEY LONG SLEEVE T-SHIRT | SOOT")
+
+[COTTON JERSEY\\
+\\
+**LONG SLEEVE T-SHIRT**\\
+\\
+$58](https://skims.com/products/cotton-jersey-long-sleeve-t-shirt-soot)
 
 Color
 
@@ -120,15 +176,51 @@ Select Size
 
 Add to Bag
 
-[![FITS EVERYBODY SQUARE NECK BODYSUIT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-BODYSUIT-BS-SCN-0294-ONX-FL_824c09f6-9876-4bb4-a738-dbb8089db60b_grande.jpg?v=1773087468&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-square-neck-bodysuit-onyx "FITS EVERYBODY SQUARE NECK BODYSUIT | ONYX")
+[![EVERYDAY COTTON T-SHIRT BRA | SNOW](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BRA-BR-LIG-10644W-SNO-FLT_ca4a4da6-8583-4570-8704-43be294ec109_grande.jpg?v=1771368510&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/everyday-cotton-t-shirt-bra-snow "EVERYDAY COTTON T-SHIRT BRA | SNOW")
 
-[FITS EVERYBODY\\
+[EVERYDAY COTTON\\
 \\
-**SQUARE NECK BODYSUIT**\\
+**T-SHIRT BRA**\\
 \\
-$58$28](https://skims.com/products/fits-everybody-square-neck-bodysuit-onyx)
+$54](https://skims.com/products/everyday-cotton-t-shirt-bra-snow)
 
-30% OFF
+Color
+
+snow
+
+Select Band Size
+
+Select Band Size
+
+Select Cup Size
+
+Select Cup Size
+
+Add to Bag
+
+[![FURRY TEDDY BEAR SLIPPER | CLAY](https://skims.imgix.net/s/files/1/0259/5448/4284/files/FW-FTW-13493W-CLY-BA-SKIMS-ACCESSORY_0064-SD.webp?v=1791216229&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/furry-teddy-bear-slipper-clay "FURRY TEDDY BEAR SLIPPER | CLAY")
+
+[**FURRY TEDDY BEAR SLIPPER**\\
+\\
+$78](https://skims.com/products/furry-teddy-bear-slipper-clay)
+
+Color
+
+clay
+
+Select Size
+
+Select Size
+
+Add to Bag
+
+[![SKIMS BODY UNLINED PLUNGE THONG BODYSUIT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-BODYSUIT-BD-THG-3286-ONX_b4ff4bcf-9b9a-4670-b1db-4dd5bd1dc042_grande.jpg?v=1753895259&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx "SKIMS BODY UNLINED PLUNGE THONG BODYSUIT | ONYX")
+
+[SKIMS BODY\\
+\\
+**UNLINED PLUNGE THONG BODYSUIT**\\
+\\
+$88](https://skims.com/products/skims-body-unlined-plunge-thong-bodysuit-onyx)
 
 Color
 
@@ -140,59 +232,17 @@ Select Size
 
 Add to Bag
 
-[![FITS EVERYBODY T-SHIRT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-LOUNGEWEAR-AP-TSH-0649-ONX-FL_grande.jpg?v=1615492274&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-t-shirt-onyx "FITS EVERYBODY T-SHIRT | ONYX")
+[![COTTON FLEECE LOGO TRACK JACKET | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-OW-ZUP-13986W-MRT-FLT_grande.jpg?v=1792798189&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-fleece-logo-track-jacket-merlot "COTTON FLEECE LOGO TRACK JACKET | MERLOT")
 
-[FITS EVERYBODY\\
+[COTTON FLEECE\\
 \\
-**T-SHIRT**\\
+**LOGO TRACK JACKET**\\
 \\
-$48$23.10](https://skims.com/products/fits-everybody-t-shirt-onyx)
-
-30% OFF
-
-Color
-
-onyx
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON JERSEY HENLEY LONG SLEEVE | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-TP-LSL-13232W-MRT-FLT_grande.jpg?v=1792781179&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-henley-long-sleeve-merlot "COTTON JERSEY HENLEY LONG SLEEVE | MERLOT")
-
-[COTTON JERSEY\\
-\\
-**HENLEY LONG SLEEVE**\\
-\\
-$64$30.80](https://skims.com/products/cotton-jersey-henley-long-sleeve-merlot)
-
-30% OFF
+$88](https://skims.com/products/cotton-fleece-logo-track-jacket-merlot)
 
 Color
 
 merlot
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![FITS EVERYBODY LACE DIPPED THONG | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/products/SKIMS-PANTY-PN-TNG-2683-ONX_642013a9-1145-4417-839c-ca908601608c_grande.jpg?v=1685752456&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx "FITS EVERYBODY LACE DIPPED THONG | ONYX")
-
-[FITS EVERYBODY LACE\\
-\\
-**DIPPED THONG**\\
-\\
-$20$9.80](https://skims.com/products/fits-everybody-lace-dipped-thong-onyx)
-
-30% OFF
-
-Color
-
-onyx
 
 Select Size
 
@@ -206,9 +256,7 @@ Add to Bag
 \\
 **PUSH-UP BRA**\\
 \\
-$58$28](https://skims.com/products/fits-everybody-push-up-bra-onyx)
-
-30% OFF
+$58](https://skims.com/products/fits-everybody-push-up-bra-onyx)
 
 Color
 
@@ -221,66 +269,6 @@ Select Band Size
 Select Cup Size
 
 Select Cup Size
-
-Add to Bag
-
-[![FITS EVERYBODY LONG SLEEVE T-SHIRT | ONYX](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-AP-TSH-0650-ONX-FL_eff52af7-a691-4535-9651-502207485741_grande.jpg?v=1708556288&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx "FITS EVERYBODY LONG SLEEVE T-SHIRT | ONYX")
-
-[FITS EVERYBODY\\
-\\
-**LONG SLEEVE T-SHIRT**\\
-\\
-$58$28](https://skims.com/products/fits-everybody-long-sleeve-t-shirt-onyx)
-
-30% OFF
-
-Color
-
-onyx
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![LIGHTWEIGHT COTTON LACE THONG | SOOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-PANTY-TH-THG-5957W-STT-FLT_grande.jpg?v=1739556086&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/lightweight-cotton-lace-thong-soot "LIGHTWEIGHT COTTON LACE THONG | SOOT")
-
-[LIGHTWEIGHT COTTON\\
-\\
-**LACE THONG**\\
-\\
-$14$6.30](https://skims.com/products/lightweight-cotton-lace-thong-soot)
-
-30% OFF
-
-Color
-
-soot
-
-Select Size
-
-Select Size
-
-Add to Bag
-
-[![COTTON JERSEY CAMI | MERLOT](https://skims.imgix.net/s/files/1/0259/5448/4284/files/SKIMS-LOUNGEWEAR-SL-CAM-6368W-MRT-FLT_grande.jpg?v=1792781179&auto=format&q=70&ixlib=react-9.11.0)](https://skims.com/products/cotton-jersey-cami-merlot "COTTON JERSEY CAMI | MERLOT")
-
-[COTTON JERSEY\\
-\\
-**CAMI**\\
-\\
-$48$23.10](https://skims.com/products/cotton-jersey-cami-merlot)
-
-30% OFF
-
-Color
-
-merlot
-
-Select Size
-
-Select Size
 
 Add to Bag
 
